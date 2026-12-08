@@ -41,6 +41,21 @@ var stats: Dictionary = {
 	"total_answered": 0
 }
 
+var achievements: Dictionary = {}
+var played_categories: Array[String] = []
+
+func get_achievement_defs() -> Array[Dictionary]:
+	return [
+		{"id":"first_game","name":"Primer paso","desc":"Juega tu primera partida"},
+		{"id":"perfect","name":"Perfecto","desc":"Termina una partida clásica con todo correcto"},
+		{"id":"streak5","name":"Racha x5","desc":"Consigue una racha de 5 en modo Racha"},
+		{"id":"correct100","name":"Sabelotodo","desc":"Acumula 100 aciertos"},
+		{"id":"explorer","name":"Explorador","desc":"Juega partidas en 5 categorías distintas"},
+		{"id":"survivor","name":"Superviviente","desc":"Consigue 10 aciertos en Supervivencia"},
+		{"id":"speed","name":"Velocista","desc":"Consigue 10 aciertos en Contrarreloj"},
+		{"id":"party","name":"En compañía","desc":"Termina una partida multijugador"}
+	]
+
 func _ready() -> void:
 	load_data()
 	apply_fullscreen()
@@ -152,9 +167,25 @@ func get_category_text() -> String:
 	return str(q.get("category", "General"))
 
 func record_game_result() -> void:
-	# Guardamos estadísticas solo para modo solo.
-	if game_mode != "solo":
+	# Logros / seguimiento
+	if game_mode == "multi":
+		_unlock_achievement("party")
+		save_data()
 		return
+	# modo solo
+	if selected_category != "" and not played_categories.has(selected_category):
+		played_categories.append(selected_category)
+	_unlock_achievement("first_game")
+	if total_questions > 0 and score == total_questions and solo_mode == "classic":
+		_unlock_achievement("perfect")
+	if solo_mode == "streak" and best_streak >= 5:
+		_unlock_achievement("streak5")
+	if solo_mode == "survival" and score >= 10:
+		_unlock_achievement("survivor")
+	if solo_mode == "timeattack" and score >= 10:
+		_unlock_achievement("speed")
+	if played_categories.size() >= 5:
+		_unlock_achievement("explorer")
 	stats["games_played"] = int(stats.get("games_played", 0)) + 1
 	stats["total_correct"] = int(stats.get("total_correct", 0)) + score
 	stats["total_answered"] = int(stats.get("total_answered", 0)) + total_questions
@@ -175,6 +206,8 @@ func record_game_result() -> void:
 	if is_better:
 		stats["best_score"] = score
 		stats["best_total"] = total_questions
+	if int(stats.get("total_correct", 0)) >= 100:
+		_unlock_achievement("correct100")
 	save_data()
 
 func get_current_profile_name() -> String:
@@ -223,25 +256,43 @@ func _save_profile_stats(cfg: ConfigFile, index: int, data: Dictionary) -> void:
 	cfg.set_value(section, "best_total", int(data.get("best_total", 0)))
 	cfg.set_value(section, "total_correct", int(data.get("total_correct", 0)))
 	cfg.set_value(section, "total_answered", int(data.get("total_answered", 0)))
+	cfg.set_value(section, "achievements", achievements)
+	cfg.set_value(section, "played_categories", played_categories)
 
 func _load_profile_stats(cfg: ConfigFile, index: int) -> Dictionary:
 	var section := _profile_section(index)
 	# compatibilidad: si no existe sección de perfil, usar stats antiguas para perfil 1
+	var base := {
+		"games_played": 0,
+		"best_score": 0,
+		"best_total": 0,
+		"total_correct": 0,
+		"total_answered": 0
+	}
 	if not cfg.has_section(section) and index == 0:
-		return {
+		base = {
 			"games_played": int(cfg.get_value("stats", "games_played", 0)),
 			"best_score": int(cfg.get_value("stats", "best_score", 0)),
 			"best_total": int(cfg.get_value("stats", "best_total", 0)),
 			"total_correct": int(cfg.get_value("stats", "total_correct", 0)),
 			"total_answered": int(cfg.get_value("stats", "total_answered", 0))
 		}
-	return {
-		"games_played": int(cfg.get_value(section, "games_played", 0)),
-		"best_score": int(cfg.get_value(section, "best_score", 0)),
-		"best_total": int(cfg.get_value(section, "best_total", 0)),
-		"total_correct": int(cfg.get_value(section, "total_correct", 0)),
-		"total_answered": int(cfg.get_value(section, "total_answered", 0))
-	}
+	else:
+		base = {
+			"games_played": int(cfg.get_value(section, "games_played", 0)),
+			"best_score": int(cfg.get_value(section, "best_score", 0)),
+			"best_total": int(cfg.get_value(section, "best_total", 0)),
+			"total_correct": int(cfg.get_value(section, "total_correct", 0)),
+			"total_answered": int(cfg.get_value(section, "total_answered", 0))
+		}
+	var loaded_ach = cfg.get_value(section, "achievements", {})
+	achievements = loaded_ach if typeof(loaded_ach) == TYPE_DICTIONARY else {}
+	var loaded_cats = cfg.get_value(section, "played_categories", [])
+	played_categories = []
+	if typeof(loaded_cats) == TYPE_ARRAY:
+		for c in loaded_cats:
+			played_categories.append(str(c))
+	return base
 
 func load_data() -> void:
 	var cfg := ConfigFile.new()
@@ -300,7 +351,23 @@ func reset_stats() -> void:
 		"total_correct": 0,
 		"total_answered": 0
 	}
+	achievements = {}
+	played_categories = []
 	save_data()
+
+func _unlock_achievement(id: String) -> void:
+	if not achievements.has(id):
+		achievements[id] = true
+
+func is_achievement_unlocked(id: String) -> bool:
+	return bool(achievements.get(id, false))
+
+func get_unlocked_achievements_count() -> int:
+	var count := 0
+	for d in get_achievement_defs():
+		if is_achievement_unlocked(str(d.get("id", ""))):
+			count += 1
+	return count
 
 func set_current_profile(index: int) -> void:
 	current_profile_index = clampi(index, 0, profiles.size() - 1)
@@ -310,4 +377,6 @@ func set_current_profile(index: int) -> void:
 		stats = _load_profile_stats(cfg, current_profile_index)
 	else:
 		stats = {"games_played":0,"best_score":0,"best_total":0,"total_correct":0,"total_answered":0}
+		achievements = {}
+		played_categories = []
 	save_data()

@@ -3,6 +3,7 @@ extends Control
 ## Pantalla de estadísticas.
 
 var _stats_label: Label
+var _achievements_button: Button
 var _reset_button: Button
 var _back_button: Button
 var _confirm_reset := false
@@ -65,6 +66,10 @@ func _build_ui() -> void:
 	_stats_label.add_theme_font_size_override("font_size", 24)
 	vbox.add_child(_stats_label)
 
+	_achievements_button = _make_button("Ver logros")
+	_achievements_button.pressed.connect(_on_achievements_pressed)
+	vbox.add_child(_achievements_button)
+
 	_reset_button = _make_button("Borrar estadísticas")
 	_reset_button.pressed.connect(_on_reset_pressed)
 	vbox.add_child(_reset_button)
@@ -73,10 +78,12 @@ func _build_ui() -> void:
 	_back_button.pressed.connect(_on_back_pressed)
 	vbox.add_child(_back_button)
 
+	_achievements_button.focus_neighbor_bottom = _reset_button.get_path()
+	_achievements_button.focus_neighbor_top = _back_button.get_path()
+	_reset_button.focus_neighbor_top = _achievements_button.get_path()
 	_reset_button.focus_neighbor_bottom = _back_button.get_path()
-	_reset_button.focus_neighbor_top = _back_button.get_path()
 	_back_button.focus_neighbor_top = _reset_button.get_path()
-	_back_button.focus_neighbor_bottom = _reset_button.get_path()
+	_back_button.focus_neighbor_bottom = _achievements_button.get_path()
 
 func _refresh() -> void:
 	var games := int(GameManager.stats.get("games_played", 0))
@@ -92,8 +99,9 @@ func _refresh() -> void:
 	if best_total > 0:
 		best_text = "%d / %d" % [best_score, best_total]
 
-	_stats_label.text = "Perfil: %s\n\nPartidas jugadas: %d\nMejor resultado: %s\nAciertos totales: %d / %d\nPrecisión: %d%%" % [
-		GameManager.get_current_profile_name(), games, best_text, total_correct, total_answered, accuracy
+	var ach := "%d/%d" % [GameManager.get_unlocked_achievements_count(), GameManager.get_achievement_defs().size()]
+	_stats_label.text = "Perfil: %s\n\nPartidas jugadas: %d\nMejor resultado: %s\nAciertos totales: %d / %d\nPrecisión: %d%%\nLogros: %s" % [
+		GameManager.get_current_profile_name(), games, best_text, total_correct, total_answered, accuracy, ach
 	]
 
 	_confirm_reset = false
@@ -107,6 +115,9 @@ func _on_reset_pressed() -> void:
 	GameManager.reset_stats()
 	_refresh()
 	_back_button.grab_focus()
+
+func _on_achievements_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/achievements.tscn")
 
 func _on_back_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
