@@ -16,7 +16,7 @@ var remote_url: String = DEFAULT_REMOTE_URL
 var _pending_mode: String = "replace" # replace | merge
 
 var packs: Array[Dictionary] = [
-	{"id": "general", "name": "General (504)", "file": "general.json"},
+	{"id": "general", "name": "General (586)", "file": "general.json"},
 	{"id": "geografia", "name": "Geografía", "file": "geografia.json"},
 	{"id": "historia", "name": "Historia", "file": "historia.json"},
 	{"id": "ciencia", "name": "Ciencia y Naturaleza", "file": "ciencia.json"},
@@ -103,10 +103,25 @@ func _normalize_question(item: Dictionary) -> Dictionary:
 	if correct_index < 0 or correct_index >= options.size():
 		return {}
 
+	# Mezclar las opciones en cada carga para que la respuesta correcta
+	# no aparezca siempre en la misma posición. Se conserva el índice
+	# original de la opción correcta durante la mezcla.
+	var indexed_options: Array = []
+	for i in range(options.size()):
+		indexed_options.append([options[i], i])
+	indexed_options.shuffle()
+
+	var shuffled_options: Array[String] = []
+	var new_correct_index := -1
+	for i in range(indexed_options.size()):
+		shuffled_options.append(str(indexed_options[i][0]))
+		if int(indexed_options[i][1]) == correct_index:
+			new_correct_index = i
+
 	return {
 		"question": question_text,
-		"options": options,
-		"correct_index": correct_index,
+		"options": shuffled_options,
+		"correct_index": new_correct_index,
 		"category": str(item.get("category", "General"))
 	}
 

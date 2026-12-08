@@ -3,8 +3,8 @@
     "question": "¿Cuál es el nombre del erizo azul de SEGA?",
     "options": [
       "Sonic",
-      "Tails",
       "Knuckles",
+      "Tails",
       "Shadow"
     ],
     "correct_index": 0,
@@ -13,98 +13,98 @@
   {
     "question": "¿En qué videojuego aparecen los creepers?",
     "options": [
-      "Minecraft",
-      "Fortnite",
       "Roblox",
-      "Terraria"
+      "Terraria",
+      "Minecraft",
+      "Fortnite"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la princesa que suele rescatar Mario?",
     "options": [
       "Zelda",
-      "Peach",
       "Daisy",
-      "Samus"
+      "Samus",
+      "Peach"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué empresa creó PlayStation?",
     "options": [
-      "Microsoft",
-      "Nintendo",
       "Sony",
-      "Sega"
+      "Sega",
+      "Microsoft",
+      "Nintendo"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
-    "question": "¿Cómo se llama el protagonista de The Legend of Zelda?",
+    "question": "¿En qué juego de Nintendo Luigi caza fantasmas con una aspiradora?",
     "options": [
-      "Zelda",
-      "Link",
-      "Ganon",
-      "Epona"
+      "Luigi's Mansion",
+      "Super Mario Odyssey",
+      "Mario Kart 8",
+      "New Super Mario Bros."
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego compites construyendo y disparando en una isla?",
     "options": [
       "Minecraft",
-      "Fortnite",
+      "Valorant",
       "Among Us",
-      "Valorant"
+      "Fortnite"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cuál es la consola portátil de Nintendo con dos pantallas?",
     "options": [
-      "PSP",
-      "Game Boy",
       "Nintendo DS",
-      "PS Vita"
+      "PSP",
+      "PS Vita",
+      "Game Boy"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué personaje es una bola amarilla que come puntos?",
     "options": [
-      "Pac-Man",
-      "Kirby",
       "Q*bert",
-      "Bomberman"
+      "Kirby",
+      "Bomberman",
+      "Pac-Man"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga tiene Pokémon como Pikachu?",
     "options": [
       "Digimon",
-      "Pokémon",
       "Yo-kai Watch",
-      "Monster Rancher"
+      "Monster Rancher",
+      "Pokémon"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el villano principal de la saga Mario?",
     "options": [
       "Bowser",
-      "Wario",
+      "King K. Rool",
       "Donkey Kong",
-      "King K. Rool"
+      "Wario"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -112,12 +112,12 @@
   {
     "question": "¿Qué juego popular de móviles usa pájaros lanzados con honda?",
     "options": [
+      "Fruit Ninja",
       "Angry Birds",
-      "Cut the Rope",
       "Clash Royale",
-      "Fruit Ninja"
+      "Cut the Rope"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
@@ -125,8 +125,8 @@
     "options": [
       "Halo",
       "Gears of War",
-      "Doom",
-      "Destiny"
+      "Destiny",
+      "Doom"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -134,21 +134,21 @@
   {
     "question": "¿Qué compañía creó Xbox?",
     "options": [
-      "Sony",
-      "Microsoft",
       "Valve",
-      "Nintendo"
+      "Sony",
+      "Nintendo",
+      "Microsoft"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de God of War (original)?",
     "options": [
-      "Ares",
+      "Hades",
       "Kratos",
-      "Zeus",
-      "Hades"
+      "Ares",
+      "Zeus"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
@@ -156,185 +156,185 @@
   {
     "question": "¿Qué juego de Rockstar se ambienta en ciudades como Los Santos?",
     "options": [
-      "Mafia",
       "GTA",
       "Saints Row",
+      "Mafia",
       "Watch Dogs"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el fontanero verde?",
     "options": [
-      "Luigi",
       "Waluigi",
-      "Yoshi",
-      "Toad"
+      "Luigi",
+      "Toad",
+      "Yoshi"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué personaje de Nintendo absorbe enemigos y copia habilidades?",
     "options": [
-      "Kirby",
       "Yoshi",
       "Pikachu",
+      "Kirby",
       "Fox"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego debes encontrar al impostor en una nave?",
     "options": [
-      "Fall Guys",
       "Among Us",
       "Rocket League",
-      "Overwatch"
+      "Overwatch",
+      "Fall Guys"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la consola híbrida de Nintendo lanzada en 2017?",
     "options": [
-      "Wii U",
       "Nintendo Switch",
-      "3DS",
-      "GameCube"
+      "Wii U",
+      "GameCube",
+      "3DS"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga es conocida por frases como 'Hadouken'?",
     "options": [
       "Tekken",
-      "Street Fighter",
       "Mortal Kombat",
-      "Soulcalibur"
+      "Soulcalibur",
+      "Street Fighter"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de puzzles tiene piezas que caen llamadas tetrominós?",
     "options": [
-      "Tetris",
-      "Puyo Puyo",
       "Columns",
-      "Bejeweled"
+      "Tetris",
+      "Bejeweled",
+      "Puyo Puyo"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la protagonista de Metroid?",
     "options": [
-      "Samus Aran",
       "Lara Croft",
+      "Samus Aran",
       "Jill Valentine",
       "Bayonetta"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de terror incluye a Leon S. Kennedy?",
     "options": [
       "Silent Hill",
-      "Resident Evil",
       "Dead Space",
+      "Resident Evil",
       "Outlast"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego de carreras lanzas caparazones?",
     "options": [
-      "Gran Turismo",
       "Mario Kart",
+      "F1",
       "Need for Speed",
-      "F1"
+      "Gran Turismo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el estudio creador de Minecraft originalmente?",
     "options": [
-      "Mojang",
+      "Ubisoft",
       "Epic Games",
-      "Valve",
-      "Ubisoft"
+      "Mojang",
+      "Valve"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de fútbol de EA se llama ahora EA Sports FC?",
     "options": [
-      "PES",
-      "FIFA",
+      "eFootball",
       "Football Manager",
-      "eFootball"
+      "FIFA",
+      "PES"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el compañero dinosaurio de Mario?",
     "options": [
+      "Diddy Kong",
       "Yoshi",
       "Bowser Jr.",
-      "Toad",
-      "Diddy Kong"
+      "Toad"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de Ubisoft tiene asesinos y templarios?",
     "options": [
-      "Far Cry",
       "Assassin's Creed",
       "Watch Dogs",
-      "Splinter Cell"
+      "Splinter Cell",
+      "Far Cry"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego exploras Hyrule?",
     "options": [
-      "Final Fantasy",
-      "The Legend of Zelda",
       "Dragon Quest",
-      "Skyrim"
+      "Skyrim",
+      "The Legend of Zelda",
+      "Final Fantasy"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de Square Enix es famoso por Cloud y Sephiroth?",
     "options": [
-      "Final Fantasy VII",
+      "Chrono Trigger",
       "Dragon Quest XI",
       "Kingdom Hearts",
-      "Chrono Trigger"
+      "Final Fantasy VII"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de la saga Uncharted?",
     "options": [
       "Nathan Drake",
-      "Joel Miller",
       "Ezio Auditore",
+      "Joel Miller",
       "Lara Croft"
     ],
     "correct_index": 0,
@@ -343,23 +343,23 @@
   {
     "question": "¿Qué consola lanzó Nintendo antes de Switch?",
     "options": [
-      "Wii U",
       "Wii",
+      "Wii U",
       "GameCube",
       "Nintendo 64"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego cuidas una granja y un pueblo en Stardew?",
     "options": [
-      "Harvest Moon",
-      "Stardew Valley",
       "Animal Crossing",
-      "Farming Simulator"
+      "Harvest Moon",
+      "Farming Simulator",
+      "Stardew Valley"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
@@ -377,9 +377,9 @@
     "question": "¿Qué juego popular usa portales naranjas y azules?",
     "options": [
       "Portal",
-      "Half-Life",
       "Mirror's Edge",
-      "Quantum Break"
+      "Quantum Break",
+      "Half-Life"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -387,100 +387,100 @@
   {
     "question": "¿Cómo se llama el creador de Mario?",
     "options": [
-      "Hideo Kojima",
-      "Shigeru Miyamoto",
       "Satoru Iwata",
-      "Yoko Taro"
+      "Yoko Taro",
+      "Hideo Kojima",
+      "Shigeru Miyamoto"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de FromSoftware popularizó 'You Died'?",
     "options": [
-      "Dark Souls",
       "Bloodborne",
       "Elden Ring",
-      "Sekiro"
+      "Sekiro",
+      "Dark Souls"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la ciudad sandbox de Los Sims?",
     "options": [
-      "No hay una única",
+      "Vice City",
       "SimCity",
-      "Willow Creek",
-      "Vice City"
+      "No hay una única",
+      "Willow Creek"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga incluye criaturas llamadas Poké Balls para capturar?",
     "options": [
+      "Bakugan",
       "Yu-Gi-Oh!",
       "Pokémon",
-      "Digimon",
-      "Bakugan"
+      "Digimon"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué personaje de Sega es un zorro de dos colas?",
     "options": [
-      "Tails",
       "Knuckles",
-      "Amy",
-      "Shadow"
+      "Shadow",
+      "Tails",
+      "Amy"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego disparas pintura en equipo en Nintendo?",
     "options": [
-      "Splatoon",
       "ARMS",
       "Pikmin",
-      "Overwatch"
+      "Overwatch",
+      "Splatoon"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el juego de baile con asesores en pantalla de Ubisoft?",
     "options": [
-      "Dance Dance Revolution",
-      "Just Dance",
       "Beat Saber",
-      "Osu!"
+      "Osu!",
+      "Just Dance",
+      "Dance Dance Revolution"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué título de Blizzard es un shooter por equipos con héroes?",
     "options": [
-      "Overwatch",
       "Valorant",
-      "Apex Legends",
-      "Paladins"
+      "Paladins",
+      "Overwatch",
+      "Apex Legends"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cuál es el nombre del villano de Sonic?",
     "options": [
+      "Ganondorf",
       "Dr. Eggman",
-      "Bowser",
       "Dr. Wily",
-      "Ganondorf"
+      "Bowser"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
@@ -497,54 +497,54 @@
   {
     "question": "¿Qué juego indie trata de bajar al inframundo con Zagreus?",
     "options": [
-      "Hades",
       "Celeste",
-      "Hollow Knight",
-      "Dead Cells"
+      "Dead Cells",
+      "Hades",
+      "Hollow Knight"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de Metal Gear Solid?",
     "options": [
-      "Solid Snake",
       "Big Boss",
+      "Liquid Snake",
       "Raiden",
-      "Liquid Snake"
+      "Solid Snake"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de construcción usa mundos de bloques y supervivencia?",
     "options": [
-      "Minecraft",
-      "Roblox",
       "Terraria",
-      "No Man's Sky"
+      "No Man's Sky",
+      "Minecraft",
+      "Roblox"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué saga aparece el personaje Geralt de Rivia?",
     "options": [
-      "The Witcher",
-      "Dragon Age",
       "Elder Scrolls",
+      "Dragon Age",
+      "The Witcher",
       "Fable"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de horror en 8 bits se desarrolla en Freddy Fazbear's Pizza?",
     "options": [
-      "Poppy Playtime",
+      "Slender",
       "Five Nights at Freddy's",
-      "Bendy",
-      "Slender"
+      "Poppy Playtime",
+      "Bendy"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
@@ -563,54 +563,54 @@
   {
     "question": "¿Qué empresa desarrolló League of Legends?",
     "options": [
+      "Epic Games",
       "Valve",
       "Riot Games",
-      "Blizzard",
-      "Epic Games"
+      "Blizzard"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el modo battle royale de Call of Duty?",
     "options": [
+      "Firestorm",
       "Warzone",
       "Blackout 2",
-      "Firestorm",
       "Survival"
-    ],
-    "correct_index": 0,
-    "category": "Videojuegos"
-  },
-  {
-    "question": "¿Qué juego de Nintendo trata de vida en una isla con vecinos animales?",
-    "options": [
-      "Stardew Valley",
-      "Animal Crossing",
-      "Harvest Moon",
-      "My Time at Portia"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
   },
   {
+    "question": "¿Qué juego de Nintendo trata de vida en una isla con vecinos animales?",
+    "options": [
+      "My Time at Portia",
+      "Stardew Valley",
+      "Harvest Moon",
+      "Animal Crossing"
+    ],
+    "correct_index": 3,
+    "category": "Videojuegos"
+  },
+  {
     "question": "¿Cuál es el nombre de la consola de Nintendo de 2006 con mando de movimiento?",
     "options": [
+      "Switch",
       "Wii",
-      "Wii U",
       "GameCube",
-      "Switch"
+      "Wii U"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de lucha tiene a Scorpion y Sub-Zero?",
     "options": [
-      "Tekken",
+      "Killer Instinct",
       "Mortal Kombat",
-      "Street Fighter",
-      "Killer Instinct"
+      "Tekken",
+      "Street Fighter"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
@@ -618,32 +618,32 @@
   {
     "question": "¿En qué juego aparece el personaje Donkey Kong?",
     "options": [
-      "Donkey Kong",
+      "Spyro",
       "Sonic",
-      "Crash Bandicoot",
-      "Spyro"
+      "Donkey Kong",
+      "Crash Bandicoot"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de Valve usa el Gravity Gun?",
     "options": [
-      "Half-Life 2",
-      "Portal 2",
+      "Quake",
       "Doom",
-      "Quake"
+      "Half-Life 2",
+      "Portal 2"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de la saga Mega Man?",
     "options": [
       "Mega Man",
+      "Zero",
       "Proto Man",
-      "X",
-      "Zero"
+      "X"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -652,9 +652,9 @@
     "question": "¿Qué estudio creó The Last of Us?",
     "options": [
       "Naughty Dog",
+      "Guerrilla",
       "Santa Monica",
-      "Insomniac",
-      "Guerrilla"
+      "Insomniac"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -662,43 +662,43 @@
   {
     "question": "¿Qué juego de ritmo usa una espada para cortar bloques?",
     "options": [
-      "Beat Saber",
       "Guitar Hero",
-      "Just Dance",
-      "Osu!"
+      "Osu!",
+      "Beat Saber",
+      "Just Dance"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué plataforma nació originalmente Fortnite Battle Royale?",
     "options": [
-      "PC y consolas",
-      "Solo móviles",
+      "Solo consolas",
       "Solo PC",
-      "Solo consolas"
+      "Solo móviles",
+      "PC y consolas"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el mapa clásico de Among Us?",
     "options": [
-      "The Skeld",
-      "Dust II",
+      "Erangel",
       "Nuketown",
-      "Erangel"
+      "The Skeld",
+      "Dust II"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de Capcom tiene cazadores de monstruos?",
     "options": [
       "Monster Hunter",
-      "Dark Souls",
       "Dragon's Dogma",
-      "Toukiden"
+      "Toukiden",
+      "Dark Souls"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -706,12 +706,12 @@
   {
     "question": "¿Qué juego de mundo abierto de Nintendo salió con Switch?",
     "options": [
+      "Wind Waker",
       "Breath of the Wild",
       "Twilight Princess",
-      "Skyward Sword",
-      "Wind Waker"
+      "Skyward Sword"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
@@ -728,32 +728,32 @@
   {
     "question": "¿Qué juego de cartas digital es de Blizzard?",
     "options": [
-      "Hearthstone",
-      "Gwent",
       "Magic Arena",
-      "Legends of Runeterra"
+      "Hearthstone",
+      "Legends of Runeterra",
+      "Gwent"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de terror japonés se desarrolla en Silent Hill?",
     "options": [
-      "Resident Evil",
-      "Silent Hill",
+      "Clock Tower",
       "Fatal Frame",
-      "Clock Tower"
+      "Resident Evil",
+      "Silent Hill"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego controlas a un caballero en Hallownest?",
     "options": [
       "Hollow Knight",
+      "Shovel Knight",
       "Celeste",
-      "Ori",
-      "Shovel Knight"
+      "Ori"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -761,21 +761,21 @@
   {
     "question": "¿Qué personaje de Nintendo es un cazarrecompensas espacial?",
     "options": [
-      "Samus",
       "Fox",
+      "Samus",
       "Captain Falcon",
       "Marth"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué consola portátil sucedió a Game Boy Advance?",
     "options": [
       "Nintendo DS",
+      "Game Boy Color",
       "PSP",
-      "3DS",
-      "Game Boy Color"
+      "3DS"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -783,65 +783,65 @@
   {
     "question": "¿Cómo se llama el juego de coches fútbol?",
     "options": [
-      "Rocket League",
-      "Trackmania",
       "Forza",
-      "Gran Turismo"
+      "Gran Turismo",
+      "Trackmania",
+      "Rocket League"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué empresa creó la saga Final Fantasy?",
     "options": [
+      "Bandai Namco",
       "Capcom",
       "Square Enix",
-      "Konami",
-      "Bandai Namco"
+      "Konami"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de rol de Bethesda tiene la frase 'Fus Ro Dah'?",
     "options": [
+      "Morrowind",
       "Skyrim",
-      "Oblivion",
       "Fallout 3",
-      "Morrowind"
+      "Oblivion"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de Crash Bandicoot?",
     "options": [
-      "Crash",
-      "Coco",
+      "Dingodile",
       "Cortex",
-      "Dingodile"
+      "Coco",
+      "Crash"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego móvil popular tiene un tablero de clanes y cartas?",
     "options": [
-      "Clash Royale",
-      "Brawl Stars",
+      "Subway Surfers",
       "PUBG Mobile",
-      "Subway Surfers"
+      "Brawl Stars",
+      "Clash Royale"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué saga aparece Ryu como luchador?",
     "options": [
       "Street Fighter",
-      "Tekken",
       "King of Fighters",
-      "Virtua Fighter"
+      "Virtua Fighter",
+      "Tekken"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -849,53 +849,53 @@
   {
     "question": "¿Qué juego de supervivencia dejó caer jugadores en Erangel?",
     "options": [
-      "PUBG",
-      "Apex Legends",
+      "Warzone",
       "Fortnite",
-      "Warzone"
+      "Apex Legends",
+      "PUBG"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la princesa de Hyrule?",
     "options": [
-      "Peach",
       "Zelda",
+      "Peach",
       "Daisy",
       "Rosalina"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué título de Nintendo es un simulador de vida en la isla?",
     "options": [
-      "Animal Crossing: New Horizons",
-      "Tomodachi Life",
       "Miitopia",
-      "Nintendogs"
+      "Animal Crossing: New Horizons",
+      "Nintendogs",
+      "Tomodachi Life"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de juegos tiene entregas como 'Ocarina of Time'?",
     "options": [
-      "The Legend of Zelda",
+      "Castlevania",
       "Final Fantasy",
-      "Metroid",
-      "Castlevania"
+      "The Legend of Zelda",
+      "Metroid"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la consola de Microsoft de 2020?",
     "options": [
-      "Xbox One",
-      "Xbox Series X/S",
       "Xbox 360",
+      "Xbox Series X/S",
+      "Xbox One",
       "Xbox"
     ],
     "correct_index": 1,

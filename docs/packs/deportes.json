@@ -2,31 +2,31 @@
   {
     "question": "¿Cuántos jugadores hay en un equipo de fútbol en el campo?",
     "options": [
-      "9",
       "10",
-      "11",
-      "12"
+      "12",
+      "9",
+      "11"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se usa una raqueta y una pelota amarilla?",
     "options": [
-      "Bádminton",
       "Tenis",
+      "Squash",
       "Ping pong",
-      "Squash"
+      "Bádminton"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
     "options": [
-      "2",
-      "4",
       "6",
+      "4",
+      "2",
       "8"
     ],
     "correct_index": 1,
@@ -35,23 +35,23 @@
   {
     "question": "¿Qué país ganó el Mundial de Fútbol de 2010?",
     "options": [
+      "Argentina",
       "Brasil",
       "Alemania",
-      "España",
-      "Argentina"
+      "España"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte destacó Michael Jordan?",
     "options": [
-      "Béisbol",
       "Baloncesto",
+      "Golf",
       "Fútbol americano",
-      "Golf"
+      "Béisbol"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
@@ -68,89 +68,89 @@
   {
     "question": "¿Qué deporte practica Rafael Nadal?",
     "options": [
-      "Fútbol",
       "Tenis",
-      "Baloncesto",
-      "Ciclismo"
+      "Fútbol",
+      "Ciclismo",
+      "Baloncesto"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué país se originó el judo?",
     "options": [
-      "China",
-      "Japón",
       "Corea",
-      "Tailandia"
+      "China",
+      "Tailandia",
+      "Japón"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos aros hay en el símbolo olímpico?",
     "options": [
       "4",
+      "7",
       "5",
-      "6",
-      "7"
+      "6"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué selección ganó el Mundial de Fútbol 2022?",
     "options": [
-      "Francia",
-      "Argentina",
       "Brasil",
-      "Croacia"
+      "Francia",
+      "Croacia",
+      "Argentina"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se utiliza un puck?",
     "options": [
-      "Hockey sobre hielo",
-      "Rugby",
+      "Críquet",
       "Béisbol",
-      "Críquet"
+      "Hockey sobre hielo",
+      "Rugby"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuánto dura un partido de fútbol (tiempo reglamentario)?",
     "options": [
-      "80 minutos",
       "90 minutos",
-      "100 minutos",
-      "70 minutos"
+      "80 minutos",
+      "70 minutos",
+      "100 minutos"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué futbolista es conocido como 'La Pulga'?",
     "options": [
-      "Cristiano Ronaldo",
       "Lionel Messi",
+      "Cristiano Ronaldo",
       "Neymar",
       "Mbappé"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se compite en el Tour de Francia?",
     "options": [
-      "Atletismo",
       "Ciclismo",
+      "Atletismo",
       "Natación",
       "Automovilismo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
@@ -158,8 +158,8 @@
     "options": [
       "5",
       "6",
-      "7",
-      "4"
+      "4",
+      "7"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
@@ -167,45 +167,45 @@
   {
     "question": "¿Qué país inventó el fútbol moderno?",
     "options": [
-      "Brasil",
-      "Inglaterra",
+      "Italia",
       "España",
-      "Italia"
+      "Brasil",
+      "Inglaterra"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué pieza de ajedrez se mueve en forma de L?",
     "options": [
-      "Alfil",
-      "Torre",
+      "Peón",
       "Caballo",
-      "Peón"
+      "Alfil",
+      "Torre"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se realiza un 'home run'?",
     "options": [
-      "Fútbol",
-      "Béisbol",
+      "Balonmano",
       "Rugby",
-      "Balonmano"
+      "Fútbol",
+      "Béisbol"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué nadador tiene más medallas olímpicas?",
     "options": [
-      "Mark Spitz",
       "Michael Phelps",
+      "Mark Spitz",
       "Ian Thorpe",
       "Ryan Lochte"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
@@ -222,42 +222,42 @@
   {
     "question": "¿En qué deporte se usa una tabla sobre olas?",
     "options": [
-      "Skate",
       "Surf",
+      "Skate",
       "Snowboard",
       "Esquí"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos sets hay que ganar para vencer en un Grand Slam masculino?",
     "options": [
-      "2",
       "3",
+      "5",
       "4",
-      "5"
+      "2"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país es famoso por el sumo?",
     "options": [
+      "Corea",
       "China",
       "Japón",
-      "Mongolia",
-      "Corea"
+      "Mongolia"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué arte marcial brasileña combina lucha y danza?",
     "options": [
-      "Karate",
-      "Capoeira",
       "Taekwondo",
+      "Capoeira",
+      "Karate",
       "Jiu-jitsu"
     ],
     "correct_index": 1,
@@ -266,23 +266,23 @@
   {
     "question": "¿Cuántos minutos dura un cuarto en baloncesto FIBA?",
     "options": [
-      "10",
       "12",
       "15",
+      "10",
       "20"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte compite un portero?",
     "options": [
+      "Atletismo",
       "Tenis",
-      "Fútbol",
       "Golf",
-      "Atletismo"
+      "Fútbol"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
@@ -299,56 +299,56 @@
   {
     "question": "¿Cómo se llama la carrera de ciclismo más famosa de Francia?",
     "options": [
-      "Giro de Italia",
-      "Tour de Francia",
       "Vuelta a España",
-      "París-Roubaix"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Qué deporte practica Simone Biles?",
-    "options": [
-      "Natación",
-      "Gimnasia artística",
-      "Atletismo",
-      "Patinaje"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿En qué juego de mesa hay propiedades como 'Paseo del Prado' (versión española)?",
-    "options": [
-      "Risk",
-      "Monopoly",
-      "Cluedo",
-      "Trivial"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Cuántos hoyos tiene un campo de golf estándar?",
-    "options": [
-      "9",
-      "12",
-      "18",
-      "21"
+      "París-Roubaix",
+      "Tour de Francia",
+      "Giro de Italia"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
-    "question": "¿Qué significa KO en boxeo?",
+    "question": "¿Qué deporte practica Simone Biles?",
     "options": [
-      "Knockout",
-      "Keep Out",
-      "Kick Off",
-      "Key Objective"
+      "Gimnasia artística",
+      "Natación",
+      "Atletismo",
+      "Patinaje"
     ],
     "correct_index": 0,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿En qué juego de mesa hay propiedades como 'Paseo del Prado' (versión española)?",
+    "options": [
+      "Cluedo",
+      "Risk",
+      "Monopoly",
+      "Trivial"
+    ],
+    "correct_index": 2,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿Cuántos hoyos tiene un campo de golf estándar?",
+    "options": [
+      "12",
+      "9",
+      "21",
+      "18"
+    ],
+    "correct_index": 3,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿Qué significa KO en boxeo?",
+    "options": [
+      "Kick Off",
+      "Keep Out",
+      "Knockout",
+      "Key Objective"
+    ],
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -356,8 +356,8 @@
     "options": [
       "Real Madrid",
       "FC Barcelona",
-      "Atlético de Madrid",
-      "Valencia CF"
+      "Valencia CF",
+      "Atlético de Madrid"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -365,32 +365,32 @@
   {
     "question": "¿En qué deporte se usa una bicicleta en circuitos de tierra y rampas?",
     "options": [
-      "Motocross",
-      "Ciclismo de montaña",
       "BMX",
-      "Trial"
-    ],
-    "correct_index": 2,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿En qué deporte se usa un bate?",
-    "options": [
-      "Béisbol",
-      "Baloncesto",
-      "Tenis",
-      "Fútbol"
+      "Trial",
+      "Ciclismo de montaña",
+      "Motocross"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
+    "question": "¿En qué deporte se usa un bate?",
+    "options": [
+      "Tenis",
+      "Baloncesto",
+      "Fútbol",
+      "Béisbol"
+    ],
+    "correct_index": 3,
+    "category": "Deportes y Ocio"
+  },
+  {
     "question": "¿Cuántos jugadores tiene un equipo de voleibol en pista?",
     "options": [
-      "5",
+      "8",
       "6",
       "7",
-      "8"
+      "5"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -399,31 +399,31 @@
     "question": "¿Qué país organiza el torneo de Roland Garros?",
     "options": [
       "España",
-      "Francia",
+      "Reino Unido",
       "Italia",
-      "Reino Unido"
+      "Francia"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte practica Usain Bolt?",
     "options": [
-      "Natación",
-      "Atletismo",
       "Ciclismo",
-      "Fútbol"
+      "Fútbol",
+      "Natación",
+      "Atletismo"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos puntos vale un ensayo en rugby union?",
     "options": [
-      "3",
+      "2",
       "5",
       "7",
-      "2"
+      "3"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -442,144 +442,144 @@
   {
     "question": "¿Qué selección ganó el Mundial de 2018?",
     "options": [
-      "Francia",
-      "Croacia",
+      "Brasil",
       "Alemania",
-      "Brasil"
-    ],
-    "correct_index": 0,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Cuántos jugadores hay en un equipo de rugby en campo (union)?",
-    "options": [
-      "11",
-      "13",
-      "15",
-      "18"
+      "Francia",
+      "Croacia"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
-    "question": "¿En qué deporte se usa una red alta y se remata?",
+    "question": "¿Cuántos jugadores hay en un equipo de rugby en campo (union)?",
     "options": [
-      "Voleibol",
-      "Hockey",
-      "Balonmano",
-      "Críquet"
+      "15",
+      "11",
+      "18",
+      "13"
     ],
     "correct_index": 0,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿En qué deporte se usa una red alta y se remata?",
+    "options": [
+      "Hockey",
+      "Balonmano",
+      "Críquet",
+      "Voleibol"
+    ],
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país inventó el baloncesto?",
     "options": [
-      "Estados Unidos",
       "Canadá",
+      "Francia",
       "Reino Unido",
-      "Francia"
+      "Estados Unidos"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos anillos tiene la NBA ganados Michael Jordan?",
     "options": [
-      "5",
-      "6",
       "7",
-      "4"
+      "4",
+      "6",
+      "5"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte compite Fernando Alonso?",
     "options": [
-      "Rally",
-      "Fórmula 1",
+      "Nascar",
       "MotoGP",
-      "Nascar"
+      "Rally",
+      "Fórmula 1"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte se practica en Wimbledon?",
     "options": [
-      "Tenis",
       "Críquet",
+      "Tenis",
       "Golf",
       "Rugby"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuánto dura una prórroga en fútbol normalmente (cada parte)?",
     "options": [
-      "10 min",
       "15 min",
+      "5 min",
       "20 min",
-      "5 min"
+      "10 min"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país es conocido por el fútbol samba?",
     "options": [
-      "Argentina",
-      "Brasil",
+      "España",
       "Portugal",
-      "España"
+      "Brasil",
+      "Argentina"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué juego se usa el jaque mate?",
     "options": [
-      "Damas",
       "Ajedrez",
       "Dominó",
+      "Damas",
       "Go"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué ciclista español ganó múltiples Tours de Francia?",
     "options": [
-      "Induráin",
       "Contador",
+      "Purito",
       "Valverde",
-      "Purito"
+      "Induráin"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos puntos vale un tiro libre en baloncesto?",
     "options": [
-      "1",
       "2",
+      "1",
       "3",
       "4"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte se juega en la Super Bowl?",
     "options": [
       "Béisbol",
-      "Fútbol americano",
       "Baloncesto",
+      "Fútbol americano",
       "Hockey"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -596,21 +596,21 @@
   {
     "question": "¿En qué deporte destaca Mireia Belmonte?",
     "options": [
-      "Natación",
-      "Atletismo",
       "Ciclismo",
-      "Tenis"
+      "Tenis",
+      "Natación",
+      "Atletismo"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país ganó el Mundial de 2006?",
     "options": [
       "Italia",
+      "Alemania",
       "Francia",
-      "España",
-      "Alemania"
+      "España"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
@@ -619,33 +619,33 @@
     "question": "¿Cuántos jugadores hay en un equipo de waterpolo en el agua?",
     "options": [
       "6",
-      "7",
       "8",
+      "7",
       "5"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Qué objeto se lanza en lanzamiento de peso?",
-    "options": [
-      "Disco",
-      "Jabalina",
-      "Bala",
-      "Martillo"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
+    "question": "¿Qué objeto se lanza en lanzamiento de peso?",
+    "options": [
+      "Jabalina",
+      "Bala",
+      "Disco",
+      "Martillo"
+    ],
+    "correct_index": 1,
+    "category": "Deportes y Ocio"
+  },
+  {
     "question": "¿En qué deporte se usa una piscina con carriles?",
     "options": [
+      "Waterpolo",
       "Natación",
       "Salto",
-      "Waterpolo",
       "Surf"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
@@ -662,45 +662,45 @@
   {
     "question": "¿Cómo se llama el área del portero en fútbol?",
     "options": [
-      "Círculo central",
       "Área grande",
+      "Círculo central",
       "Banda",
       "Corner"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Qué deporte combina esquí y tiro?",
-    "options": [
-      "Triatlón",
-      "Biatlón",
-      "Decatlón",
-      "Pentatlón"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿En qué deporte se hace un slam dunk?",
-    "options": [
-      "Baloncesto",
-      "Voleibol",
-      "Balonmano",
-      "Tenis"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
+    "question": "¿Qué deporte combina esquí y tiro?",
+    "options": [
+      "Biatlón",
+      "Triatlón",
+      "Decatlón",
+      "Pentatlón"
+    ],
+    "correct_index": 0,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿En qué deporte se hace un slam dunk?",
+    "options": [
+      "Balonmano",
+      "Tenis",
+      "Voleibol",
+      "Baloncesto"
+    ],
+    "correct_index": 3,
+    "category": "Deportes y Ocio"
+  },
+  {
     "question": "¿Qué país ganó la Eurocopa 2012?",
     "options": [
-      "Italia",
-      "España",
       "Alemania",
-      "Portugal"
+      "Portugal",
+      "Italia",
+      "España"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
@@ -708,8 +708,8 @@
     "options": [
       "9",
       "10",
-      "11",
-      "8"
+      "8",
+      "11"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
@@ -717,34 +717,34 @@
   {
     "question": "¿En qué deporte se utiliza un tatami?",
     "options": [
-      "Judo",
-      "Esgrima",
       "Boxeo",
-      "Natación"
+      "Natación",
+      "Esgrima",
+      "Judo"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué piloto es leyenda de MotoGP?",
     "options": [
-      "Valentino Rossi",
-      "Lewis Hamilton",
       "Michael Schumacher",
-      "Fernando Alonso"
+      "Fernando Alonso",
+      "Lewis Hamilton",
+      "Valentino Rossi"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país sede tuvo los Juegos Olímpicos 2016?",
     "options": [
       "China",
+      "Rusia",
       "Brasil",
-      "Reino Unido",
-      "Rusia"
+      "Reino Unido"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -752,8 +752,8 @@
     "options": [
       "2",
       "3",
-      "4",
-      "5"
+      "5",
+      "4"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -761,23 +761,23 @@
   {
     "question": "¿En qué deporte se usan guantes de boxeo?",
     "options": [
-      "Karate",
       "Boxeo",
       "Judo",
+      "Karate",
       "Taekwondo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué selección ganó el Mundial 2014?",
     "options": [
+      "Países Bajos",
       "Argentina",
       "Alemania",
-      "Brasil",
-      "Países Bajos"
+      "Brasil"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -785,8 +785,8 @@
     "options": [
       "Tres asistencias",
       "Tres goles de un jugador",
-      "Tres partidos seguidos",
-      "Tres penaltis"
+      "Tres penaltis",
+      "Tres partidos seguidos"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -794,12 +794,12 @@
   {
     "question": "¿En qué deporte se usa una canasta?",
     "options": [
-      "Baloncesto",
+      "Rugby",
       "Fútbol",
-      "Tenis",
-      "Rugby"
+      "Baloncesto",
+      "Tenis"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -816,10 +816,10 @@
   {
     "question": "¿Cuántos jugadores hay en un equipo de balonmano en pista?",
     "options": [
-      "6",
+      "5",
       "7",
       "8",
-      "5"
+      "6"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -827,23 +827,23 @@
   {
     "question": "¿Qué deporte practica Pau Gasol?",
     "options": [
+      "Natación",
       "Baloncesto",
       "Fútbol",
-      "Tenis",
-      "Natación"
+      "Tenis"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué país nació el aikido?",
     "options": [
+      "Tailandia",
       "China",
       "Japón",
-      "Corea",
-      "Tailandia"
+      "Corea"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -861,53 +861,53 @@
     "question": "¿Cuántos puntos vale una canasta normal en baloncesto?",
     "options": [
       "1",
-      "2",
       "3",
-      "4"
+      "4",
+      "2"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte se asocia con el estadio Santiago Bernabéu?",
     "options": [
-      "Baloncesto",
-      "Fútbol",
+      "Atletismo",
       "Rugby",
-      "Atletismo"
+      "Baloncesto",
+      "Fútbol"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se usa la expresión 'love' para cero?",
     "options": [
+      "Críquet",
       "Bádminton",
       "Tenis",
-      "Golf",
-      "Críquet"
+      "Golf"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país ganó el Mundial femenino 2023?",
     "options": [
-      "Inglaterra",
-      "España",
+      "Suecia",
       "Estados Unidos",
-      "Suecia"
+      "España",
+      "Inglaterra"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos jugadores hay en un equipo de hockey sobre hierba?",
     "options": [
-      "9",
       "10",
+      "12",
       "11",
-      "12"
+      "9"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
@@ -915,12 +915,12 @@
   {
     "question": "¿Qué juego de cartas español usa oros, copas, espadas y bastos?",
     "options": [
-      "Póker",
-      "Baraja española",
       "Bridge",
-      "Uno"
+      "Póker",
+      "Uno",
+      "Baraja española"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   }
 ]

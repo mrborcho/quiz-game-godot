@@ -41,7 +41,8 @@ var stats: Dictionary = {
 	"best_score": 0,
 	"best_total": 0,
 	"total_correct": 0,
-	"total_answered": 0
+	"total_answered": 0,
+	"category_stats": {}
 }
 
 var achievements: Dictionary = {}
@@ -118,8 +119,23 @@ func submit_answer(selected_index: int) -> bool:
 	else:
 		if game_mode == "solo" and solo_mode == "streak":
 			streak = 0
+	_record_category_answer(str(q.get("category", "General")), last_answer_correct)
 	current_question_index += 1
 	return last_answer_correct
+
+func _record_category_answer(category: String, was_correct: bool) -> void:
+	if game_mode != "solo" or solo_mode == "practice":
+		return
+	if not stats.has("category_stats") or typeof(stats["category_stats"]) != TYPE_DICTIONARY:
+		stats["category_stats"] = {}
+	var cs: Dictionary = stats["category_stats"]
+	var entry: Dictionary = {}
+	if cs.has(category) and typeof(cs[category]) == TYPE_DICTIONARY:
+		entry = cs[category]
+	entry["answered"] = int(entry.get("answered", 0)) + 1
+	entry["correct"] = int(entry.get("correct", 0)) + (1 if was_correct else 0)
+	cs[category] = entry
+	stats["category_stats"] = cs
 
 func is_game_over() -> bool:
 	if game_mode == "solo" and solo_mode == "survival":
@@ -268,6 +284,7 @@ func _save_profile_stats(cfg: ConfigFile, index: int, data: Dictionary) -> void:
 	cfg.set_value(section, "total_answered", int(data.get("total_answered", 0)))
 	cfg.set_value(section, "achievements", achievements)
 	cfg.set_value(section, "played_categories", played_categories)
+	cfg.set_value(section, "category_stats", stats.get("category_stats", {}))
 
 func _load_profile_stats(cfg: ConfigFile, index: int) -> Dictionary:
 	var section := _profile_section(index)
@@ -302,6 +319,11 @@ func _load_profile_stats(cfg: ConfigFile, index: int) -> Dictionary:
 	if typeof(loaded_cats) == TYPE_ARRAY:
 		for c in loaded_cats:
 			played_categories.append(str(c))
+	var loaded_cs = cfg.get_value(section, "category_stats", {})
+	if typeof(loaded_cs) == TYPE_DICTIONARY:
+		base["category_stats"] = loaded_cs
+	else:
+		base["category_stats"] = {}
 	return base
 
 func load_data() -> void:
@@ -378,7 +400,8 @@ func reset_stats() -> void:
 		"best_score": 0,
 		"best_total": 0,
 		"total_correct": 0,
-		"total_answered": 0
+		"total_answered": 0,
+		"category_stats": {}
 	}
 	achievements = {}
 	played_categories = []

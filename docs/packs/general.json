@@ -3,31 +3,31 @@
     "question": "¿Cuál es la capital de Francia?",
     "options": [
       "Madrid",
-      "París",
       "Roma",
+      "París",
       "Berlín"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿En qué continente se encuentra Egipto?",
     "options": [
-      "Asia",
-      "África",
       "Europa",
-      "Oceanía"
+      "Oceanía",
+      "África",
+      "Asia"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es el río más largo del mundo?",
     "options": [
-      "Nilo",
+      "Misisipi",
       "Amazonas",
       "Yangtsé",
-      "Misisipi"
+      "Nilo"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -36,20 +36,20 @@
     "question": "¿Cuál es el país más grande del mundo por superficie?",
     "options": [
       "Canadá",
-      "China",
       "Rusia",
-      "Estados Unidos"
+      "Estados Unidos",
+      "China"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Japón?",
     "options": [
-      "Seúl",
       "Pekín",
+      "Bangkok",
       "Tokio",
-      "Bangkok"
+      "Seúl"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -58,19 +58,19 @@
     "question": "¿Qué cordillera separa España de Francia?",
     "options": [
       "Los Alpes",
-      "Los Pirineos",
       "Los Cárpatos",
-      "Los Apeninos"
+      "Los Apeninos",
+      "Los Pirineos"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es el océano más grande de la Tierra?",
     "options": [
-      "Atlántico",
-      "Índico",
       "Ártico",
+      "Índico",
+      "Atlántico",
       "Pacífico"
     ],
     "correct_index": 3,
@@ -79,21 +79,21 @@
   {
     "question": "¿En qué país se encuentra la ciudad de Estambul?",
     "options": [
-      "Grecia",
       "Turquía",
-      "Bulgaria",
-      "Rumanía"
+      "Grecia",
+      "Rumanía",
+      "Bulgaria"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Australia?",
     "options": [
-      "Sídney",
+      "Perth",
       "Melbourne",
       "Canberra",
-      "Perth"
+      "Sídney"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -101,10 +101,10 @@
   {
     "question": "¿Qué país tiene forma de bota?",
     "options": [
-      "Grecia",
-      "Italia",
       "Portugal",
-      "Croacia"
+      "Italia",
+      "Croacia",
+      "Grecia"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -114,164 +114,164 @@
     "options": [
       "Sahara",
       "Gobi",
-      "Antártico",
-      "Arábigo"
+      "Arábigo",
+      "Antártico"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país se encuentra Machu Picchu?",
     "options": [
       "Bolivia",
-      "Perú",
       "Chile",
-      "Ecuador"
+      "Ecuador",
+      "Perú"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Canadá?",
     "options": [
+      "Ottawa",
       "Toronto",
       "Vancouver",
-      "Ottawa",
       "Montreal"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Qué mar baña la costa este de España?",
     "options": [
+      "Mar Negro",
       "Mar Cantábrico",
       "Mar Mediterráneo",
-      "Mar del Norte",
-      "Mar Negro"
+      "Mar del Norte"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es el monte más alto del mundo?",
     "options": [
-      "K2",
       "Everest",
+      "Mont Blanc",
       "Kilimanjaro",
-      "Mont Blanc"
+      "K2"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país se encuentra la Torre Eiffel?",
     "options": [
-      "Italia",
       "España",
       "Francia",
-      "Alemania"
-    ],
-    "correct_index": 2,
-    "category": "Geografía"
-  },
-  {
-    "question": "¿Cuál es la capital de Argentina?",
-    "options": [
-      "Santiago",
-      "Lima",
-      "Buenos Aires",
-      "Montevideo"
-    ],
-    "correct_index": 2,
-    "category": "Geografía"
-  },
-  {
-    "question": "¿Cuántos continentes hay en el mundo?",
-    "options": [
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "correct_index": 2,
-    "category": "Geografía"
-  },
-  {
-    "question": "¿Qué país es conocido como la tierra del sol naciente?",
-    "options": [
-      "China",
-      "Japón",
-      "Corea del Sur",
-      "Tailandia"
+      "Alemania",
+      "Italia"
     ],
     "correct_index": 1,
     "category": "Geografía"
   },
   {
-    "question": "¿Cuál es la capital de México?",
+    "question": "¿Cuál es la capital de Argentina?",
     "options": [
-      "Guadalajara",
-      "Monterrey",
-      "Cancún",
-      "Ciudad de México"
+      "Lima",
+      "Montevideo",
+      "Santiago",
+      "Buenos Aires"
     ],
     "correct_index": 3,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuántos continentes hay en el mundo?",
+    "options": [
+      "6",
+      "5",
+      "8",
+      "7"
+    ],
+    "correct_index": 3,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país es conocido como la tierra del sol naciente?",
+    "options": [
+      "Japón",
+      "China",
+      "Corea del Sur",
+      "Tailandia"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de México?",
+    "options": [
+      "Ciudad de México",
+      "Monterrey",
+      "Guadalajara",
+      "Cancún"
+    ],
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿En qué océano se encuentran las islas Maldivas?",
     "options": [
       "Atlántico",
+      "Ártico",
       "Pacífico",
-      "Índico",
-      "Ártico"
+      "Índico"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es el país más poblado del mundo?",
     "options": [
-      "India",
       "China",
+      "India",
       "Estados Unidos",
       "Indonesia"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Geografía"
   },
   {
     "question": "¿Qué río pasa por Londres?",
     "options": [
       "Sena",
-      "Támesis",
       "Danubio",
+      "Támesis",
       "Rin"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Portugal?",
     "options": [
+      "Coímbra",
       "Oporto",
       "Lisboa",
-      "Coímbra",
       "Faro"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país se encuentra el Gran Cañón?",
     "options": [
-      "México",
-      "Estados Unidos",
       "Canadá",
-      "Australia"
+      "México",
+      "Australia",
+      "Estados Unidos"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
@@ -288,32 +288,32 @@
   {
     "question": "¿Qué isla es la más grande del mundo?",
     "options": [
-      "Madagascar",
       "Groenlandia",
+      "Madagascar",
       "Borneo",
       "Nueva Guinea"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Italia?",
     "options": [
-      "Milán",
-      "Venecia",
+      "Nápoles",
       "Roma",
-      "Nápoles"
+      "Venecia",
+      "Milán"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país se encuentra la Sagrada Familia?",
     "options": [
-      "Portugal",
+      "Italia",
       "España",
-      "Francia",
-      "Italia"
+      "Portugal",
+      "Francia"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -321,10 +321,10 @@
   {
     "question": "¿Cuál es el lago más profundo del mundo?",
     "options": [
+      "Lago Tanganica",
       "Lago Superior",
-      "Lago Victoria",
       "Lago Baikal",
-      "Lago Tanganica"
+      "Lago Victoria"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -343,23 +343,23 @@
   {
     "question": "¿Cuál es la capital de Brasil?",
     "options": [
-      "Río de Janeiro",
       "São Paulo",
       "Brasilia",
+      "Río de Janeiro",
       "Salvador"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Geografía"
   },
   {
     "question": "¿En qué continente está Chile?",
     "options": [
-      "América del Norte",
       "América del Sur",
       "África",
+      "América del Norte",
       "Asia"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
@@ -377,9 +377,9 @@
     "question": "¿En qué año llegó Cristóbal Colón a América?",
     "options": [
       "1492",
-      "1502",
+      "1512",
       "1488",
-      "1512"
+      "1502"
     ],
     "correct_index": 0,
     "category": "Historia"
@@ -388,41 +388,41 @@
     "question": "¿Quién fue el primer presidente de Estados Unidos?",
     "options": [
       "Abraham Lincoln",
-      "George Washington",
       "Thomas Jefferson",
-      "John Adams"
+      "John Adams",
+      "George Washington"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿En qué año comenzó la Segunda Guerra Mundial?",
     "options": [
+      "1941",
       "1914",
       "1939",
-      "1941",
       "1936"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué civilización construyó las pirámides de Giza?",
     "options": [
       "Romanos",
-      "Griegos",
       "Egipcios",
+      "Griegos",
       "Mayas"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Napoleón Bonaparte?",
     "options": [
-      "Un rey inglés",
-      "Un emperador francés",
       "Un zar ruso",
+      "Un emperador francés",
+      "Un rey inglés",
       "Un explorador español"
     ],
     "correct_index": 1,
@@ -431,53 +431,53 @@
   {
     "question": "¿En qué año cayó el Muro de Berlín?",
     "options": [
-      "1987",
       "1989",
+      "1985",
       "1991",
-      "1985"
+      "1987"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Qué imperio gobernó Roma durante siglos?",
     "options": [
-      "Imperio Persa",
       "Imperio Romano",
       "Imperio Otomano",
-      "Imperio Mongol"
+      "Imperio Mongol",
+      "Imperio Persa"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Cleopatra?",
     "options": [
-      "Una reina de Egipto",
-      "Una emperatriz romana",
       "Una diosa griega",
-      "Una reina española"
+      "Una emperatriz romana",
+      "Una reina española",
+      "Una reina de Egipto"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿En qué año llegó el ser humano a la Luna?",
     "options": [
       "1965",
+      "1959",
       "1969",
-      "1972",
-      "1959"
+      "1972"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué guerra enfrentó a norte y sur en Estados Unidos?",
     "options": [
-      "Guerra de Independencia",
-      "Guerra Civil",
       "Guerra Fría",
+      "Guerra Civil",
+      "Guerra de Independencia",
       "Guerra de Vietnam"
     ],
     "correct_index": 1,
@@ -487,86 +487,86 @@
     "question": "¿Quién pintó la bóveda de la Capilla Sixtina?",
     "options": [
       "Leonardo da Vinci",
-      "Miguel Ángel",
       "Rafael",
+      "Miguel Ángel",
       "Donatello"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿En qué siglo ocurrió la Revolución Francesa?",
     "options": [
-      "XVII",
       "XVIII",
+      "XVI",
       "XIX",
-      "XVI"
+      "XVII"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Qué país fue gobernado por Adolf Hitler?",
     "options": [
       "Italia",
-      "Alemania",
       "Austria",
-      "Rusia"
+      "Rusia",
+      "Alemania"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Cómo se llamaba el barco famoso que se hundió en 1912?",
     "options": [
+      "Olympic",
       "Lusitania",
-      "Titanic",
       "Britannic",
-      "Olympic"
+      "Titanic"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Julio César?",
     "options": [
-      "Un filósofo griego",
-      "Un líder romano",
+      "Un rey persa",
       "Un faraón egipcio",
-      "Un rey persa"
+      "Un filósofo griego",
+      "Un líder romano"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué civilización antigua habitó en la actual Grecia?",
     "options": [
+      "Azteca",
       "Vikinga",
-      "Griega",
       "Inca",
-      "Azteca"
+      "Griega"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿En qué año terminó la Primera Guerra Mundial?",
     "options": [
-      "1916",
-      "1918",
+      "1922",
       "1920",
-      "1922"
+      "1918",
+      "1916"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue la Reina Isabel I?",
     "options": [
-      "Reina de Francia",
+      "Reina de Portugal",
       "Reina de Inglaterra",
       "Reina de España",
-      "Reina de Portugal"
+      "Reina de Francia"
     ],
     "correct_index": 1,
     "category": "Historia"
@@ -574,31 +574,31 @@
   {
     "question": "¿Qué invento popularizó Johannes Gutenberg?",
     "options": [
-      "La brújula",
       "La imprenta",
+      "La máquina de vapor",
       "El telescopio",
-      "La máquina de vapor"
+      "La brújula"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿En qué país se originaron los Juegos Olímpicos antiguos?",
     "options": [
-      "Italia",
       "Grecia",
+      "Italia",
       "Egipto",
       "Turquía"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Simón Bolívar?",
     "options": [
-      "Un conquistador español",
-      "Un libertador de América",
       "Un emperador brasileño",
+      "Un libertador de América",
+      "Un conquistador español",
       "Un explorador portugués"
     ],
     "correct_index": 1,
@@ -607,10 +607,10 @@
   {
     "question": "¿Qué muro dividió Berlín durante la Guerra Fría?",
     "options": [
-      "Muro de Adriano",
-      "Muro de Berlín",
       "Gran Muralla",
-      "Muro de los Lamentos"
+      "Muro de Berlín",
+      "Muro de los Lamentos",
+      "Muro de Adriano"
     ],
     "correct_index": 1,
     "category": "Historia"
@@ -619,8 +619,8 @@
     "question": "¿En qué año se firmó la Declaración de Independencia de EE. UU.?",
     "options": [
       "1776",
-      "1789",
       "1804",
+      "1789",
       "1750"
     ],
     "correct_index": 0,
@@ -629,43 +629,43 @@
   {
     "question": "¿Quién fue Mahatma Gandhi?",
     "options": [
-      "Un líder pacifista indio",
-      "Un emperador chino",
       "Un general japonés",
+      "Un emperador chino",
+      "Un líder pacifista indio",
       "Un rey africano"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué civilización precolombina construyó Tenochtitlán?",
     "options": [
+      "Olmeca",
       "Maya",
-      "Azteca",
       "Inca",
-      "Olmeca"
+      "Azteca"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Cuál fue una de las primeras civilizaciones de la historia?",
     "options": [
+      "Griega",
       "Egipcia",
       "Sumeria",
-      "Romana",
-      "Griega"
+      "Romana"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién descubrió la penicilina?",
     "options": [
-      "Louis Pasteur",
+      "Isaac Newton",
       "Alexander Fleming",
       "Marie Curie",
-      "Isaac Newton"
+      "Louis Pasteur"
     ],
     "correct_index": 1,
     "category": "Historia"
@@ -673,42 +673,42 @@
   {
     "question": "¿En qué año empezó la Revolución Rusa?",
     "options": [
+      "1899",
       "1905",
-      "1917",
       "1923",
-      "1899"
+      "1917"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué país lanzó el Sputnik en 1957?",
     "options": [
-      "Estados Unidos",
       "Unión Soviética",
-      "China",
-      "Alemania"
+      "Alemania",
+      "Estados Unidos",
+      "China"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Juana de Arco?",
     "options": [
-      "Una reina francesa",
       "Una heroína militar francesa",
       "Una científica",
+      "Una reina francesa",
       "Una escritora inglesa"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Qué tratado puso fin a la Primera Guerra Mundial?",
     "options": [
-      "Tratado de París",
-      "Tratado de Versalles",
       "Tratado de Roma",
+      "Tratado de Versalles",
+      "Tratado de París",
       "Tratado de Madrid"
     ],
     "correct_index": 1,
@@ -718,19 +718,19 @@
     "question": "¿Qué expedición completó la primera vuelta al mundo?",
     "options": [
       "Colón",
-      "Magallanes-Elcano",
+      "Marco Polo",
       "Vasco da Gama",
-      "Marco Polo"
+      "Magallanes-Elcano"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿En qué país nació Adolf Hitler?",
     "options": [
-      "Alemania",
-      "Austria",
       "Suiza",
+      "Austria",
+      "Alemania",
       "Polonia"
     ],
     "correct_index": 1,
@@ -739,100 +739,100 @@
   {
     "question": "¿Qué era la Ruta de la Seda?",
     "options": [
-      "Una carretera romana",
-      "Una red comercial entre Asia y Europa",
       "Una ruta marítima vikinga",
-      "Un camino inca"
+      "Un camino inca",
+      "Una red comercial entre Asia y Europa",
+      "Una carretera romana"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Cuál es el planeta más cercano al Sol?",
     "options": [
-      "Venus",
       "Mercurio",
-      "Marte",
-      "Tierra"
+      "Venus",
+      "Tierra",
+      "Marte"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué gas respiran principalmente los seres humanos?",
     "options": [
       "Hidrógeno",
-      "Oxígeno",
       "Dióxido de carbono",
+      "Oxígeno",
       "Helio"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántos huesos tiene el cuerpo humano adulto?",
     "options": [
+      "256",
       "106",
       "206",
-      "306",
-      "256"
+      "306"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el animal terrestre más rápido?",
     "options": [
-      "León",
       "Guepardo",
+      "Antílope",
       "Caballo",
-      "Antílope"
+      "León"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué planeta es conocido como el planeta rojo?",
     "options": [
+      "Saturno",
       "Júpiter",
-      "Marte",
       "Venus",
-      "Saturno"
+      "Marte"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es la fórmula química del agua?",
     "options": [
-      "CO2",
       "H2O",
+      "CO2",
       "O2",
       "NaCl"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué órgano bombea la sangre por el cuerpo?",
     "options": [
+      "Hígado",
       "Pulmón",
       "Cerebro",
-      "Corazón",
-      "Hígado"
+      "Corazón"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántas patas tiene una araña?",
     "options": [
       "6",
-      "8",
+      "12",
       "10",
-      "12"
+      "8"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
@@ -840,8 +840,8 @@
     "options": [
       "Magnetismo",
       "Gravedad",
-      "Fricción",
-      "Inercia"
+      "Inercia",
+      "Fricción"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -849,144 +849,144 @@
   {
     "question": "¿Cuál es el mamífero más grande del mundo?",
     "options": [
-      "Elefante",
       "Ballena azul",
       "Jirafa",
+      "Elefante",
       "Rinoceronte"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué parte de la planta realiza la fotosíntesis principalmente?",
     "options": [
+      "Flor",
       "Raíz",
-      "Hoja",
       "Tallo",
-      "Flor"
+      "Hoja"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el metal líquido a temperatura ambiente?",
     "options": [
-      "Hierro",
       "Mercurio",
-      "Aluminio",
-      "Plomo"
+      "Hierro",
+      "Plomo",
+      "Aluminio"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántos planetas tiene el sistema solar?",
     "options": [
+      "10",
       "7",
-      "8",
       "9",
-      "10"
+      "8"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué animal pone huevos y es mamífero?",
     "options": [
-      "Delfín",
       "Ornitorrinco",
-      "Murciélago",
-      "Foca"
+      "Delfín",
+      "Foca",
+      "Murciélago"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
     "options": [
       "Oxígeno",
-      "Nitrógeno",
       "Dióxido de carbono",
+      "Nitrógeno",
       "Argón"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué instrumento mide la temperatura?",
     "options": [
-      "Barómetro",
-      "Termómetro",
       "Brújula",
-      "Higrómetro"
+      "Barómetro",
+      "Higrómetro",
+      "Termómetro"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuánto tarda la Tierra en dar una vuelta al Sol?",
     "options": [
-      "24 horas",
-      "30 días",
       "365 días",
-      "12 horas"
-    ],
-    "correct_index": 2,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Qué vitamina produce el cuerpo con la luz solar?",
-    "options": [
-      "Vitamina A",
-      "Vitamina C",
-      "Vitamina D",
-      "Vitamina B12"
-    ],
-    "correct_index": 2,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Cuál es el órgano más grande del cuerpo humano?",
-    "options": [
-      "Corazón",
-      "Hígado",
-      "Piel",
-      "Cerebro"
-    ],
-    "correct_index": 2,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Qué tipo de animal es una ballena?",
-    "options": [
-      "Pez",
-      "Mamífero",
-      "Reptil",
-      "Anfibio"
-    ],
-    "correct_index": 1,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Cuál es la velocidad aproximada de la luz?",
-    "options": [
-      "300.000 km/s",
-      "150.000 km/s",
-      "1.000 km/s",
-      "30.000 km/s"
+      "12 horas",
+      "24 horas",
+      "30 días"
     ],
     "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
-    "question": "¿Qué planeta tiene anillos muy visibles?",
+    "question": "¿Qué vitamina produce el cuerpo con la luz solar?",
     "options": [
-      "Marte",
-      "Saturno",
-      "Venus",
-      "Mercurio"
+      "Vitamina C",
+      "Vitamina A",
+      "Vitamina B12",
+      "Vitamina D"
+    ],
+    "correct_index": 3,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "options": [
+      "Cerebro",
+      "Piel",
+      "Corazón",
+      "Hígado"
     ],
     "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué tipo de animal es una ballena?",
+    "options": [
+      "Anfibio",
+      "Reptil",
+      "Mamífero",
+      "Pez"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es la velocidad aproximada de la luz?",
+    "options": [
+      "30.000 km/s",
+      "300.000 km/s",
+      "1.000 km/s",
+      "150.000 km/s"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta tiene anillos muy visibles?",
+    "options": [
+      "Saturno",
+      "Venus",
+      "Mercurio",
+      "Marte"
+    ],
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
@@ -994,8 +994,8 @@
     "options": [
       "Condensación",
       "Evaporación",
-      "Congelación",
-      "Fusión"
+      "Fusión",
+      "Congelación"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -1003,34 +1003,34 @@
   {
     "question": "¿Qué ciencia estudia los seres vivos?",
     "options": [
+      "Química",
       "Geología",
-      "Biología",
       "Física",
-      "Química"
+      "Biología"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántos lados tiene un hexágono?",
     "options": [
       "5",
-      "6",
+      "8",
       "7",
-      "8"
+      "6"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el hueso más largo del cuerpo humano?",
     "options": [
       "Húmero",
-      "Fémur",
+      "Radio",
       "Tibia",
-      "Radio"
+      "Fémur"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
@@ -1038,8 +1038,8 @@
     "options": [
       "Iguana",
       "Camaleón",
-      "Cocodrilo",
-      "Salamandra"
+      "Salamandra",
+      "Cocodrilo"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -1047,31 +1047,31 @@
   {
     "question": "¿Qué planeta es el más grande del sistema solar?",
     "options": [
+      "Urano",
       "Saturno",
       "Júpiter",
-      "Neptuno",
-      "Urano"
+      "Neptuno"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el símbolo químico del oro?",
     "options": [
+      "Or",
       "Go",
       "Au",
-      "Ag",
-      "Or"
+      "Ag"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué usan las abejas para hacer miel?",
     "options": [
-      "Agua",
-      "Néctar",
       "Polen",
+      "Néctar",
+      "Agua",
       "Hojas"
     ],
     "correct_index": 1,
@@ -1080,31 +1080,31 @@
   {
     "question": "¿Cuántos minutos tiene una hora?",
     "options": [
-      "30",
-      "45",
+      "90",
       "60",
-      "90"
-    ],
-    "correct_index": 2,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Qué parte del cuerpo humano controla el sistema nervioso?",
-    "options": [
-      "Corazón",
-      "Cerebro",
-      "Estómago",
-      "Pulmones"
+      "30",
+      "45"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
   },
   {
+    "question": "¿Qué parte del cuerpo humano controla el sistema nervioso?",
+    "options": [
+      "Estómago",
+      "Corazón",
+      "Pulmones",
+      "Cerebro"
+    ],
+    "correct_index": 3,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
     "question": "¿Cómo se llama la galaxia donde está la Tierra?",
     "options": [
-      "Andrómeda",
-      "Vía Láctea",
       "Sombrero",
+      "Vía Láctea",
+      "Andrómeda",
       "Triángulo"
     ],
     "correct_index": 1,
@@ -1113,23 +1113,23 @@
   {
     "question": "¿Qué animal es el más grande que ha existido?",
     "options": [
-      "Mamut",
-      "Ballena azul",
       "Tiranosaurio rex",
-      "Megalodón"
+      "Megalodón",
+      "Ballena azul",
+      "Mamut"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Quién escribió 'Don Quijote de la Mancha'?",
     "options": [
       "Lope de Vega",
-      "Miguel de Cervantes",
+      "Quevedo",
       "Garcilaso de la Vega",
-      "Quevedo"
+      "Miguel de Cervantes"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
@@ -1137,8 +1137,8 @@
     "options": [
       "Miguel Ángel",
       "Leonardo da Vinci",
-      "Pablo Picasso",
-      "Vincent van Gogh"
+      "Vincent van Gogh",
+      "Pablo Picasso"
     ],
     "correct_index": 1,
     "category": "Arte y Literatura"
@@ -1146,32 +1146,32 @@
   {
     "question": "¿Quién escribió 'Cien años de soledad'?",
     "options": [
+      "Jorge Luis Borges",
       "Mario Vargas Llosa",
-      "Gabriel García Márquez",
       "Julio Cortázar",
-      "Jorge Luis Borges"
+      "Gabriel García Márquez"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué artista español pintó el Guernica?",
     "options": [
+      "Joan Miró",
       "Salvador Dalí",
       "Pablo Picasso",
-      "Joan Miró",
       "Velázquez"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Romeo y Julieta'?",
     "options": [
-      "Charles Dickens",
-      "William Shakespeare",
       "Oscar Wilde",
-      "Jane Austen"
+      "William Shakespeare",
+      "Jane Austen",
+      "Charles Dickens"
     ],
     "correct_index": 1,
     "category": "Arte y Literatura"
@@ -1179,43 +1179,43 @@
   {
     "question": "¿En qué museo está la Mona Lisa?",
     "options": [
-      "Museo del Prado",
       "Louvre",
-      "British Museum",
-      "MET"
-    ],
-    "correct_index": 1,
-    "category": "Arte y Literatura"
-  },
-  {
-    "question": "¿Quién escribió 'La Odisea'?",
-    "options": [
-      "Homero",
-      "Sófocles",
-      "Platón",
-      "Virgilio"
+      "MET",
+      "Museo del Prado",
+      "British Museum"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
   },
   {
+    "question": "¿Quién escribió 'La Odisea'?",
+    "options": [
+      "Platón",
+      "Virgilio",
+      "Sófocles",
+      "Homero"
+    ],
+    "correct_index": 3,
+    "category": "Arte y Literatura"
+  },
+  {
     "question": "¿Qué pintor se cortó una oreja?",
     "options": [
-      "Claude Monet",
-      "Vincent van Gogh",
       "Paul Cézanne",
-      "Rembrandt"
+      "Rembrandt",
+      "Vincent van Gogh",
+      "Claude Monet"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Harry Potter'?",
     "options": [
-      "J.R.R. Tolkien",
-      "J.K. Rowling",
       "George R.R. Martin",
-      "C.S. Lewis"
+      "J.K. Rowling",
+      "C.S. Lewis",
+      "J.R.R. Tolkien"
     ],
     "correct_index": 1,
     "category": "Arte y Literatura"
@@ -1224,31 +1224,31 @@
     "question": "¿Qué obra famosa pintó Botticelli?",
     "options": [
       "La última cena",
+      "Las meninas",
       "El nacimiento de Venus",
-      "La noche estrellada",
-      "Las meninas"
+      "La noche estrellada"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'El Principito'?",
     "options": [
-      "Antoine de Saint-Exupéry",
       "Julio Verne",
       "Victor Hugo",
-      "Albert Camus"
+      "Albert Camus",
+      "Antoine de Saint-Exupéry"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó 'Las meninas'?",
     "options": [
-      "Goya",
+      "Murillo",
       "Velázquez",
-      "El Greco",
-      "Murillo"
+      "Goya",
+      "El Greco"
     ],
     "correct_index": 1,
     "category": "Arte y Literatura"
@@ -1256,23 +1256,23 @@
   {
     "question": "¿Qué autor creó a Sherlock Holmes?",
     "options": [
-      "Agatha Christie",
       "Arthur Conan Doyle",
+      "Jules Verne",
       "Edgar Allan Poe",
-      "Jules Verne"
+      "Agatha Christie"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió '1984'?",
     "options": [
-      "Aldous Huxley",
       "George Orwell",
+      "Aldous Huxley",
       "Ray Bradbury",
       "H.G. Wells"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Arte y Literatura"
   },
   {
@@ -1290,9 +1290,9 @@
     "question": "¿Quién escribió 'La Divina Comedia'?",
     "options": [
       "Dante Alighieri",
-      "Petrarca",
       "Boccaccio",
-      "Maquiavelo"
+      "Maquiavelo",
+      "Petrarca"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -1300,21 +1300,21 @@
   {
     "question": "¿Qué compositor escribió la Novena Sinfonía?",
     "options": [
-      "Mozart",
       "Beethoven",
-      "Bach",
-      "Chopin"
+      "Chopin",
+      "Mozart",
+      "Bach"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién es el autor de 'El Señor de los Anillos'?",
     "options": [
-      "C.S. Lewis",
+      "George Orwell",
       "J.R.R. Tolkien",
-      "J.K. Rowling",
-      "George Orwell"
+      "C.S. Lewis",
+      "J.K. Rowling"
     ],
     "correct_index": 1,
     "category": "Arte y Literatura"
@@ -1322,78 +1322,78 @@
   {
     "question": "¿Qué pintura es famosa por la sonrisa de su protagonista?",
     "options": [
-      "La joven de la perla",
-      "La Mona Lisa",
       "Las meninas",
-      "El grito"
+      "La joven de la perla",
+      "El grito",
+      "La Mona Lisa"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Platero y yo'?",
     "options": [
+      "Federico García Lorca",
       "Juan Ramón Jiménez",
       "Antonio Machado",
-      "Federico García Lorca",
       "Rafael Alberti"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué artista pintó 'La noche estrellada'?",
     "options": [
+      "Dalí",
       "Monet",
-      "Van Gogh",
       "Picasso",
-      "Dalí"
+      "Van Gogh"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Crimen y castigo'?",
     "options": [
-      "León Tolstói",
-      "Fiódor Dostoyevski",
       "Antón Chéjov",
-      "Nikolái Gógol"
+      "Nikolái Gógol",
+      "Fiódor Dostoyevski",
+      "León Tolstói"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿En qué ciudad está el Museo del Prado?",
     "options": [
-      "Barcelona",
-      "Madrid",
+      "Valencia",
       "Sevilla",
-      "Valencia"
+      "Barcelona",
+      "Madrid"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién compuso 'Las cuatro estaciones'?",
     "options": [
-      "Vivaldi",
       "Mozart",
       "Bach",
-      "Handel"
+      "Handel",
+      "Vivaldi"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'La casa de Bernarda Alba'?",
     "options": [
+      "Valle-Inclán",
       "Antonio Machado",
       "Federico García Lorca",
-      "Miguel de Unamuno",
-      "Valle-Inclán"
+      "Miguel de Unamuno"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
@@ -1401,8 +1401,8 @@
     "options": [
       "Donatello",
       "Miguel Ángel",
-      "Bernini",
-      "Rodin"
+      "Rodin",
+      "Bernini"
     ],
     "correct_index": 1,
     "category": "Arte y Literatura"
@@ -1410,32 +1410,32 @@
   {
     "question": "¿Quién escribió 'Moby Dick'?",
     "options": [
-      "Mark Twain",
       "Herman Melville",
+      "Mark Twain",
       "Ernest Hemingway",
       "Jack London"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué autor español popularizó la figura de Don Juan Tenorio en su obra homónima?",
     "options": [
-      "Tirso de Molina",
       "José Zorrilla",
-      "Lope de Vega",
-      "Calderón de la Barca"
+      "Tirso de Molina",
+      "Calderón de la Barca",
+      "Lope de Vega"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó 'El grito'?",
     "options": [
       "Edvard Munch",
+      "Renoir",
       "Klimt",
-      "Monet",
-      "Renoir"
+      "Monet"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -1443,86 +1443,86 @@
   {
     "question": "¿Qué novela comienza con 'En un lugar de la Mancha...'?",
     "options": [
+      "La Celestina",
       "Lazarillo de Tormes",
       "Don Quijote de la Mancha",
-      "La Celestina",
       "El Cid"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Orgullo y prejuicio'?",
     "options": [
       "Emily Brontë",
-      "Jane Austen",
+      "Virginia Woolf",
       "Mary Shelley",
-      "Virginia Woolf"
+      "Jane Austen"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué estilo arquitectónico tiene la catedral de Notre Dame de París?",
     "options": [
       "Barroco",
-      "Gótico",
       "Románico",
+      "Gótico",
       "Neoclásico"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién fue Frida Kahlo?",
     "options": [
-      "Una escritora mexicana",
-      "Una pintora mexicana",
       "Una cantante mexicana",
-      "Una actriz mexicana"
+      "Una actriz mexicana",
+      "Una pintora mexicana",
+      "Una escritora mexicana"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué escritor creó el personaje de Drácula?",
     "options": [
-      "Mary Shelley",
-      "Bram Stoker",
       "Edgar Allan Poe",
-      "H.P. Lovecraft"
+      "H.P. Lovecraft",
+      "Mary Shelley",
+      "Bram Stoker"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Cuántos jugadores hay en un equipo de fútbol en el campo?",
     "options": [
-      "9",
       "10",
-      "11",
-      "12"
+      "12",
+      "9",
+      "11"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se usa una raqueta y una pelota amarilla?",
     "options": [
-      "Bádminton",
       "Tenis",
+      "Squash",
       "Ping pong",
-      "Squash"
+      "Bádminton"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
     "options": [
-      "2",
-      "4",
       "6",
+      "4",
+      "2",
       "8"
     ],
     "correct_index": 1,
@@ -1531,23 +1531,23 @@
   {
     "question": "¿Qué país ganó el Mundial de Fútbol de 2010?",
     "options": [
+      "Argentina",
       "Brasil",
       "Alemania",
-      "España",
-      "Argentina"
+      "España"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte destacó Michael Jordan?",
     "options": [
-      "Béisbol",
       "Baloncesto",
+      "Golf",
       "Fútbol americano",
-      "Golf"
+      "Béisbol"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
@@ -1564,89 +1564,89 @@
   {
     "question": "¿Qué deporte practica Rafael Nadal?",
     "options": [
-      "Fútbol",
       "Tenis",
-      "Baloncesto",
-      "Ciclismo"
+      "Fútbol",
+      "Ciclismo",
+      "Baloncesto"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué país se originó el judo?",
     "options": [
-      "China",
-      "Japón",
       "Corea",
-      "Tailandia"
+      "China",
+      "Tailandia",
+      "Japón"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos aros hay en el símbolo olímpico?",
     "options": [
       "4",
+      "7",
       "5",
-      "6",
-      "7"
+      "6"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué selección ganó el Mundial de Fútbol 2022?",
     "options": [
-      "Francia",
-      "Argentina",
       "Brasil",
-      "Croacia"
+      "Francia",
+      "Croacia",
+      "Argentina"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se utiliza un puck?",
     "options": [
-      "Hockey sobre hielo",
-      "Rugby",
+      "Críquet",
       "Béisbol",
-      "Críquet"
+      "Hockey sobre hielo",
+      "Rugby"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuánto dura un partido de fútbol (tiempo reglamentario)?",
     "options": [
-      "80 minutos",
       "90 minutos",
-      "100 minutos",
-      "70 minutos"
+      "80 minutos",
+      "70 minutos",
+      "100 minutos"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué futbolista es conocido como 'La Pulga'?",
     "options": [
-      "Cristiano Ronaldo",
       "Lionel Messi",
+      "Cristiano Ronaldo",
       "Neymar",
       "Mbappé"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se compite en el Tour de Francia?",
     "options": [
-      "Atletismo",
       "Ciclismo",
+      "Atletismo",
       "Natación",
       "Automovilismo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
@@ -1654,8 +1654,8 @@
     "options": [
       "5",
       "6",
-      "7",
-      "4"
+      "4",
+      "7"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
@@ -1663,45 +1663,45 @@
   {
     "question": "¿Qué país inventó el fútbol moderno?",
     "options": [
-      "Brasil",
-      "Inglaterra",
+      "Italia",
       "España",
-      "Italia"
+      "Brasil",
+      "Inglaterra"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué pieza de ajedrez se mueve en forma de L?",
     "options": [
-      "Alfil",
-      "Torre",
+      "Peón",
       "Caballo",
-      "Peón"
+      "Alfil",
+      "Torre"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se realiza un 'home run'?",
     "options": [
-      "Fútbol",
-      "Béisbol",
+      "Balonmano",
       "Rugby",
-      "Balonmano"
+      "Fútbol",
+      "Béisbol"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué nadador tiene más medallas olímpicas?",
     "options": [
-      "Mark Spitz",
       "Michael Phelps",
+      "Mark Spitz",
       "Ian Thorpe",
       "Ryan Lochte"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
@@ -1718,42 +1718,42 @@
   {
     "question": "¿En qué deporte se usa una tabla sobre olas?",
     "options": [
-      "Skate",
       "Surf",
+      "Skate",
       "Snowboard",
       "Esquí"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos sets hay que ganar para vencer en un Grand Slam masculino?",
     "options": [
-      "2",
       "3",
+      "5",
       "4",
-      "5"
+      "2"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país es famoso por el sumo?",
     "options": [
+      "Corea",
       "China",
       "Japón",
-      "Mongolia",
-      "Corea"
+      "Mongolia"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué arte marcial brasileña combina lucha y danza?",
     "options": [
-      "Karate",
-      "Capoeira",
       "Taekwondo",
+      "Capoeira",
+      "Karate",
       "Jiu-jitsu"
     ],
     "correct_index": 1,
@@ -1762,23 +1762,23 @@
   {
     "question": "¿Cuántos minutos dura un cuarto en baloncesto FIBA?",
     "options": [
-      "10",
       "12",
       "15",
+      "10",
       "20"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte compite un portero?",
     "options": [
+      "Atletismo",
       "Tenis",
-      "Fútbol",
       "Golf",
-      "Atletismo"
+      "Fútbol"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
@@ -1795,56 +1795,56 @@
   {
     "question": "¿Cómo se llama la carrera de ciclismo más famosa de Francia?",
     "options": [
-      "Giro de Italia",
-      "Tour de Francia",
       "Vuelta a España",
-      "París-Roubaix"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Qué deporte practica Simone Biles?",
-    "options": [
-      "Natación",
-      "Gimnasia artística",
-      "Atletismo",
-      "Patinaje"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿En qué juego de mesa hay propiedades como 'Paseo del Prado' (versión española)?",
-    "options": [
-      "Risk",
-      "Monopoly",
-      "Cluedo",
-      "Trivial"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Cuántos hoyos tiene un campo de golf estándar?",
-    "options": [
-      "9",
-      "12",
-      "18",
-      "21"
+      "París-Roubaix",
+      "Tour de Francia",
+      "Giro de Italia"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
-    "question": "¿Qué significa KO en boxeo?",
+    "question": "¿Qué deporte practica Simone Biles?",
     "options": [
-      "Knockout",
-      "Keep Out",
-      "Kick Off",
-      "Key Objective"
+      "Gimnasia artística",
+      "Natación",
+      "Atletismo",
+      "Patinaje"
     ],
     "correct_index": 0,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿En qué juego de mesa hay propiedades como 'Paseo del Prado' (versión española)?",
+    "options": [
+      "Cluedo",
+      "Risk",
+      "Monopoly",
+      "Trivial"
+    ],
+    "correct_index": 2,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿Cuántos hoyos tiene un campo de golf estándar?",
+    "options": [
+      "12",
+      "9",
+      "21",
+      "18"
+    ],
+    "correct_index": 3,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿Qué significa KO en boxeo?",
+    "options": [
+      "Kick Off",
+      "Keep Out",
+      "Knockout",
+      "Key Objective"
+    ],
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -1852,8 +1852,8 @@
     "options": [
       "Real Madrid",
       "FC Barcelona",
-      "Atlético de Madrid",
-      "Valencia CF"
+      "Valencia CF",
+      "Atlético de Madrid"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -1861,45 +1861,45 @@
   {
     "question": "¿En qué deporte se usa una bicicleta en circuitos de tierra y rampas?",
     "options": [
-      "Motocross",
-      "Ciclismo de montaña",
       "BMX",
-      "Trial"
+      "Trial",
+      "Ciclismo de montaña",
+      "Motocross"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cómo se llama el fontanero protagonista de Nintendo?",
     "options": [
+      "Sonic",
       "Luigi",
       "Mario",
-      "Sonic",
       "Wario"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película de Disney tiene una reina de hielo llamada Elsa?",
     "options": [
       "Enredados",
+      "Moana",
       "Frozen",
-      "Brave",
-      "Moana"
+      "Brave"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién interpreta a Iron Man en el Universo Marvel?",
     "options": [
-      "Chris Evans",
-      "Robert Downey Jr.",
+      "Mark Ruffalo",
       "Chris Hemsworth",
-      "Mark Ruffalo"
+      "Robert Downey Jr.",
+      "Chris Evans"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
@@ -1907,8 +1907,8 @@
     "options": [
       "Ron Weasley",
       "Harry Potter",
-      "Draco Malfoy",
-      "Dumbledore"
+      "Dumbledore",
+      "Draco Malfoy"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -1917,22 +1917,22 @@
     "question": "¿Qué serie tiene personajes como Homer y Bart?",
     "options": [
       "Padre de familia",
+      "Futurama",
       "Los Simpson",
-      "South Park",
-      "Futurama"
+      "South Park"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el ogro verde de DreamWorks?",
     "options": [
+      "Burro",
       "Fiona",
       "Shrek",
-      "Burro",
       "Gru"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
@@ -1940,8 +1940,8 @@
     "options": [
       "King Kong",
       "Jurassic Park",
-      "Godzilla",
-      "Avatar"
+      "Avatar",
+      "Godzilla"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -1951,8 +1951,8 @@
     "options": [
       "Prince",
       "Michael Jackson",
-      "Madonna",
-      "Elvis Presley"
+      "Elvis Presley",
+      "Madonna"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -1960,97 +1960,97 @@
   {
     "question": "¿Cómo se llama el ratón mascota de Disney?",
     "options": [
+      "Remy",
       "Mickey Mouse",
       "Jerry",
-      "Stuart Little",
-      "Remy"
+      "Stuart Little"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película tiene la frase 'Que la Fuerza te acompañe'?",
     "options": [
-      "Star Trek",
       "Star Wars",
+      "Star Trek",
       "Matrix",
       "Avatar"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama la princesa de 'La Sirenita'?",
     "options": [
-      "Bella",
-      "Ariel",
       "Jasmín",
-      "Cenicienta"
+      "Cenicienta",
+      "Ariel",
+      "Bella"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué superhéroe es conocido como el Hombre Murciélago?",
     "options": [
-      "Superman",
-      "Batman",
       "Spider-Man",
-      "Iron Man"
+      "Iron Man",
+      "Batman",
+      "Superman"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cuál es el nombre del vaquero en Toy Story?",
     "options": [
+      "Rex",
       "Buzz",
-      "Woody",
       "Andy",
-      "Rex"
+      "Woody"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué banda británica cantó 'Yellow Submarine'?",
     "options": [
-      "Queen",
       "The Beatles",
+      "Queen",
       "The Rolling Stones",
       "Pink Floyd"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el león protagonista de 'El Rey León'?",
     "options": [
-      "Mufasa",
-      "Simba",
       "Scar",
-      "Timon"
+      "Timon",
+      "Mufasa",
+      "Simba"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película animada trata sobre emociones dentro de la mente de una niña?",
     "options": [
-      "Up",
       "Inside Out",
+      "Up",
       "Coco",
       "Soul"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién es el villano principal en 'Los Vengadores' (2012)?",
     "options": [
-      "Thanos",
-      "Loki",
       "Ultron",
+      "Loki",
+      "Thanos",
       "Red Skull"
     ],
     "correct_index": 1,
@@ -2060,53 +2060,53 @@
     "question": "¿Cómo se llama el hermano de Mario?",
     "options": [
       "Wario",
+      "Toad",
       "Luigi",
-      "Yoshi",
-      "Toad"
+      "Yoshi"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué cantante es conocida como 'La Reina del Pop'?",
     "options": [
-      "Beyoncé",
       "Madonna",
+      "Beyoncé",
       "Lady Gaga",
       "Rihanna"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿En qué película aparece un barco llamado Titanic?",
     "options": [
+      "El náufrago",
       "Poseidón",
       "Titanic",
-      "El náufrago",
       "La tormenta perfecta"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el muñeco de nieve de Frozen?",
     "options": [
       "Sven",
-      "Olaf",
+      "Hans",
       "Kristoff",
-      "Hans"
+      "Olaf"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué videojuego popular tiene bloques y creepers?",
     "options": [
-      "Fortnite",
+      "Terraria",
       "Minecraft",
-      "Roblox",
-      "Terraria"
+      "Fortnite",
+      "Roblox"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -2114,21 +2114,21 @@
   {
     "question": "¿Quién dirigió la película 'E.T.'?",
     "options": [
+      "James Cameron",
       "George Lucas",
       "Steven Spielberg",
-      "James Cameron",
       "Ridley Scott"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el payaso de 'It'?",
     "options": [
-      "Joker",
+      "Ronald",
       "Pennywise",
       "Krusty",
-      "Ronald"
+      "Joker"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -2136,12 +2136,12 @@
   {
     "question": "¿Qué serie española trata sobre un atraco a la Fábrica de Moneda y Timbre?",
     "options": [
-      "Élite",
-      "La Casa de Papel",
       "Vis a vis",
-      "El Internado"
+      "El Internado",
+      "La Casa de Papel",
+      "Élite"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
@@ -2149,8 +2149,8 @@
     "options": [
       "Patricio",
       "Bob Esponja",
-      "Calamardo",
-      "Arenita"
+      "Arenita",
+      "Calamardo"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -2158,109 +2158,109 @@
   {
     "question": "¿Quién interpretó a Jack en Titanic?",
     "options": [
-      "Brad Pitt",
       "Leonardo DiCaprio",
+      "Johnny Depp",
       "Tom Cruise",
-      "Johnny Depp"
+      "Brad Pitt"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película es famosa por la frase 'Corre, Forrest, corre'?",
     "options": [
-      "Pulp Fiction",
       "Forrest Gump",
       "Cadena perpetua",
+      "Pulp Fiction",
       "El rey león"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el perro de Mickey Mouse?",
     "options": [
+      "Max",
       "Goofy",
-      "Pluto",
       "Donald",
-      "Max"
+      "Pluto"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué grupo cantó 'Bohemian Rhapsody'?",
     "options": [
       "The Beatles",
-      "Queen",
       "ABBA",
+      "Queen",
       "U2"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿En qué saga aparece el personaje Darth Vader?",
     "options": [
-      "Star Wars",
-      "Star Trek",
       "Dune",
-      "Alien"
+      "Alien",
+      "Star Trek",
+      "Star Wars"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama la escuela de magia de Harry Potter?",
     "options": [
       "Narnia",
+      "Neverland",
       "Hogwarts",
-      "Middle-earth",
-      "Neverland"
+      "Middle-earth"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué superhéroe obtiene sus poderes de una araña?",
     "options": [
       "Batman",
-      "Spider-Man",
+      "Flash",
       "Ant-Man",
-      "Flash"
+      "Spider-Man"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película de Pixar trata sobre un robot que limpia la Tierra?",
     "options": [
-      "Robots",
       "WALL-E",
       "Big Hero 6",
-      "Astro Boy"
+      "Astro Boy",
+      "Robots"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cuál es la capital de Chile?",
     "options": [
-      "Lima",
-      "Santiago",
       "Bogotá",
-      "Quito"
+      "Lima",
+      "Quito",
+      "Santiago"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Perú?",
     "options": [
       "Lima",
-      "La Paz",
+      "Caracas",
       "Quito",
-      "Caracas"
+      "La Paz"
     ],
     "correct_index": 0,
     "category": "Geografía"
@@ -2268,10 +2268,10 @@
   {
     "question": "¿Cuál es la capital de Colombia?",
     "options": [
-      "Medellín",
-      "Bogotá",
       "Cali",
-      "Cartagena"
+      "Bogotá",
+      "Cartagena",
+      "Medellín"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2279,21 +2279,21 @@
   {
     "question": "¿Cuál es la capital de Venezuela?",
     "options": [
-      "Caracas",
       "Maracaibo",
       "Valencia",
-      "Quito"
+      "Quito",
+      "Caracas"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Grecia?",
     "options": [
       "Atenas",
+      "Heraclión",
       "Tesalónica",
-      "Patras",
-      "Heraclión"
+      "Patras"
     ],
     "correct_index": 0,
     "category": "Geografía"
@@ -2301,32 +2301,32 @@
   {
     "question": "¿Cuál es la capital de Suecia?",
     "options": [
+      "Estocolmo",
+      "Helsinki",
+      "Copenhague",
+      "Oslo"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Noruega?",
+    "options": [
+      "Reikiavik",
       "Oslo",
       "Estocolmo",
-      "Copenhague",
       "Helsinki"
     ],
     "correct_index": 1,
     "category": "Geografía"
   },
   {
-    "question": "¿Cuál es la capital de Noruega?",
-    "options": [
-      "Oslo",
-      "Estocolmo",
-      "Helsinki",
-      "Reikiavik"
-    ],
-    "correct_index": 0,
-    "category": "Geografía"
-  },
-  {
     "question": "¿Cuál es la capital de Finlandia?",
     "options": [
-      "Oslo",
       "Estocolmo",
+      "Riga",
       "Helsinki",
-      "Riga"
+      "Oslo"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -2334,9 +2334,9 @@
   {
     "question": "¿Cuál es la capital de Polonia?",
     "options": [
-      "Cracovia",
-      "Varsovia",
       "Gdansk",
+      "Varsovia",
+      "Cracovia",
       "Lodz"
     ],
     "correct_index": 1,
@@ -2345,54 +2345,54 @@
   {
     "question": "¿Cuál es la capital de Irlanda?",
     "options": [
-      "Belfast",
-      "Dublín",
+      "Galway",
       "Cork",
-      "Galway"
+      "Dublín",
+      "Belfast"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Suiza?",
     "options": [
-      "Zúrich",
       "Ginebra",
       "Berna",
-      "Basilea"
-    ],
-    "correct_index": 2,
-    "category": "Geografía"
-  },
-  {
-    "question": "¿Cuál es la capital de Austria?",
-    "options": [
-      "Salzburgo",
-      "Viena",
-      "Graz",
-      "Innsbruck"
+      "Basilea",
+      "Zúrich"
     ],
     "correct_index": 1,
     "category": "Geografía"
   },
   {
+    "question": "¿Cuál es la capital de Austria?",
+    "options": [
+      "Viena",
+      "Innsbruck",
+      "Graz",
+      "Salzburgo"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
     "question": "¿Cuál es la capital de Bélgica?",
     "options": [
-      "Brujas",
-      "Amberes",
       "Bruselas",
+      "Amberes",
+      "Brujas",
       "Gante"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Países Bajos?",
     "options": [
       "Róterdam",
-      "La Haya",
+      "Utrecht",
       "Ámsterdam",
-      "Utrecht"
+      "La Haya"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -2400,32 +2400,32 @@
   {
     "question": "¿Cuál es la capital de Dinamarca?",
     "options": [
-      "Copenhague",
-      "Aarhus",
       "Odense",
-      "Oslo"
+      "Oslo",
+      "Aarhus",
+      "Copenhague"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país está la ciudad de Marrakech?",
     "options": [
-      "Túnez",
       "Marruecos",
+      "Túnez",
       "Argelia",
       "Egipto"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Qué país tiene más islas en el mundo?",
     "options": [
       "Indonesia",
-      "Filipinas",
+      "Japón",
       "Suecia",
-      "Japón"
+      "Filipinas"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -2435,8 +2435,8 @@
     "options": [
       "Loira",
       "Sena",
-      "Ródano",
-      "Garona"
+      "Garona",
+      "Ródano"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2444,109 +2444,109 @@
   {
     "question": "¿En qué país se encuentra el Taj Mahal?",
     "options": [
-      "Pakistán",
-      "India",
       "Bangladés",
-      "Nepal"
+      "Nepal",
+      "Pakistán",
+      "India"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la montaña más alta de África?",
     "options": [
-      "Monte Kenia",
-      "Kilimanjaro",
       "Atlas",
-      "Ruwenzori"
+      "Ruwenzori",
+      "Kilimanjaro",
+      "Monte Kenia"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Qué estrecho separa España de Marruecos?",
     "options": [
-      "Estrecho de Bering",
       "Estrecho de Gibraltar",
-      "Estrecho de Magallanes",
-      "Estrecho de Ormuz"
+      "Estrecho de Ormuz",
+      "Estrecho de Bering",
+      "Estrecho de Magallanes"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Egipto?",
     "options": [
+      "Luxor",
       "Alejandría",
       "El Cairo",
-      "Luxor",
       "Giza"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Qué país es famoso por los fiordos?",
     "options": [
+      "Finlandia",
       "Suecia",
       "Noruega",
-      "Finlandia",
       "Dinamarca"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Corea del Sur?",
     "options": [
-      "Busan",
       "Seúl",
       "Incheon",
-      "Daegu"
+      "Daegu",
+      "Busan"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿En qué continente está Nueva Zelanda?",
     "options": [
+      "América",
       "Asia",
       "Oceanía",
-      "América",
       "África"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Cuba?",
     "options": [
-      "Santiago de Cuba",
-      "La Habana",
       "Varadero",
-      "Camagüey"
+      "Camagüey",
+      "La Habana",
+      "Santiago de Cuba"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Qué país tiene como capital a Budapest?",
     "options": [
-      "Rumanía",
-      "Hungría",
+      "Croacia",
       "Eslovaquia",
-      "Croacia"
+      "Rumanía",
+      "Hungría"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Turquía?",
     "options": [
-      "Estambul",
-      "Ankara",
       "Esmirna",
-      "Antalya"
+      "Ankara",
+      "Antalya",
+      "Estambul"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2555,42 +2555,42 @@
     "question": "¿Qué cordillera recorre América del Sur?",
     "options": [
       "Rocosas",
-      "Andes",
+      "Alpes",
       "Himalaya",
-      "Alpes"
+      "Andes"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Ucrania?",
     "options": [
-      "Kiev",
-      "Leópolis",
       "Odesa",
-      "Járkov"
+      "Járkov",
+      "Leópolis",
+      "Kiev"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país está la ciudad de Venecia?",
     "options": [
       "Francia",
-      "Italia",
       "España",
+      "Italia",
       "Croacia"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Sudáfrica (ejecutiva)?",
     "options": [
-      "Ciudad del Cabo",
+      "Durban",
       "Pretoria",
       "Johannesburgo",
-      "Durban"
+      "Ciudad del Cabo"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2598,32 +2598,32 @@
   {
     "question": "¿Qué océano baña la costa oeste de América?",
     "options": [
+      "Ártico",
       "Atlántico",
       "Índico",
-      "Pacífico",
-      "Ártico"
+      "Pacífico"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Tailandia?",
     "options": [
-      "Bangkok",
-      "Hanói",
       "Nom Pen",
-      "Manila"
+      "Manila",
+      "Hanói",
+      "Bangkok"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
-    "question": "¿Qué país europeo tiene forma de bota?",
+    "question": "¿Qué país es el más grande de Sudamérica?",
     "options": [
-      "España",
-      "Italia",
-      "Grecia",
-      "Portugal"
+      "Argentina",
+      "Brasil",
+      "Perú",
+      "Colombia"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2632,41 +2632,41 @@
     "question": "¿Cuál es el país más pequeño del mundo?",
     "options": [
       "Mónaco",
-      "San Marino",
       "Ciudad del Vaticano",
-      "Liechtenstein"
+      "Liechtenstein",
+      "San Marino"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Geografía"
   },
   {
     "question": "¿Qué río pasa por Roma?",
     "options": [
       "Po",
-      "Tíber",
+      "Danubio",
       "Arno",
-      "Danubio"
+      "Tíber"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Rusia?",
     "options": [
-      "San Petersburgo",
-      "Moscú",
       "Kazan",
-      "Sochi"
+      "San Petersburgo",
+      "Sochi",
+      "Moscú"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país se encuentra Petra?",
     "options": [
       "Jordania",
-      "Israel",
       "Siria",
+      "Israel",
       "Líbano"
     ],
     "correct_index": 0,
@@ -2675,10 +2675,10 @@
   {
     "question": "¿Cuál es la capital de Croacia?",
     "options": [
-      "Split",
+      "Rijeka",
       "Dubrovnik",
       "Zagreb",
-      "Rijeka"
+      "Split"
     ],
     "correct_index": 2,
     "category": "Geografía"
@@ -2686,54 +2686,54 @@
   {
     "question": "¿Qué país tiene la mayor cantidad de pirámides?",
     "options": [
+      "Sudán",
       "Egipto",
       "México",
-      "Sudán",
       "Perú"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de Islandia?",
     "options": [
-      "Oslo",
       "Helsinki",
-      "Reikiavik",
-      "Dublín"
+      "Dublín",
+      "Oslo",
+      "Reikiavik"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿En qué país está el monte Fuji?",
     "options": [
-      "China",
       "Japón",
       "Corea del Sur",
-      "Nepal"
+      "Nepal",
+      "China"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Cuál es la capital de China?",
     "options": [
-      "Shanghái",
       "Pekín",
+      "Shanghái",
       "Hong Kong",
       "Cantón"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Geografía"
   },
   {
     "question": "¿Qué mar está entre Europa y África?",
     "options": [
-      "Mar Negro",
+      "Mar Báltico",
       "Mar Mediterráneo",
       "Mar Rojo",
-      "Mar Báltico"
+      "Mar Negro"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2741,10 +2741,10 @@
   {
     "question": "¿Cuál es la capital de Nueva Zelanda?",
     "options": [
-      "Auckland",
+      "Hamilton",
       "Wellington",
       "Christchurch",
-      "Hamilton"
+      "Auckland"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2752,10 +2752,10 @@
   {
     "question": "¿En qué país se encuentra la Patagonia en su mayor parte?",
     "options": [
-      "Chile",
+      "Perú",
       "Argentina",
-      "Uruguay",
-      "Perú"
+      "Chile",
+      "Uruguay"
     ],
     "correct_index": 1,
     "category": "Geografía"
@@ -2764,9 +2764,9 @@
     "question": "¿Cuál es la capital de República Checa?",
     "options": [
       "Praga",
-      "Bratislava",
+      "Budapest",
       "Viena",
-      "Budapest"
+      "Bratislava"
     ],
     "correct_index": 0,
     "category": "Geografía"
@@ -2775,8 +2775,8 @@
     "question": "¿Qué país africano fue antes llamado Abisinia?",
     "options": [
       "Etiopía",
-      "Kenia",
       "Sudán",
+      "Kenia",
       "Somalia"
     ],
     "correct_index": 0,
@@ -2785,75 +2785,75 @@
   {
     "question": "¿Cuál es la capital de Filipinas?",
     "options": [
-      "Cebú",
-      "Manila",
       "Dávao",
-      "Quezón"
+      "Quezón",
+      "Cebú",
+      "Manila"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Geografía"
   },
   {
     "question": "¿Quién fue el primer emperador romano?",
     "options": [
-      "Julio César",
       "Augusto",
+      "Trajano",
       "Nerón",
-      "Trajano"
+      "Julio César"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿En qué año se descubrió América?",
     "options": [
-      "1492",
-      "1498",
       "1500",
-      "1485"
+      "1492",
+      "1485",
+      "1498"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿Qué civilización construyó Chichén Itzá?",
     "options": [
       "Inca",
-      "Maya",
       "Azteca",
-      "Olmeca"
+      "Olmeca",
+      "Maya"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Juana la Loca?",
     "options": [
-      "Reina de Castilla",
+      "Reina de Portugal",
       "Reina de Francia",
       "Reina de Inglaterra",
-      "Reina de Portugal"
+      "Reina de Castilla"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué país inició la Revolución Industrial?",
     "options": [
-      "Francia",
-      "Alemania",
+      "Estados Unidos",
       "Inglaterra",
-      "Estados Unidos"
+      "Francia",
+      "Alemania"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Hernán Cortés?",
     "options": [
       "Conquistador del Imperio azteca",
-      "Descubridor de América",
       "Rey de España",
+      "Descubridor de América",
       "Explorador del Amazonas"
     ],
     "correct_index": 0,
@@ -2862,54 +2862,54 @@
   {
     "question": "¿En qué año cayó el Imperio romano de Occidente?",
     "options": [
-      "476",
+      "800",
       "410",
-      "395",
-      "800"
+      "476",
+      "395"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Francisco Pizarro?",
     "options": [
+      "Pirata inglés",
       "Conquistador del Imperio inca",
       "Explorador de África",
-      "Rey de Portugal",
-      "Pirata inglés"
+      "Rey de Portugal"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿Qué conflicto fue conocido como la Gran Guerra?",
     "options": [
-      "Guerra de los Cien Años",
       "Primera Guerra Mundial",
+      "Guerra de Crimea",
       "Guerra Fría",
-      "Guerra de Crimea"
+      "Guerra de los Cien Años"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Alejandro Magno?",
     "options": [
       "Emperador romano",
-      "Rey de Macedonia",
+      "Rey persa",
       "Faraón egipcio",
-      "Rey persa"
+      "Rey de Macedonia"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué reina española financió el viaje de Colón?",
     "options": [
       "Isabel I de Castilla",
-      "María Teresa",
       "Juana I",
-      "Catalina de Aragón"
+      "Catalina de Aragón",
+      "María Teresa"
     ],
     "correct_index": 0,
     "category": "Historia"
@@ -2917,45 +2917,45 @@
   {
     "question": "¿En qué año comenzó la Guerra Civil Española?",
     "options": [
-      "1936",
-      "1939",
       "1931",
-      "1940"
+      "1940",
+      "1939",
+      "1936"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue el libertador conocido como El Libertador en Sudamérica?",
     "options": [
       "San Martín",
-      "Simón Bolívar",
+      "Sucre",
       "O'Higgins",
-      "Sucre"
+      "Simón Bolívar"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué ciudad fue destruida por el Vesubio en el año 79?",
     "options": [
-      "Roma",
       "Pompeya",
-      "Atenas",
-      "Cartago"
+      "Cartago",
+      "Roma",
+      "Atenas"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Quién escribió el Manifiesto Comunista junto a Marx?",
     "options": [
       "Lenin",
-      "Engels",
+      "Trotski",
       "Stalin",
-      "Trotski"
+      "Engels"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
@@ -2972,133 +2972,133 @@
   {
     "question": "¿Quién fue Aníbal?",
     "options": [
-      "General cartaginés",
       "Emperador romano",
       "Rey griego",
-      "Faraón"
+      "Faraón",
+      "General cartaginés"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué país fue el primero en poner un hombre en órbita?",
     "options": [
-      "Estados Unidos",
-      "Unión Soviética",
       "China",
-      "Francia"
+      "Francia",
+      "Unión Soviética",
+      "Estados Unidos"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Marco Polo?",
     "options": [
-      "Un explorador veneciano",
+      "Un navegante portugués",
       "Un pintor renacentista",
-      "Un rey español",
-      "Un navegante portugués"
+      "Un explorador veneciano",
+      "Un rey español"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué guerra terminó en 1945?",
     "options": [
       "Primera Guerra Mundial",
-      "Segunda Guerra Mundial",
       "Guerra de Corea",
+      "Segunda Guerra Mundial",
       "Guerra de Vietnam"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Gengis Kan?",
     "options": [
-      "Emperador chino",
       "Líder mongol",
       "Sultán otomano",
-      "Zar ruso"
+      "Zar ruso",
+      "Emperador chino"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿En qué año se produjo la Revolución Mexicana?",
     "options": [
-      "1910",
       "1920",
       "1900",
-      "1890"
+      "1890",
+      "1910"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué civilización usaba los jeroglíficos?",
     "options": [
       "Griega",
+      "Persa",
       "Egipcia",
-      "Romana",
-      "Persa"
+      "Romana"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Leonardo da Vinci?",
     "options": [
+      "Un escritor romano",
       "Un científico y artista del Renacimiento",
       "Un rey francés",
-      "Un filósofo griego",
-      "Un escritor romano"
+      "Un filósofo griego"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿Qué imperio construyó la Gran Muralla China (en gran parte)?",
     "options": [
+      "Imperio japonés",
       "Imperio romano",
       "Imperio chino",
-      "Imperio mongol",
-      "Imperio japonés"
+      "Imperio mongol"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Nelson Mandela?",
     "options": [
-      "Presidente de Sudáfrica y activista antiapartheid",
+      "Líder egipcio",
       "Rey de Nigeria",
       "Primer ministro de Kenia",
-      "Líder egipcio"
+      "Presidente de Sudáfrica y activista antiapartheid"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿En qué año llegó el hombre a la Luna por primera vez?",
     "options": [
-      "1968",
       "1969",
+      "1968",
       "1970",
       "1971"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Qué país envió la Armada Invencible contra Inglaterra?",
     "options": [
-      "Francia",
-      "España",
       "Portugal",
-      "Holanda"
+      "Holanda",
+      "Francia",
+      "España"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
@@ -3106,8 +3106,8 @@
     "options": [
       "Un físico teórico",
       "Un pintor",
-      "Un político",
-      "Un músico"
+      "Un músico",
+      "Un político"
     ],
     "correct_index": 0,
     "category": "Historia"
@@ -3115,12 +3115,12 @@
   {
     "question": "¿Qué fue la Edad Media?",
     "options": [
+      "Periodo contemporáneo",
       "Periodo entre la Antigüedad y la Edad Moderna",
-      "Periodo prehistórico",
       "Periodo moderno",
-      "Periodo contemporáneo"
+      "Periodo prehistórico"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
@@ -3137,87 +3137,87 @@
   {
     "question": "¿Qué ciudad fue capital del Imperio bizantino?",
     "options": [
-      "Roma",
       "Constantinopla",
       "Atenas",
+      "Roma",
       "Alejandría"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Isaac Newton?",
     "options": [
-      "Un físico y matemático inglés",
       "Un pintor italiano",
       "Un rey francés",
-      "Un filósofo alemán"
+      "Un filósofo alemán",
+      "Un físico y matemático inglés"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
     "question": "¿Qué documento firmó Juan sin Tierra en 1215?",
     "options": [
-      "Carta Magna",
       "Declaración de Derechos",
       "Tratado de Tordesillas",
+      "Carta Magna",
       "Edicto de Nantes"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Frida Kahlo además de pintora, en contexto histórico mexicano?",
     "options": [
-      "Figura cultural del siglo XX",
       "Reina colonial",
+      "Figura cultural del siglo XX",
       "Conquistadora",
       "Presidenta"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿En qué siglo se descubrió América?",
     "options": [
       "XIV",
+      "XVII",
       "XV",
-      "XVI",
-      "XVII"
+      "XVI"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué fue la Guerra Fría?",
     "options": [
-      "Conflicto político entre EE.UU. y URSS",
       "Guerra en el Ártico",
+      "Conflicto político entre EE.UU. y URSS",
       "Guerra civil en Rusia",
       "Conflicto en Corea únicamente"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Martin Luther King Jr.?",
     "options": [
-      "Líder por los derechos civiles en EE.UU.",
-      "Presidente de EE.UU.",
       "General de guerra",
+      "Presidente de EE.UU.",
+      "Líder por los derechos civiles en EE.UU.",
       "Actor"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué país fue colonia española durante siglos en América del Norte?",
     "options": [
       "México",
-      "Canadá",
+      "Jamaica",
       "Haití",
-      "Jamaica"
+      "Canadá"
     ],
     "correct_index": 0,
     "category": "Historia"
@@ -3226,22 +3226,22 @@
     "question": "¿Quién inventó la bombilla eléctrica comercialmente práctica?",
     "options": [
       "Nikola Tesla",
-      "Thomas Edison",
       "Benjamin Franklin",
+      "Thomas Edison",
       "Alexander Bell"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué antigua ciudad es famosa por su caballo de madera en la leyenda?",
     "options": [
-      "Esparta",
-      "Troya",
       "Atenas",
-      "Micenas"
+      "Esparta",
+      "Micenas",
+      "Troya"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Historia"
   },
   {
@@ -3258,65 +3258,65 @@
   {
     "question": "¿Qué revolución comenzó en 1917 en Rusia?",
     "options": [
+      "Revolución Cultural",
       "Revolución Industrial",
       "Revolución Bolchevique",
-      "Revolución Francesa",
-      "Revolución Cultural"
+      "Revolución Francesa"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Quién fue Catalina la Grande?",
     "options": [
-      "Emperatriz de Rusia",
       "Reina de Inglaterra",
-      "Reina de Francia",
-      "Emperatriz china"
-    ],
-    "correct_index": 0,
-    "category": "Historia"
-  },
-  {
-    "question": "¿Qué país sufrió los bombardeos atómicos de Hiroshima y Nagasaki?",
-    "options": [
-      "China",
-      "Japón",
-      "Corea",
-      "Filipinas"
+      "Emperatriz de Rusia",
+      "Emperatriz china",
+      "Reina de Francia"
     ],
     "correct_index": 1,
     "category": "Historia"
   },
   {
+    "question": "¿Qué país sufrió los bombardeos atómicos de Hiroshima y Nagasaki?",
+    "options": [
+      "Filipinas",
+      "Corea",
+      "Japón",
+      "China"
+    ],
+    "correct_index": 2,
+    "category": "Historia"
+  },
+  {
     "question": "¿Quién fue el Cid Campeador?",
     "options": [
-      "Rodrigo Díaz de Vivar",
       "Fernando III",
       "Pelayo",
+      "Rodrigo Díaz de Vivar",
       "Don Juan Manuel"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿En qué año se abolió la esclavitud en Estados Unidos (enmienda 13)?",
     "options": [
-      "1865",
       "1776",
-      "1800",
-      "1900"
+      "1900",
+      "1865",
+      "1800"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Historia"
   },
   {
     "question": "¿Qué faraón tenía una famosa máscara funeraria dorada?",
     "options": [
-      "Ramsés II",
+      "Akenatón",
       "Tutankamón",
-      "Keops",
-      "Akenatón"
+      "Ramsés II",
+      "Keops"
     ],
     "correct_index": 1,
     "category": "Historia"
@@ -3336,8 +3336,8 @@
     "question": "¿Quién fue Marie Curie?",
     "options": [
       "Científica pionera en radiactividad",
-      "Reina de Polonia",
       "Pintora francesa",
+      "Reina de Polonia",
       "Escritora rusa"
     ],
     "correct_index": 0,
@@ -3346,10 +3346,10 @@
   {
     "question": "¿Cuál es el planeta más cercano a la Tierra en tamaño?",
     "options": [
-      "Marte",
-      "Venus",
       "Mercurio",
-      "Júpiter"
+      "Venus",
+      "Júpiter",
+      "Marte"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3357,32 +3357,32 @@
   {
     "question": "¿Qué animal es el más rápido en el aire?",
     "options": [
-      "Águila",
-      "Halcón peregrino",
       "Cóndor",
-      "Golondrina"
+      "Águila",
+      "Golondrina",
+      "Halcón peregrino"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el principal gas de efecto invernadero producido por humanos?",
     "options": [
-      "Oxígeno",
       "Dióxido de carbono",
       "Nitrógeno",
-      "Helio"
+      "Helio",
+      "Oxígeno"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántos corazones tiene un pulpo?",
     "options": [
+      "4",
       "1",
-      "2",
       "3",
-      "4"
+      "2"
     ],
     "correct_index": 2,
     "category": "Ciencia y Naturaleza"
@@ -3390,32 +3390,32 @@
   {
     "question": "¿Qué planeta tiene un día más largo que su año?",
     "options": [
+      "Marte",
       "Mercurio",
       "Venus",
-      "Marte",
       "Neptuno"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es la unidad básica de la vida?",
     "options": [
       "Átomo",
+      "Tejido",
       "Célula",
-      "Molécula",
-      "Tejido"
+      "Molécula"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué animal es conocido por dormir boca arriba a veces en el agua?",
     "options": [
       "Nutria marina",
+      "Foca",
       "Delfín",
-      "Tiburón",
-      "Foca"
+      "Tiburón"
     ],
     "correct_index": 0,
     "category": "Ciencia y Naturaleza"
@@ -3423,32 +3423,32 @@
   {
     "question": "¿Cuál es el órgano que filtra la sangre?",
     "options": [
+      "Estómago",
       "Pulmón",
       "Riñón",
-      "Estómago",
       "Páncreas"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué planeta es el más frío del sistema solar?",
     "options": [
-      "Neptuno",
       "Urano",
+      "Júpiter",
       "Saturno",
-      "Júpiter"
+      "Neptuno"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántos dientes tiene un adulto normalmente?",
     "options": [
-      "28",
       "30",
+      "34",
       "32",
-      "34"
+      "28"
     ],
     "correct_index": 2,
     "category": "Ciencia y Naturaleza"
@@ -3458,8 +3458,8 @@
     "options": [
       "Abeja",
       "Gusano de seda",
-      "Hormiga",
-      "Mariposa monarca"
+      "Mariposa monarca",
+      "Hormiga"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3467,21 +3467,21 @@
   {
     "question": "¿Qué tipo de energía proviene del sol?",
     "options": [
+      "Hidráulica",
       "Eólica",
-      "Solar",
       "Geotérmica",
-      "Hidráulica"
+      "Solar"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el hueso de la rodilla?",
     "options": [
-      "Fémur",
-      "Rótula",
       "Tibia",
-      "Peroné"
+      "Rótula",
+      "Peroné",
+      "Fémur"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3489,133 +3489,133 @@
   {
     "question": "¿Qué animal tiene la lengua más larga en proporción a su cuerpo?",
     "options": [
+      "Rana",
       "Camaleón",
-      "Jirafa",
       "Oso hormiguero",
-      "Rana"
+      "Jirafa"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué gas exhalamos principalmente?",
     "options": [
-      "Oxígeno",
-      "Dióxido de carbono",
       "Nitrógeno",
-      "Hidrógeno"
+      "Oxígeno",
+      "Hidrógeno",
+      "Dióxido de carbono"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el satélite natural de la Tierra?",
     "options": [
-      "Fobos",
-      "Luna",
       "Europa",
-      "Titán"
+      "Fobos",
+      "Titán",
+      "Luna"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué ciencia estudia las rocas?",
     "options": [
-      "Biología",
       "Geología",
-      "Astronomía",
-      "Ecología"
+      "Biología",
+      "Ecología",
+      "Astronomía"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántas cámaras tiene el corazón humano?",
     "options": [
       "2",
-      "3",
       "4",
+      "3",
       "5"
     ],
-    "correct_index": 2,
+    "correct_index": 1,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué mamífero puede volar?",
     "options": [
-      "Ardilla",
-      "Murciélago",
+      "Pingüino",
       "Lémur",
-      "Pingüino"
+      "Murciélago",
+      "Ardilla"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué parte del ojo controla la cantidad de luz que entra?",
     "options": [
-      "Retina",
       "Pupila",
+      "Nervio óptico",
       "Córnea",
-      "Nervio óptico"
+      "Retina"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el planeta más pequeño del sistema solar?",
     "options": [
-      "Mercurio",
+      "Plutón",
       "Marte",
       "Venus",
-      "Plutón"
+      "Mercurio"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué animal es un marsupial?",
     "options": [
-      "Koala",
       "Oso panda",
-      "León",
-      "Lobo"
+      "Lobo",
+      "Koala",
+      "León"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué sustancia da color verde a las plantas?",
     "options": [
-      "Clorofila",
       "Melanina",
       "Hemoglobina",
+      "Clorofila",
       "Caroteno"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuántos litros de sangre tiene aproximadamente un adulto?",
     "options": [
-      "2-3",
       "5-6",
       "9-10",
+      "2-3",
       "12-13"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué elemento químico tiene el símbolo O?",
     "options": [
+      "Ozono",
       "Oro",
       "Oxígeno",
-      "Osmio",
-      "Ozono"
+      "Osmio"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
@@ -3633,64 +3633,64 @@
     "question": "¿Cómo se llama el sonido que supera la velocidad del sonido?",
     "options": [
       "Eco",
-      "Boom sónico",
       "Resonancia",
-      "Infrasonido"
+      "Infrasonido",
+      "Boom sónico"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué planeta es famoso por su gran mancha roja?",
     "options": [
-      "Marte",
       "Júpiter",
-      "Saturno",
-      "Neptuno"
+      "Marte",
+      "Neptuno",
+      "Saturno"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el sentido asociado a la lengua?",
     "options": [
       "Olfato",
-      "Gusto",
       "Tacto",
-      "Oído"
+      "Oído",
+      "Gusto"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué animal vive más años normalmente?",
     "options": [
+      "Caballo",
       "Elefante",
-      "Tortuga gigante",
       "Perro",
-      "Caballo"
+      "Tortuga gigante"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué es H2SO4?",
     "options": [
-      "Agua",
-      "Ácido sulfúrico",
+      "Amoníaco",
       "Sal común",
-      "Amoníaco"
+      "Ácido sulfúrico",
+      "Agua"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué ave no puede volar pero corre muy rápido?",
     "options": [
-      "Pingüino",
+      "Pavo",
       "Avestruz",
-      "Kiwi",
-      "Pavo"
+      "Pingüino",
+      "Kiwi"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3699,53 +3699,53 @@
     "question": "¿Cuál es la estrella más cercana a la Tierra?",
     "options": [
       "Sirio",
+      "Polaris",
       "El Sol",
-      "Proxima Centauri",
-      "Polaris"
+      "Proxima Centauri"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué órgano produce insulina?",
     "options": [
+      "Corazón",
       "Hígado",
       "Páncreas",
-      "Riñón",
-      "Corazón"
+      "Riñón"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cómo se llama el cambio de oruga a mariposa?",
     "options": [
-      "Evolución",
       "Metamorfosis",
-      "Mutación",
-      "Fotosíntesis"
+      "Evolución",
+      "Fotosíntesis",
+      "Mutación"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué metal es el principal componente del acero?",
     "options": [
-      "Cobre",
-      "Hierro",
+      "Zinc",
       "Aluminio",
-      "Zinc"
+      "Hierro",
+      "Cobre"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es el océano más pequeño?",
     "options": [
-      "Índico",
+      "Antártico",
       "Ártico",
       "Atlántico",
-      "Antártico"
+      "Índico"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3753,42 +3753,42 @@
   {
     "question": "¿Qué parte de la célula contiene el ADN?",
     "options": [
-      "Membrana",
       "Núcleo",
-      "Citoplasma",
-      "Ribosoma"
+      "Membrana",
+      "Ribosoma",
+      "Citoplasma"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué animal produce perlas?",
     "options": [
-      "Pulpo",
       "Ostra",
-      "Cangrejo",
-      "Estrella de mar"
+      "Pulpo",
+      "Estrella de mar",
+      "Cangrejo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Cuál es la temperatura de ebullición del agua al nivel del mar?",
     "options": [
-      "50°C",
       "100°C",
       "150°C",
+      "50°C",
       "80°C"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué planeta tiene más lunas conocidas?",
     "options": [
-      "Júpiter",
-      "Saturno",
       "Marte",
+      "Saturno",
+      "Júpiter",
       "Venus"
     ],
     "correct_index": 1,
@@ -3797,10 +3797,10 @@
   {
     "question": "¿Qué tipo de sangre es donante universal (glóbulos rojos)?",
     "options": [
-      "A+",
-      "O-",
       "AB+",
-      "B-"
+      "O-",
+      "B-",
+      "A+"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3819,10 +3819,10 @@
   {
     "question": "¿Qué gas se usa en los globos para que floten?",
     "options": [
-      "Oxígeno",
+      "Cloro",
       "Helio",
-      "Nitrógeno",
-      "Cloro"
+      "Oxígeno",
+      "Nitrógeno"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
@@ -3830,122 +3830,122 @@
   {
     "question": "¿Cómo se llama la capa que protege la Tierra de rayos UV?",
     "options": [
-      "Troposfera",
       "Capa de ozono",
+      "Troposfera",
       "Ionosfera",
       "Estratosfera inferior"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Ciencia y Naturaleza"
   },
   {
     "question": "¿Qué animal es el más grande del planeta?",
     "options": [
       "Elefante africano",
-      "Ballena azul",
       "Tiburón ballena",
+      "Ballena azul",
       "Jirafa"
-    ],
-    "correct_index": 1,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Cuál es el símbolo químico de la plata?",
-    "options": [
-      "Si",
-      "Ag",
-      "Pt",
-      "Pl"
-    ],
-    "correct_index": 1,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Qué fuerza se opone al movimiento entre superficies?",
-    "options": [
-      "Gravedad",
-      "Fricción",
-      "Magnetismo",
-      "Presión"
-    ],
-    "correct_index": 1,
-    "category": "Ciencia y Naturaleza"
-  },
-  {
-    "question": "¿Cuántos días tiene un año bisiesto?",
-    "options": [
-      "364",
-      "365",
-      "366",
-      "367"
     ],
     "correct_index": 2,
     "category": "Ciencia y Naturaleza"
   },
   {
-    "question": "¿Qué mamífero pone huevos?",
+    "question": "¿Cuál es el símbolo químico de la plata?",
     "options": [
-      "Murciélago",
-      "Ornitorrinco",
-      "Delfín",
-      "Koala"
+      "Pl",
+      "Si",
+      "Pt",
+      "Ag"
+    ],
+    "correct_index": 3,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué fuerza se opone al movimiento entre superficies?",
+    "options": [
+      "Presión",
+      "Magnetismo",
+      "Gravedad",
+      "Fricción"
+    ],
+    "correct_index": 3,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos días tiene un año bisiesto?",
+    "options": [
+      "367",
+      "366",
+      "365",
+      "364"
     ],
     "correct_index": 1,
     "category": "Ciencia y Naturaleza"
   },
   {
-    "question": "¿Quién escribió 'La metamorfosis'?",
+    "question": "¿Cuál es el hueso más grande del cuerpo humano?",
     "options": [
-      "Franz Kafka",
-      "Thomas Mann",
-      "Hermann Hesse",
-      "Goethe"
+      "Fémur",
+      "Tibia",
+      "Húmero",
+      "Esternón"
     ],
     "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Quién escribió 'La metamorfosis'?",
+    "options": [
+      "Thomas Mann",
+      "Hermann Hesse",
+      "Franz Kafka",
+      "Goethe"
+    ],
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó 'La persistencia de la memoria'?",
     "options": [
+      "Miró",
       "Dalí",
       "Picasso",
-      "Miró",
       "Magritte"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Fahrenheit 451'?",
     "options": [
-      "Ray Bradbury",
-      "Isaac Asimov",
+      "George Orwell",
       "Philip K. Dick",
-      "George Orwell"
+      "Isaac Asimov",
+      "Ray Bradbury"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién es el autor de 'Don Juan Tenorio'?",
     "options": [
-      "José Zorrilla",
       "Bécquer",
       "Larra",
+      "José Zorrilla",
       "Galdós"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué pintor es famoso por los nenúfares?",
     "options": [
+      "Degas",
       "Monet",
       "Manet",
-      "Renoir",
-      "Degas"
+      "Renoir"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
@@ -3973,12 +3973,12 @@
   {
     "question": "¿Quién escribió 'El retrato de Dorian Gray'?",
     "options": [
-      "Oscar Wilde",
-      "Edgar Allan Poe",
+      "Bram Stoker",
       "Charles Dickens",
-      "Bram Stoker"
+      "Edgar Allan Poe",
+      "Oscar Wilde"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
@@ -3986,8 +3986,8 @@
     "options": [
       "Georges Braque",
       "Monet",
-      "Dalí",
-      "Kandinsky"
+      "Kandinsky",
+      "Dalí"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -3995,20 +3995,20 @@
   {
     "question": "¿Quién escribió 'Los miserables'?",
     "options": [
-      "Victor Hugo",
       "Balzac",
+      "Flaubert",
       "Dumas",
-      "Flaubert"
+      "Victor Hugo"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó 'La joven de la perla'?",
     "options": [
       "Vermeer",
-      "Rembrandt",
       "Rubens",
+      "Rembrandt",
       "Van Gogh"
     ],
     "correct_index": 0,
@@ -4018,9 +4018,9 @@
     "question": "¿Quién escribió 'El Hobbit'?",
     "options": [
       "J.R.R. Tolkien",
-      "C.S. Lewis",
+      "J.K. Rowling",
       "George Orwell",
-      "J.K. Rowling"
+      "C.S. Lewis"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4030,8 +4030,8 @@
     "options": [
       "Julio Cortázar",
       "Borges",
-      "Paz",
-      "Neruda"
+      "Neruda",
+      "Paz"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4039,20 +4039,20 @@
   {
     "question": "¿Qué movimiento artístico usaba puntos de color?",
     "options": [
-      "Puntillismo",
       "Surrealismo",
+      "Barroco",
       "Dadaísmo",
-      "Barroco"
+      "Puntillismo"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'La colmena'?",
     "options": [
       "Camilo José Cela",
-      "Delibes",
       "Unamuno",
+      "Delibes",
       "Pío Baroja"
     ],
     "correct_index": 0,
@@ -4061,32 +4061,32 @@
   {
     "question": "¿Quién pintó 'El jardín de las delicias'?",
     "options": [
-      "El Bosco",
+      "El Greco",
       "Goya",
-      "Velázquez",
-      "El Greco"
+      "El Bosco",
+      "Velázquez"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Hamlet'?",
     "options": [
-      "Shakespeare",
       "Marlowe",
-      "Chaucer",
-      "Milton"
+      "Milton",
+      "Shakespeare",
+      "Chaucer"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué escritor creó a Hércules Poirot?",
     "options": [
       "Agatha Christie",
+      "Raymond Chandler",
       "Arthur Conan Doyle",
-      "P.D. James",
-      "Raymond Chandler"
+      "P.D. James"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4095,9 +4095,9 @@
     "question": "¿Quién compuso 'La flauta mágica'?",
     "options": [
       "Mozart",
+      "Schubert",
       "Beethoven",
-      "Haydn",
-      "Schubert"
+      "Haydn"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4105,65 +4105,65 @@
   {
     "question": "¿Quién escribió 'Nada'?",
     "options": [
-      "Carmen Laforet",
       "Ana María Matute",
+      "Carmen Laforet",
       "Rosa Montero",
       "Almudena Grandes"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué pintor español es famoso por sus pinturas negras?",
     "options": [
+      "Murillo",
       "Goya",
       "Velázquez",
-      "Sorolla",
-      "Murillo"
+      "Sorolla"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Drácula'?",
     "options": [
-      "Bram Stoker",
-      "Mary Shelley",
+      "Poe",
       "Lovecraft",
-      "Poe"
+      "Bram Stoker",
+      "Mary Shelley"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién es el autor de 'La Regenta'?",
     "options": [
-      "Leopoldo Alas Clarín",
       "Pérez Galdós",
+      "Leopoldo Alas Clarín",
       "Pardo Bazán",
       "Valera"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué obra escribió Lorca sobre una novia que huye?",
     "options": [
-      "Bodas de sangre",
       "Yerma",
       "La casa de Bernarda Alba",
+      "Bodas de sangre",
       "Doña Rosita"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó 'El beso'?",
     "options": [
       "Klimt",
-      "Munch",
       "Schiele",
-      "Monet"
+      "Monet",
+      "Munch"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4171,23 +4171,23 @@
   {
     "question": "¿Quién escribió 'Veinte mil leguas de viaje submarino'?",
     "options": [
+      "Arthur C. Clarke",
       "Julio Verne",
       "H.G. Wells",
-      "Isaac Asimov",
-      "Arthur C. Clarke"
+      "Isaac Asimov"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién fue Antoni Gaudí?",
     "options": [
-      "Arquitecto modernista",
       "Pintor barroco",
+      "Poeta",
       "Escultor romano",
-      "Poeta"
+      "Arquitecto modernista"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
@@ -4205,9 +4205,9 @@
     "question": "¿Qué famoso cuadro representa una noche con estrellas en espiral?",
     "options": [
       "La noche estrellada",
-      "El grito",
       "Impresión, sol naciente",
-      "Guernica"
+      "Guernica",
+      "El grito"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4215,54 +4215,54 @@
   {
     "question": "¿Quién escribió 'Rimas y leyendas'?",
     "options": [
+      "Zorrilla",
       "Gustavo Adolfo Bécquer",
       "Espronceda",
-      "Zorrilla",
       "Campoamor"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién compuso la ópera 'Carmen'?",
     "options": [
-      "Bizet",
-      "Verdi",
       "Puccini",
-      "Wagner"
+      "Verdi",
+      "Wagner",
+      "Bizet"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Pedro Páramo'?",
     "options": [
+      "Elena Poniatowska",
       "Juan Rulfo",
       "Octavio Paz",
-      "Carlos Fuentes",
-      "Elena Poniatowska"
+      "Carlos Fuentes"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó el techo de la Capilla Sixtina?",
     "options": [
-      "Miguel Ángel",
       "Rafael",
+      "Miguel Ángel",
       "Leonardo",
       "Tiziano"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Frankenstein'?",
     "options": [
       "Mary Shelley",
-      "Bram Stoker",
       "Jane Austen",
-      "Emily Brontë"
+      "Emily Brontë",
+      "Bram Stoker"
     ],
     "correct_index": 0,
     "category": "Arte y Literatura"
@@ -4270,197 +4270,197 @@
   {
     "question": "¿Qué estilo artístico siguió a la Edad Media en Europa?",
     "options": [
+      "Prehistoria",
       "Renacimiento",
-      "Románico",
       "Gótico temprano",
-      "Prehistoria"
+      "Románico"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'El viejo y el mar'?",
     "options": [
-      "Ernest Hemingway",
-      "John Steinbeck",
       "F. Scott Fitzgerald",
-      "William Faulkner"
+      "Ernest Hemingway",
+      "William Faulkner",
+      "John Steinbeck"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién es autor de 'Poeta en Nueva York'?",
     "options": [
-      "Federico García Lorca",
       "Miguel Hernández",
+      "Alberti",
       "Antonio Machado",
-      "Alberti"
+      "Federico García Lorca"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué pintor neerlandés pintó 'Los girasoles'?",
     "options": [
-      "Van Gogh",
       "Vermeer",
+      "Van Gogh",
       "Rembrandt",
       "Mondrian"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Alicia en el país de las maravillas'?",
     "options": [
-      "Lewis Carroll",
       "Roald Dahl",
-      "J.M. Barrie",
-      "Beatrix Potter"
+      "Beatrix Potter",
+      "Lewis Carroll",
+      "J.M. Barrie"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Cumbres borrascosas'?",
     "options": [
-      "Emily Brontë",
+      "George Eliot",
       "Charlotte Brontë",
-      "Jane Austen",
-      "George Eliot"
+      "Emily Brontë",
+      "Jane Austen"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué compositor era sordo en sus últimos años?",
     "options": [
-      "Beethoven",
+      "Liszt",
       "Mozart",
-      "Bach",
-      "Liszt"
+      "Beethoven",
+      "Bach"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'El conde de Montecristo'?",
     "options": [
-      "Alexandre Dumas",
+      "Stendhal",
       "Victor Hugo",
       "Julio Verne",
-      "Stendhal"
+      "Alexandre Dumas"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué corriente literaria cultivó Garcilaso de la Vega?",
     "options": [
-      "Renacimiento",
-      "Barroco",
       "Romanticismo",
+      "Barroco",
+      "Renacimiento",
       "Realismo"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién pintó 'Impresión, sol naciente'?",
     "options": [
-      "Monet",
-      "Renoir",
+      "Degas",
       "Cézanne",
-      "Degas"
+      "Monet",
+      "Renoir"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'La tregua'?",
     "options": [
-      "Mario Benedetti",
       "Eduardo Galeano",
+      "Cortázar",
       "Onetti",
-      "Cortázar"
+      "Mario Benedetti"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Cuál es la nacionalidad de William Shakespeare?",
     "options": [
-      "Inglesa",
       "Irlandesa",
       "Escocesa",
-      "Francesa"
+      "Francesa",
+      "Inglesa"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Ensayo sobre la ceguera'?",
     "options": [
-      "José Saramago",
-      "Eça de Queirós",
+      "Lobo Antunes",
       "Pessoa",
-      "Lobo Antunes"
+      "José Saramago",
+      "Eça de Queirós"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué instrumento tocaba principalmente Chopin?",
     "options": [
-      "Piano",
       "Violín",
       "Flauta",
+      "Piano",
       "Órgano"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Quién escribió 'Marianela'?",
     "options": [
-      "Benito Pérez Galdós",
       "Clarín",
       "Unamuno",
-      "Baroja"
+      "Baroja",
+      "Benito Pérez Galdós"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿Qué escultor hizo 'El pensador'?",
     "options": [
+      "Canova",
       "Rodin",
-      "Miguel Ángel",
       "Bernini",
-      "Canova"
+      "Miguel Ángel"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Arte y Literatura"
   },
   {
     "question": "¿En qué deporte se usa un bate?",
     "options": [
-      "Béisbol",
-      "Baloncesto",
       "Tenis",
-      "Fútbol"
+      "Baloncesto",
+      "Fútbol",
+      "Béisbol"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos jugadores tiene un equipo de voleibol en pista?",
     "options": [
-      "5",
+      "8",
       "6",
       "7",
-      "8"
+      "5"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -4469,31 +4469,31 @@
     "question": "¿Qué país organiza el torneo de Roland Garros?",
     "options": [
       "España",
-      "Francia",
+      "Reino Unido",
       "Italia",
-      "Reino Unido"
+      "Francia"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte practica Usain Bolt?",
     "options": [
-      "Natación",
-      "Atletismo",
       "Ciclismo",
-      "Fútbol"
+      "Fútbol",
+      "Natación",
+      "Atletismo"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos puntos vale un ensayo en rugby union?",
     "options": [
-      "3",
+      "2",
       "5",
       "7",
-      "2"
+      "3"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -4512,144 +4512,144 @@
   {
     "question": "¿Qué selección ganó el Mundial de 2018?",
     "options": [
-      "Francia",
-      "Croacia",
+      "Brasil",
       "Alemania",
-      "Brasil"
-    ],
-    "correct_index": 0,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Cuántos jugadores hay en un equipo de rugby en campo (union)?",
-    "options": [
-      "11",
-      "13",
-      "15",
-      "18"
+      "Francia",
+      "Croacia"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
-    "question": "¿En qué deporte se usa una red alta y se remata?",
+    "question": "¿Cuántos jugadores hay en un equipo de rugby en campo (union)?",
     "options": [
-      "Voleibol",
-      "Hockey",
-      "Balonmano",
-      "Críquet"
+      "15",
+      "11",
+      "18",
+      "13"
     ],
     "correct_index": 0,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿En qué deporte se usa una red alta y se remata?",
+    "options": [
+      "Hockey",
+      "Balonmano",
+      "Críquet",
+      "Voleibol"
+    ],
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país inventó el baloncesto?",
     "options": [
-      "Estados Unidos",
       "Canadá",
+      "Francia",
       "Reino Unido",
-      "Francia"
+      "Estados Unidos"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos anillos tiene la NBA ganados Michael Jordan?",
     "options": [
-      "5",
-      "6",
       "7",
-      "4"
+      "4",
+      "6",
+      "5"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte compite Fernando Alonso?",
     "options": [
-      "Rally",
-      "Fórmula 1",
+      "Nascar",
       "MotoGP",
-      "Nascar"
+      "Rally",
+      "Fórmula 1"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte se practica en Wimbledon?",
     "options": [
-      "Tenis",
       "Críquet",
+      "Tenis",
       "Golf",
       "Rugby"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuánto dura una prórroga en fútbol normalmente (cada parte)?",
     "options": [
-      "10 min",
       "15 min",
+      "5 min",
       "20 min",
-      "5 min"
+      "10 min"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país es conocido por el fútbol samba?",
     "options": [
-      "Argentina",
-      "Brasil",
+      "España",
       "Portugal",
-      "España"
+      "Brasil",
+      "Argentina"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué juego se usa el jaque mate?",
     "options": [
-      "Damas",
       "Ajedrez",
       "Dominó",
+      "Damas",
       "Go"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué ciclista español ganó múltiples Tours de Francia?",
     "options": [
-      "Induráin",
       "Contador",
+      "Purito",
       "Valverde",
-      "Purito"
+      "Induráin"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos puntos vale un tiro libre en baloncesto?",
     "options": [
-      "1",
       "2",
+      "1",
       "3",
       "4"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte se juega en la Super Bowl?",
     "options": [
       "Béisbol",
-      "Fútbol americano",
       "Baloncesto",
+      "Fútbol americano",
       "Hockey"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -4666,21 +4666,21 @@
   {
     "question": "¿En qué deporte destaca Mireia Belmonte?",
     "options": [
-      "Natación",
-      "Atletismo",
       "Ciclismo",
-      "Tenis"
+      "Tenis",
+      "Natación",
+      "Atletismo"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país ganó el Mundial de 2006?",
     "options": [
       "Italia",
+      "Alemania",
       "Francia",
-      "España",
-      "Alemania"
+      "España"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
@@ -4689,33 +4689,33 @@
     "question": "¿Cuántos jugadores hay en un equipo de waterpolo en el agua?",
     "options": [
       "6",
-      "7",
       "8",
+      "7",
       "5"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Qué objeto se lanza en lanzamiento de peso?",
-    "options": [
-      "Disco",
-      "Jabalina",
-      "Bala",
-      "Martillo"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
+    "question": "¿Qué objeto se lanza en lanzamiento de peso?",
+    "options": [
+      "Jabalina",
+      "Bala",
+      "Disco",
+      "Martillo"
+    ],
+    "correct_index": 1,
+    "category": "Deportes y Ocio"
+  },
+  {
     "question": "¿En qué deporte se usa una piscina con carriles?",
     "options": [
+      "Waterpolo",
       "Natación",
       "Salto",
-      "Waterpolo",
       "Surf"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
@@ -4732,45 +4732,45 @@
   {
     "question": "¿Cómo se llama el área del portero en fútbol?",
     "options": [
-      "Círculo central",
       "Área grande",
+      "Círculo central",
       "Banda",
       "Corner"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿Qué deporte combina esquí y tiro?",
-    "options": [
-      "Triatlón",
-      "Biatlón",
-      "Decatlón",
-      "Pentatlón"
-    ],
-    "correct_index": 1,
-    "category": "Deportes y Ocio"
-  },
-  {
-    "question": "¿En qué deporte se hace un slam dunk?",
-    "options": [
-      "Baloncesto",
-      "Voleibol",
-      "Balonmano",
-      "Tenis"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
+    "question": "¿Qué deporte combina esquí y tiro?",
+    "options": [
+      "Biatlón",
+      "Triatlón",
+      "Decatlón",
+      "Pentatlón"
+    ],
+    "correct_index": 0,
+    "category": "Deportes y Ocio"
+  },
+  {
+    "question": "¿En qué deporte se hace un slam dunk?",
+    "options": [
+      "Balonmano",
+      "Tenis",
+      "Voleibol",
+      "Baloncesto"
+    ],
+    "correct_index": 3,
+    "category": "Deportes y Ocio"
+  },
+  {
     "question": "¿Qué país ganó la Eurocopa 2012?",
     "options": [
-      "Italia",
-      "España",
       "Alemania",
-      "Portugal"
+      "Portugal",
+      "Italia",
+      "España"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
@@ -4778,8 +4778,8 @@
     "options": [
       "9",
       "10",
-      "11",
-      "8"
+      "8",
+      "11"
     ],
     "correct_index": 0,
     "category": "Deportes y Ocio"
@@ -4787,34 +4787,34 @@
   {
     "question": "¿En qué deporte se utiliza un tatami?",
     "options": [
-      "Judo",
-      "Esgrima",
       "Boxeo",
-      "Natación"
+      "Natación",
+      "Esgrima",
+      "Judo"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué piloto es leyenda de MotoGP?",
     "options": [
-      "Valentino Rossi",
-      "Lewis Hamilton",
       "Michael Schumacher",
-      "Fernando Alonso"
+      "Fernando Alonso",
+      "Lewis Hamilton",
+      "Valentino Rossi"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país sede tuvo los Juegos Olímpicos 2016?",
     "options": [
       "China",
+      "Rusia",
       "Brasil",
-      "Reino Unido",
-      "Rusia"
+      "Reino Unido"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -4822,8 +4822,8 @@
     "options": [
       "2",
       "3",
-      "4",
-      "5"
+      "5",
+      "4"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -4831,23 +4831,23 @@
   {
     "question": "¿En qué deporte se usan guantes de boxeo?",
     "options": [
-      "Karate",
       "Boxeo",
       "Judo",
+      "Karate",
       "Taekwondo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué selección ganó el Mundial 2014?",
     "options": [
+      "Países Bajos",
       "Argentina",
       "Alemania",
-      "Brasil",
-      "Países Bajos"
+      "Brasil"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -4855,8 +4855,8 @@
     "options": [
       "Tres asistencias",
       "Tres goles de un jugador",
-      "Tres partidos seguidos",
-      "Tres penaltis"
+      "Tres penaltis",
+      "Tres partidos seguidos"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -4864,12 +4864,12 @@
   {
     "question": "¿En qué deporte se usa una canasta?",
     "options": [
-      "Baloncesto",
+      "Rugby",
       "Fútbol",
-      "Tenis",
-      "Rugby"
+      "Baloncesto",
+      "Tenis"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -4886,10 +4886,10 @@
   {
     "question": "¿Cuántos jugadores hay en un equipo de balonmano en pista?",
     "options": [
-      "6",
+      "5",
       "7",
       "8",
-      "5"
+      "6"
     ],
     "correct_index": 1,
     "category": "Deportes y Ocio"
@@ -4897,23 +4897,23 @@
   {
     "question": "¿Qué deporte practica Pau Gasol?",
     "options": [
+      "Natación",
       "Baloncesto",
       "Fútbol",
-      "Tenis",
-      "Natación"
+      "Tenis"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué país nació el aikido?",
     "options": [
+      "Tailandia",
       "China",
       "Japón",
-      "Corea",
-      "Tailandia"
+      "Corea"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
@@ -4931,53 +4931,53 @@
     "question": "¿Cuántos puntos vale una canasta normal en baloncesto?",
     "options": [
       "1",
-      "2",
       "3",
-      "4"
+      "4",
+      "2"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué deporte se asocia con el estadio Santiago Bernabéu?",
     "options": [
-      "Baloncesto",
-      "Fútbol",
+      "Atletismo",
       "Rugby",
-      "Atletismo"
+      "Baloncesto",
+      "Fútbol"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿En qué deporte se usa la expresión 'love' para cero?",
     "options": [
+      "Críquet",
       "Bádminton",
       "Tenis",
-      "Golf",
-      "Críquet"
+      "Golf"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Qué país ganó el Mundial femenino 2023?",
     "options": [
-      "Inglaterra",
-      "España",
+      "Suecia",
       "Estados Unidos",
-      "Suecia"
+      "España",
+      "Inglaterra"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cuántos jugadores hay en un equipo de hockey sobre hierba?",
     "options": [
-      "9",
       "10",
+      "12",
       "11",
-      "12"
+      "9"
     ],
     "correct_index": 2,
     "category": "Deportes y Ocio"
@@ -4985,108 +4985,108 @@
   {
     "question": "¿Qué juego de cartas español usa oros, copas, espadas y bastos?",
     "options": [
-      "Póker",
-      "Baraja española",
       "Bridge",
-      "Uno"
+      "Póker",
+      "Uno",
+      "Baraja española"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Deportes y Ocio"
   },
   {
     "question": "¿Cómo se llama el reino de 'Frozen'?",
     "options": [
-      "Arendelle",
-      "Narnia",
+      "Corona",
       "Atlantis",
-      "Corona"
+      "Arendelle",
+      "Narnia"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué superhéroe es Clark Kent?",
     "options": [
-      "Batman",
       "Superman",
       "Flash",
-      "Aquaman"
+      "Aquaman",
+      "Batman"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién dirigió 'Titanic'?",
     "options": [
-      "James Cameron",
-      "Steven Spielberg",
       "Christopher Nolan",
-      "Ridley Scott"
+      "Steven Spielberg",
+      "Ridley Scott",
+      "James Cameron"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama la princesa en 'La Bella y la Bestia'?",
     "options": [
-      "Bella",
-      "Aurora",
       "Ariel",
-      "Jasmín"
+      "Bella",
+      "Jasmín",
+      "Aurora"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué banda cantó 'Hey Jude'?",
     "options": [
-      "The Beatles",
       "Queen",
-      "The Rolling Stones",
-      "U2"
+      "U2",
+      "The Beatles",
+      "The Rolling Stones"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el juguete espacial de Toy Story?",
     "options": [
       "Woody",
-      "Buzz Lightyear",
+      "Slinky",
       "Rex",
-      "Slinky"
+      "Buzz Lightyear"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué actor interpretó a Jack Sparrow?",
     "options": [
-      "Johnny Depp",
-      "Orlando Bloom",
+      "Tom Hanks",
       "Brad Pitt",
-      "Tom Hanks"
+      "Johnny Depp",
+      "Orlando Bloom"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿En qué saga aparece Hogwarts?",
     "options": [
       "Narnia",
-      "Harry Potter",
+      "El Señor de los Anillos",
       "Percy Jackson",
-      "El Señor de los Anillos"
+      "Harry Potter"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama la ciudad de Batman?",
     "options": [
-      "Metropolis",
-      "Gotham",
       "Star City",
+      "Gotham",
+      "Metropolis",
       "Central City"
     ],
     "correct_index": 1,
@@ -5095,34 +5095,34 @@
   {
     "question": "¿Qué película trata sobre un parque de dinosaurios?",
     "options": [
-      "Jurassic Park",
-      "King Kong",
       "Jumanji",
-      "Avatar"
+      "Jurassic Park",
+      "Avatar",
+      "King Kong"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién canta 'Like a Prayer'?",
     "options": [
-      "Madonna",
-      "Cher",
       "Adele",
-      "Rihanna"
+      "Madonna",
+      "Rihanna",
+      "Cher"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el mejor amigo de Bob Esponja?",
     "options": [
-      "Calamardo",
       "Patricio",
       "Arenita",
+      "Calamardo",
       "Don Cangrejo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
@@ -5130,8 +5130,8 @@
     "options": [
       "Cars",
       "Planes",
-      "Turbo",
-      "Speed"
+      "Speed",
+      "Turbo"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
@@ -5139,67 +5139,67 @@
   {
     "question": "¿Quién interpreta a Hermione en Harry Potter?",
     "options": [
-      "Emma Watson",
       "Emma Stone",
+      "Emma Watson",
       "Natalie Portman",
       "Keira Knightley"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el villano payaso de Batman?",
     "options": [
-      "Joker",
       "Riddler",
+      "Penguin",
       "Bane",
-      "Penguin"
+      "Joker"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué serie animada tiene lugar en Springfield?",
     "options": [
-      "Los Simpson",
       "Family Guy",
-      "Futurama",
-      "American Dad"
+      "American Dad",
+      "Los Simpson",
+      "Futurama"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué cantante es conocido como 'El Rey del Rock'?",
     "options": [
-      "Elvis Presley",
-      "Chuck Berry",
       "Buddy Holly",
-      "Johnny Cash"
+      "Johnny Cash",
+      "Elvis Presley",
+      "Chuck Berry"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el pez payaso en 'Buscando a Nemo'?",
     "options": [
       "Dory",
-      "Nemo",
+      "Bruce",
       "Marlin",
-      "Bruce"
+      "Nemo"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película popularizó la canción 'Let It Go'?",
     "options": [
-      "Frozen",
-      "Moana",
+      "Encanto",
       "Tangled",
-      "Encanto"
+      "Moana",
+      "Frozen"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
@@ -5216,21 +5216,21 @@
   {
     "question": "¿Cómo se llama el dragón en 'Cómo entrenar a tu dragón'?",
     "options": [
-      "Furia Nocturna",
       "Desdentao",
+      "Furia Nocturna",
       "Sisu",
       "Mushu"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué grupo cantó 'We Will Rock You'?",
     "options": [
       "Queen",
-      "ABBA",
       "The Who",
-      "KISS"
+      "KISS",
+      "ABBA"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
@@ -5238,10 +5238,10 @@
   {
     "question": "¿Cómo se llama el protagonista de 'The Legend of Zelda'?",
     "options": [
-      "Zelda",
+      "Epona",
       "Link",
-      "Ganon",
-      "Epona"
+      "Zelda",
+      "Ganon"
     ],
     "correct_index": 1,
     "category": "Entretenimiento"
@@ -5250,9 +5250,9 @@
     "question": "¿Qué actriz protagoniza 'Pretty Woman'?",
     "options": [
       "Julia Roberts",
-      "Sandra Bullock",
       "Meg Ryan",
-      "Nicole Kidman"
+      "Nicole Kidman",
+      "Sandra Bullock"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
@@ -5260,65 +5260,65 @@
   {
     "question": "¿Cómo se llama el superhéroe arácnido de Marvel?",
     "options": [
-      "Spider-Man",
+      "Deadpool",
       "Ant-Man",
-      "Venom",
-      "Deadpool"
+      "Spider-Man",
+      "Venom"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película presenta a un robot llamado WALL-E?",
     "options": [
-      "WALL-E",
-      "Robots",
+      "Astro Boy",
       "Big Hero 6",
-      "Astro Boy"
+      "WALL-E",
+      "Robots"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el burro amigo de Shrek?",
     "options": [
-      "Burro",
       "Donkey Kong",
+      "Pepe",
       "Mulo",
-      "Pepe"
+      "Burro"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué cantante lanzó el álbum '1989'?",
     "options": [
-      "Taylor Swift",
-      "Katy Perry",
       "Adele",
-      "Selena Gomez"
+      "Selena Gomez",
+      "Katy Perry",
+      "Taylor Swift"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿En qué película aparece el personaje Simba?",
     "options": [
-      "El Rey León",
       "Madagascar",
+      "Bambi",
       "Tarzán",
-      "Bambi"
+      "El Rey León"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el mago villano en Harry Potter?",
     "options": [
       "Voldemort",
-      "Snape",
       "Dumbledore",
-      "Hagrid"
+      "Hagrid",
+      "Snape"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
@@ -5327,66 +5327,66 @@
     "question": "¿Qué serie trata sobre una familia amarilla?",
     "options": [
       "Los Simpson",
+      "Rugrats",
       "Bob Esponja",
-      "Minions",
-      "Rugrats"
+      "Minions"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
   },
   {
-    "question": "¿Quién interpretó a Capitán Jack Sparrow?",
+    "question": "¿Cómo se llama el mayordomo de Batman?",
     "options": [
-      "Johnny Depp",
-      "Jared Leto",
-      "Tom Hardy",
-      "Hugh Jackman"
+      "Robin",
+      "Alfred",
+      "Gordon",
+      "Lucius Fox"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el juego con creepers y bloques?",
     "options": [
+      "Roblox",
       "Minecraft",
-      "Terraria",
       "Fortnite",
-      "Roblox"
+      "Terraria"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película de Disney se ambienta en Colombia?",
     "options": [
-      "Encanto",
-      "Coco",
       "Luca",
-      "Moana"
+      "Coco",
+      "Moana",
+      "Encanto"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién canta 'Bad Guy'?",
     "options": [
-      "Billie Eilish",
+      "Halsey",
       "Dua Lipa",
       "Lorde",
-      "Halsey"
+      "Billie Eilish"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el ayudante de Sherlock Holmes?",
     "options": [
+      "Hudson",
       "Watson",
       "Lestrade",
-      "Moriarty",
-      "Hudson"
+      "Moriarty"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
@@ -5394,8 +5394,8 @@
     "options": [
       "Darth Vader",
       "Yoda",
-      "Obi-Wan",
-      "Luke"
+      "Luke",
+      "Obi-Wan"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
@@ -5414,56 +5414,56 @@
   {
     "question": "¿Cómo se llama la princesa de 'Aladdín'?",
     "options": [
-      "Jasmín",
       "Ariel",
       "Mulan",
-      "Tiana"
+      "Tiana",
+      "Jasmín"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué serie de Netflix trata sobre ajedrez y una prodigio?",
     "options": [
+      "Stranger Things",
       "Gambito de dama",
       "The Crown",
-      "Dark",
-      "Stranger Things"
+      "Dark"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién interpretó a Wolverine en X-Men?",
     "options": [
+      "Ben Affleck",
       "Hugh Jackman",
       "Ryan Reynolds",
-      "Chris Pratt",
-      "Ben Affleck"
+      "Chris Pratt"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el protagonista de Pokémon?",
     "options": [
-      "Ash",
+      "Gary",
       "Brock",
       "Misty",
-      "Gary"
+      "Ash"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Qué película musical tiene canciones de ABBA?",
     "options": [
-      "Mamma Mia!",
       "Grease",
       "La La Land",
-      "Chicago"
+      "Chicago",
+      "Mamma Mia!"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
@@ -5480,23 +5480,23 @@
   {
     "question": "¿Qué superhéroe usa un martillo llamado Mjolnir?",
     "options": [
+      "Hawkeye",
       "Thor",
-      "Loki",
       "Hulk",
-      "Hawkeye"
+      "Loki"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Quién canta 'Blinding Lights'?",
     "options": [
-      "The Weeknd",
-      "Drake",
       "Bruno Mars",
-      "Post Malone"
+      "Post Malone",
+      "Drake",
+      "The Weeknd"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Entretenimiento"
   },
   {
@@ -5504,8 +5504,8 @@
     "options": [
       "Gryffindor",
       "Slytherin",
-      "Ravenclaw",
-      "Hufflepuff"
+      "Hufflepuff",
+      "Ravenclaw"
     ],
     "correct_index": 0,
     "category": "Entretenimiento"
@@ -5513,23 +5513,23 @@
   {
     "question": "¿Qué película de Disney está inspirada en México y el Día de Muertos?",
     "options": [
+      "Luca",
       "Coco",
       "Encanto",
-      "Luca",
       "Soul"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Entretenimiento"
   },
   {
     "question": "¿Cómo se llama el personaje verde de Star Wars que entrena a Luke?",
     "options": [
-      "Yoda",
       "Grogu",
-      "Yaddle",
-      "Jabba"
+      "Jabba",
+      "Yoda",
+      "Yaddle"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Entretenimiento"
   },
   {
@@ -5547,8 +5547,8 @@
     "question": "¿Cuál es el nombre del erizo azul de SEGA?",
     "options": [
       "Sonic",
-      "Tails",
       "Knuckles",
+      "Tails",
       "Shadow"
     ],
     "correct_index": 0,
@@ -5557,98 +5557,98 @@
   {
     "question": "¿En qué videojuego aparecen los creepers?",
     "options": [
-      "Minecraft",
-      "Fortnite",
       "Roblox",
-      "Terraria"
+      "Terraria",
+      "Minecraft",
+      "Fortnite"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la princesa que suele rescatar Mario?",
     "options": [
       "Zelda",
-      "Peach",
       "Daisy",
-      "Samus"
+      "Samus",
+      "Peach"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué empresa creó PlayStation?",
     "options": [
-      "Microsoft",
-      "Nintendo",
       "Sony",
-      "Sega"
+      "Sega",
+      "Microsoft",
+      "Nintendo"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
-    "question": "¿Cómo se llama el protagonista de The Legend of Zelda?",
+    "question": "¿En qué juego de Nintendo Luigi caza fantasmas con una aspiradora?",
     "options": [
-      "Zelda",
-      "Link",
-      "Ganon",
-      "Epona"
+      "Luigi's Mansion",
+      "Super Mario Odyssey",
+      "Mario Kart 8",
+      "New Super Mario Bros."
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego compites construyendo y disparando en una isla?",
     "options": [
       "Minecraft",
-      "Fortnite",
+      "Valorant",
       "Among Us",
-      "Valorant"
+      "Fortnite"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cuál es la consola portátil de Nintendo con dos pantallas?",
     "options": [
-      "PSP",
-      "Game Boy",
       "Nintendo DS",
-      "PS Vita"
+      "PSP",
+      "PS Vita",
+      "Game Boy"
     ],
-    "correct_index": 2,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué personaje es una bola amarilla que come puntos?",
     "options": [
-      "Pac-Man",
-      "Kirby",
       "Q*bert",
-      "Bomberman"
+      "Kirby",
+      "Bomberman",
+      "Pac-Man"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga tiene Pokémon como Pikachu?",
     "options": [
       "Digimon",
-      "Pokémon",
       "Yo-kai Watch",
-      "Monster Rancher"
+      "Monster Rancher",
+      "Pokémon"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el villano principal de la saga Mario?",
     "options": [
       "Bowser",
-      "Wario",
+      "King K. Rool",
       "Donkey Kong",
-      "King K. Rool"
+      "Wario"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -5656,12 +5656,12 @@
   {
     "question": "¿Qué juego popular de móviles usa pájaros lanzados con honda?",
     "options": [
+      "Fruit Ninja",
       "Angry Birds",
-      "Cut the Rope",
       "Clash Royale",
-      "Fruit Ninja"
+      "Cut the Rope"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
@@ -5669,8 +5669,8 @@
     "options": [
       "Halo",
       "Gears of War",
-      "Doom",
-      "Destiny"
+      "Destiny",
+      "Doom"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -5678,21 +5678,21 @@
   {
     "question": "¿Qué compañía creó Xbox?",
     "options": [
-      "Sony",
-      "Microsoft",
       "Valve",
-      "Nintendo"
+      "Sony",
+      "Nintendo",
+      "Microsoft"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de God of War (original)?",
     "options": [
-      "Ares",
+      "Hades",
       "Kratos",
-      "Zeus",
-      "Hades"
+      "Ares",
+      "Zeus"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
@@ -5700,185 +5700,185 @@
   {
     "question": "¿Qué juego de Rockstar se ambienta en ciudades como Los Santos?",
     "options": [
-      "Mafia",
       "GTA",
       "Saints Row",
+      "Mafia",
       "Watch Dogs"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el fontanero verde?",
     "options": [
-      "Luigi",
       "Waluigi",
-      "Yoshi",
-      "Toad"
+      "Luigi",
+      "Toad",
+      "Yoshi"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué personaje de Nintendo absorbe enemigos y copia habilidades?",
     "options": [
-      "Kirby",
       "Yoshi",
       "Pikachu",
+      "Kirby",
       "Fox"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego debes encontrar al impostor en una nave?",
     "options": [
-      "Fall Guys",
       "Among Us",
       "Rocket League",
-      "Overwatch"
+      "Overwatch",
+      "Fall Guys"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la consola híbrida de Nintendo lanzada en 2017?",
     "options": [
-      "Wii U",
       "Nintendo Switch",
-      "3DS",
-      "GameCube"
+      "Wii U",
+      "GameCube",
+      "3DS"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga es conocida por frases como 'Hadouken'?",
     "options": [
       "Tekken",
-      "Street Fighter",
       "Mortal Kombat",
-      "Soulcalibur"
+      "Soulcalibur",
+      "Street Fighter"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de puzzles tiene piezas que caen llamadas tetrominós?",
     "options": [
-      "Tetris",
-      "Puyo Puyo",
       "Columns",
-      "Bejeweled"
+      "Tetris",
+      "Bejeweled",
+      "Puyo Puyo"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la protagonista de Metroid?",
     "options": [
-      "Samus Aran",
       "Lara Croft",
+      "Samus Aran",
       "Jill Valentine",
       "Bayonetta"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de terror incluye a Leon S. Kennedy?",
     "options": [
       "Silent Hill",
-      "Resident Evil",
       "Dead Space",
+      "Resident Evil",
       "Outlast"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego de carreras lanzas caparazones?",
     "options": [
-      "Gran Turismo",
       "Mario Kart",
+      "F1",
       "Need for Speed",
-      "F1"
+      "Gran Turismo"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el estudio creador de Minecraft originalmente?",
     "options": [
-      "Mojang",
+      "Ubisoft",
       "Epic Games",
-      "Valve",
-      "Ubisoft"
+      "Mojang",
+      "Valve"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de fútbol de EA se llama ahora EA Sports FC?",
     "options": [
-      "PES",
-      "FIFA",
+      "eFootball",
       "Football Manager",
-      "eFootball"
+      "FIFA",
+      "PES"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el compañero dinosaurio de Mario?",
     "options": [
+      "Diddy Kong",
       "Yoshi",
       "Bowser Jr.",
-      "Toad",
-      "Diddy Kong"
+      "Toad"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de Ubisoft tiene asesinos y templarios?",
     "options": [
-      "Far Cry",
       "Assassin's Creed",
       "Watch Dogs",
-      "Splinter Cell"
+      "Splinter Cell",
+      "Far Cry"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego exploras Hyrule?",
     "options": [
-      "Final Fantasy",
-      "The Legend of Zelda",
       "Dragon Quest",
-      "Skyrim"
+      "Skyrim",
+      "The Legend of Zelda",
+      "Final Fantasy"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de Square Enix es famoso por Cloud y Sephiroth?",
     "options": [
-      "Final Fantasy VII",
+      "Chrono Trigger",
       "Dragon Quest XI",
       "Kingdom Hearts",
-      "Chrono Trigger"
+      "Final Fantasy VII"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de la saga Uncharted?",
     "options": [
       "Nathan Drake",
-      "Joel Miller",
       "Ezio Auditore",
+      "Joel Miller",
       "Lara Croft"
     ],
     "correct_index": 0,
@@ -5887,23 +5887,23 @@
   {
     "question": "¿Qué consola lanzó Nintendo antes de Switch?",
     "options": [
-      "Wii U",
       "Wii",
+      "Wii U",
       "GameCube",
       "Nintendo 64"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego cuidas una granja y un pueblo en Stardew?",
     "options": [
-      "Harvest Moon",
-      "Stardew Valley",
       "Animal Crossing",
-      "Farming Simulator"
+      "Harvest Moon",
+      "Farming Simulator",
+      "Stardew Valley"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
@@ -5921,9 +5921,9 @@
     "question": "¿Qué juego popular usa portales naranjas y azules?",
     "options": [
       "Portal",
-      "Half-Life",
       "Mirror's Edge",
-      "Quantum Break"
+      "Quantum Break",
+      "Half-Life"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -5931,100 +5931,100 @@
   {
     "question": "¿Cómo se llama el creador de Mario?",
     "options": [
-      "Hideo Kojima",
-      "Shigeru Miyamoto",
       "Satoru Iwata",
-      "Yoko Taro"
+      "Yoko Taro",
+      "Hideo Kojima",
+      "Shigeru Miyamoto"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de FromSoftware popularizó 'You Died'?",
     "options": [
-      "Dark Souls",
       "Bloodborne",
       "Elden Ring",
-      "Sekiro"
+      "Sekiro",
+      "Dark Souls"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la ciudad sandbox de Los Sims?",
     "options": [
-      "No hay una única",
+      "Vice City",
       "SimCity",
-      "Willow Creek",
-      "Vice City"
+      "No hay una única",
+      "Willow Creek"
     ],
-    "correct_index": 2,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga incluye criaturas llamadas Poké Balls para capturar?",
     "options": [
+      "Bakugan",
       "Yu-Gi-Oh!",
       "Pokémon",
-      "Digimon",
-      "Bakugan"
+      "Digimon"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué personaje de Sega es un zorro de dos colas?",
     "options": [
-      "Tails",
       "Knuckles",
-      "Amy",
-      "Shadow"
+      "Shadow",
+      "Tails",
+      "Amy"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego disparas pintura en equipo en Nintendo?",
     "options": [
-      "Splatoon",
       "ARMS",
       "Pikmin",
-      "Overwatch"
+      "Overwatch",
+      "Splatoon"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el juego de baile con asesores en pantalla de Ubisoft?",
     "options": [
-      "Dance Dance Revolution",
-      "Just Dance",
       "Beat Saber",
-      "Osu!"
+      "Osu!",
+      "Just Dance",
+      "Dance Dance Revolution"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué título de Blizzard es un shooter por equipos con héroes?",
     "options": [
-      "Overwatch",
       "Valorant",
-      "Apex Legends",
-      "Paladins"
+      "Paladins",
+      "Overwatch",
+      "Apex Legends"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cuál es el nombre del villano de Sonic?",
     "options": [
+      "Ganondorf",
       "Dr. Eggman",
-      "Bowser",
       "Dr. Wily",
-      "Ganondorf"
+      "Bowser"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
@@ -6041,54 +6041,54 @@
   {
     "question": "¿Qué juego indie trata de bajar al inframundo con Zagreus?",
     "options": [
-      "Hades",
       "Celeste",
-      "Hollow Knight",
-      "Dead Cells"
+      "Dead Cells",
+      "Hades",
+      "Hollow Knight"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de Metal Gear Solid?",
     "options": [
-      "Solid Snake",
       "Big Boss",
+      "Liquid Snake",
       "Raiden",
-      "Liquid Snake"
+      "Solid Snake"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de construcción usa mundos de bloques y supervivencia?",
     "options": [
-      "Minecraft",
-      "Roblox",
       "Terraria",
-      "No Man's Sky"
+      "No Man's Sky",
+      "Minecraft",
+      "Roblox"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué saga aparece el personaje Geralt de Rivia?",
     "options": [
-      "The Witcher",
-      "Dragon Age",
       "Elder Scrolls",
+      "Dragon Age",
+      "The Witcher",
       "Fable"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de horror en 8 bits se desarrolla en Freddy Fazbear's Pizza?",
     "options": [
-      "Poppy Playtime",
+      "Slender",
       "Five Nights at Freddy's",
-      "Bendy",
-      "Slender"
+      "Poppy Playtime",
+      "Bendy"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
@@ -6107,54 +6107,54 @@
   {
     "question": "¿Qué empresa desarrolló League of Legends?",
     "options": [
+      "Epic Games",
       "Valve",
       "Riot Games",
-      "Blizzard",
-      "Epic Games"
+      "Blizzard"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el modo battle royale de Call of Duty?",
     "options": [
+      "Firestorm",
       "Warzone",
       "Blackout 2",
-      "Firestorm",
       "Survival"
-    ],
-    "correct_index": 0,
-    "category": "Videojuegos"
-  },
-  {
-    "question": "¿Qué juego de Nintendo trata de vida en una isla con vecinos animales?",
-    "options": [
-      "Stardew Valley",
-      "Animal Crossing",
-      "Harvest Moon",
-      "My Time at Portia"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
   },
   {
+    "question": "¿Qué juego de Nintendo trata de vida en una isla con vecinos animales?",
+    "options": [
+      "My Time at Portia",
+      "Stardew Valley",
+      "Harvest Moon",
+      "Animal Crossing"
+    ],
+    "correct_index": 3,
+    "category": "Videojuegos"
+  },
+  {
     "question": "¿Cuál es el nombre de la consola de Nintendo de 2006 con mando de movimiento?",
     "options": [
+      "Switch",
       "Wii",
-      "Wii U",
       "GameCube",
-      "Switch"
+      "Wii U"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de lucha tiene a Scorpion y Sub-Zero?",
     "options": [
-      "Tekken",
+      "Killer Instinct",
       "Mortal Kombat",
-      "Street Fighter",
-      "Killer Instinct"
+      "Tekken",
+      "Street Fighter"
     ],
     "correct_index": 1,
     "category": "Videojuegos"
@@ -6162,32 +6162,32 @@
   {
     "question": "¿En qué juego aparece el personaje Donkey Kong?",
     "options": [
-      "Donkey Kong",
+      "Spyro",
       "Sonic",
-      "Crash Bandicoot",
-      "Spyro"
+      "Donkey Kong",
+      "Crash Bandicoot"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de Valve usa el Gravity Gun?",
     "options": [
-      "Half-Life 2",
-      "Portal 2",
+      "Quake",
       "Doom",
-      "Quake"
+      "Half-Life 2",
+      "Portal 2"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de la saga Mega Man?",
     "options": [
       "Mega Man",
+      "Zero",
       "Proto Man",
-      "X",
-      "Zero"
+      "X"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -6196,9 +6196,9 @@
     "question": "¿Qué estudio creó The Last of Us?",
     "options": [
       "Naughty Dog",
+      "Guerrilla",
       "Santa Monica",
-      "Insomniac",
-      "Guerrilla"
+      "Insomniac"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -6206,43 +6206,43 @@
   {
     "question": "¿Qué juego de ritmo usa una espada para cortar bloques?",
     "options": [
-      "Beat Saber",
       "Guitar Hero",
-      "Just Dance",
-      "Osu!"
+      "Osu!",
+      "Beat Saber",
+      "Just Dance"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué plataforma nació originalmente Fortnite Battle Royale?",
     "options": [
-      "PC y consolas",
-      "Solo móviles",
+      "Solo consolas",
       "Solo PC",
-      "Solo consolas"
+      "Solo móviles",
+      "PC y consolas"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el mapa clásico de Among Us?",
     "options": [
-      "The Skeld",
-      "Dust II",
+      "Erangel",
       "Nuketown",
-      "Erangel"
+      "The Skeld",
+      "Dust II"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de Capcom tiene cazadores de monstruos?",
     "options": [
       "Monster Hunter",
-      "Dark Souls",
       "Dragon's Dogma",
-      "Toukiden"
+      "Toukiden",
+      "Dark Souls"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -6250,12 +6250,12 @@
   {
     "question": "¿Qué juego de mundo abierto de Nintendo salió con Switch?",
     "options": [
+      "Wind Waker",
       "Breath of the Wild",
       "Twilight Princess",
-      "Skyward Sword",
-      "Wind Waker"
+      "Skyward Sword"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
@@ -6272,32 +6272,32 @@
   {
     "question": "¿Qué juego de cartas digital es de Blizzard?",
     "options": [
-      "Hearthstone",
-      "Gwent",
       "Magic Arena",
-      "Legends of Runeterra"
+      "Hearthstone",
+      "Legends of Runeterra",
+      "Gwent"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de terror japonés se desarrolla en Silent Hill?",
     "options": [
-      "Resident Evil",
-      "Silent Hill",
+      "Clock Tower",
       "Fatal Frame",
-      "Clock Tower"
+      "Resident Evil",
+      "Silent Hill"
     ],
-    "correct_index": 1,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué juego controlas a un caballero en Hallownest?",
     "options": [
       "Hollow Knight",
+      "Shovel Knight",
       "Celeste",
-      "Ori",
-      "Shovel Knight"
+      "Ori"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -6305,21 +6305,21 @@
   {
     "question": "¿Qué personaje de Nintendo es un cazarrecompensas espacial?",
     "options": [
-      "Samus",
       "Fox",
+      "Samus",
       "Captain Falcon",
       "Marth"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué consola portátil sucedió a Game Boy Advance?",
     "options": [
       "Nintendo DS",
+      "Game Boy Color",
       "PSP",
-      "3DS",
-      "Game Boy Color"
+      "3DS"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -6327,65 +6327,65 @@
   {
     "question": "¿Cómo se llama el juego de coches fútbol?",
     "options": [
-      "Rocket League",
-      "Trackmania",
       "Forza",
-      "Gran Turismo"
+      "Gran Turismo",
+      "Trackmania",
+      "Rocket League"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué empresa creó la saga Final Fantasy?",
     "options": [
+      "Bandai Namco",
       "Capcom",
       "Square Enix",
-      "Konami",
-      "Bandai Namco"
+      "Konami"
     ],
-    "correct_index": 1,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego de rol de Bethesda tiene la frase 'Fus Ro Dah'?",
     "options": [
+      "Morrowind",
       "Skyrim",
-      "Oblivion",
       "Fallout 3",
-      "Morrowind"
+      "Oblivion"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama el protagonista de Crash Bandicoot?",
     "options": [
-      "Crash",
-      "Coco",
+      "Dingodile",
       "Cortex",
-      "Dingodile"
+      "Coco",
+      "Crash"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué juego móvil popular tiene un tablero de clanes y cartas?",
     "options": [
-      "Clash Royale",
-      "Brawl Stars",
+      "Subway Surfers",
       "PUBG Mobile",
-      "Subway Surfers"
+      "Brawl Stars",
+      "Clash Royale"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿En qué saga aparece Ryu como luchador?",
     "options": [
       "Street Fighter",
-      "Tekken",
       "King of Fighters",
-      "Virtua Fighter"
+      "Virtua Fighter",
+      "Tekken"
     ],
     "correct_index": 0,
     "category": "Videojuegos"
@@ -6393,53 +6393,53 @@
   {
     "question": "¿Qué juego de supervivencia dejó caer jugadores en Erangel?",
     "options": [
-      "PUBG",
-      "Apex Legends",
+      "Warzone",
       "Fortnite",
-      "Warzone"
+      "Apex Legends",
+      "PUBG"
     ],
-    "correct_index": 0,
+    "correct_index": 3,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la princesa de Hyrule?",
     "options": [
-      "Peach",
       "Zelda",
+      "Peach",
       "Daisy",
       "Rosalina"
     ],
-    "correct_index": 1,
+    "correct_index": 0,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué título de Nintendo es un simulador de vida en la isla?",
     "options": [
-      "Animal Crossing: New Horizons",
-      "Tomodachi Life",
       "Miitopia",
-      "Nintendogs"
+      "Animal Crossing: New Horizons",
+      "Nintendogs",
+      "Tomodachi Life"
     ],
-    "correct_index": 0,
+    "correct_index": 1,
     "category": "Videojuegos"
   },
   {
     "question": "¿Qué saga de juegos tiene entregas como 'Ocarina of Time'?",
     "options": [
-      "The Legend of Zelda",
+      "Castlevania",
       "Final Fantasy",
-      "Metroid",
-      "Castlevania"
+      "The Legend of Zelda",
+      "Metroid"
     ],
-    "correct_index": 0,
+    "correct_index": 2,
     "category": "Videojuegos"
   },
   {
     "question": "¿Cómo se llama la consola de Microsoft de 2020?",
     "options": [
-      "Xbox One",
-      "Xbox Series X/S",
       "Xbox 360",
+      "Xbox Series X/S",
+      "Xbox One",
       "Xbox"
     ],
     "correct_index": 1,

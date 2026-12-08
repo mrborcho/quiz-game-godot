@@ -106,8 +106,27 @@ func _refresh() -> void:
 		best_text = "%d / %d" % [best_score, best_total]
 
 	var ach := "%d/%d" % [GameManager.get_unlocked_achievements_count(), GameManager.get_achievement_defs().size()]
-	_stats_label.text = "Perfil: %s\n\nPartidas jugadas: %d\nMejor resultado: %s\nAciertos totales: %d / %d\nPrecisión: %d%%\nLogros: %s" % [
-		GameManager.get_current_profile_name(), games, best_text, total_correct, total_answered, accuracy, ach
+	var cat_lines := ""
+	var cs = GameManager.stats.get("category_stats", {})
+	if typeof(cs) == TYPE_DICTIONARY and not cs.is_empty():
+		# ordenar por nombre
+		var keys := []
+		for k in cs.keys():
+			keys.append(str(k))
+		keys.sort()
+		cat_lines = "\n\nPor categoría:"
+		for k in keys:
+			var entry = cs[k]
+			if typeof(entry) != TYPE_DICTIONARY:
+				continue
+			var a := int(entry.get("answered", 0))
+			var c := int(entry.get("correct", 0))
+			var pct := 0
+			if a > 0:
+				pct = int(round((float(c) / float(a)) * 100.0))
+			cat_lines += "\n- %s: %d/%d (%d%%)" % [k, c, a, pct]
+	_stats_label.text = "Perfil: %s\n\nPartidas jugadas: %d\nMejor resultado: %s\nAciertos totales: %d / %d\nPrecisión: %d%%\nLogros: %s%s" % [
+		GameManager.get_current_profile_name(), games, best_text, total_correct, total_answered, accuracy, ach, cat_lines
 	]
 
 	_confirm_reset = false
