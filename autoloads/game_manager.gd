@@ -328,7 +328,7 @@ func apply_fullscreen() -> void:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
 
 func apply_ui_scale() -> void:
-	var factor := 1.15 if ui_scale == "large" else 1.0
+	var factor := 1.1 if ui_scale == "large" else 1.0
 	var window := get_tree().root
 	if window:
 		window.content_scale_factor = factor
