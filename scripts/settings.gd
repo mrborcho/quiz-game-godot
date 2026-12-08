@@ -5,6 +5,9 @@ extends Control
 var _time_button: Button
 var _fullscreen_button: Button
 var _scale_button: Button
+var _sound_button: Button
+var _contrast_button: Button
+var _animations_button: Button
 var _pack_button: Button
 var _update_replace_button: Button
 var _update_merge_button: Button
@@ -24,12 +27,12 @@ func _ready() -> void:
 
 func _build_ui() -> void:
 	var bg := ColorRect.new()
-	bg.color = Color("141b26")
+	bg.color = Color("000000") if GameManager.high_contrast else Color("141b26")
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
 
 	var bg2 := ColorRect.new()
-	bg2.color = Color(0.3, 0.6, 1.0, 0.05)
+	bg2.color = Color(0, 0, 0, 0) if GameManager.high_contrast else Color(0.3, 0.6, 1.0, 0.05)
 	bg2.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg2)
 
@@ -93,6 +96,18 @@ func _build_ui() -> void:
 	_scale_button.pressed.connect(_on_scale_pressed)
 	vbox.add_child(_scale_button)
 
+	_sound_button = _make_button("Sonido: Sí")
+	_sound_button.pressed.connect(_on_sound_pressed)
+	vbox.add_child(_sound_button)
+
+	_contrast_button = _make_button("Alto contraste: No")
+	_contrast_button.pressed.connect(_on_contrast_pressed)
+	vbox.add_child(_contrast_button)
+
+	_animations_button = _make_button("Animaciones: Sí")
+	_animations_button.pressed.connect(_on_animations_pressed)
+	vbox.add_child(_animations_button)
+
 	_pack_button = _make_button("Paquete: General (504)")
 	_pack_button.pressed.connect(_on_pack_pressed)
 	vbox.add_child(_pack_button)
@@ -117,7 +132,7 @@ func _build_ui() -> void:
 	_back_button.pressed.connect(_on_back_pressed)
 	vbox.add_child(_back_button)
 
-	var nav: Array[Button] = [_time_button, _fullscreen_button, _scale_button, _pack_button, _update_replace_button, _update_merge_button, _back_button]
+	var nav: Array[Button] = [_time_button, _fullscreen_button, _scale_button, _sound_button, _contrast_button, _animations_button, _pack_button, _update_replace_button, _update_merge_button, _back_button]
 	for i in range(nav.size()):
 		var btn: Button = nav[i]
 		var prev: Button = nav[(i - 1 + nav.size()) % nav.size()]
@@ -132,6 +147,9 @@ func _sync_from_manager() -> void:
 	_update_time_label()
 	_update_fullscreen_label()
 	_update_scale_label()
+	_update_sound_label()
+	_update_contrast_label()
+	_update_animations_label()
 	_update_pack_label()
 
 func _update_time_label() -> void:
@@ -145,7 +163,21 @@ func _update_fullscreen_label() -> void:
 	_fullscreen_button.text = "Pantalla completa: %s" % ("Sí" if GameManager.fullscreen else "No")
 
 func _update_scale_label() -> void:
-	_scale_button.text = "Tamaño interfaz: %s" % ("Grande" if GameManager.ui_scale == "large" else "Normal")
+	var label := "Normal"
+	if GameManager.ui_scale == "large":
+		label = "Grande"
+	elif GameManager.ui_scale == "xlarge":
+		label = "Extra grande"
+	_scale_button.text = "Tamaño interfaz: %s" % label
+
+func _update_sound_label() -> void:
+	_sound_button.text = "Sonido: %s" % ("Sí" if GameManager.sound_enabled else "No")
+
+func _update_contrast_label() -> void:
+	_contrast_button.text = "Alto contraste: %s" % ("Sí" if GameManager.high_contrast else "No")
+
+func _update_animations_label() -> void:
+	_animations_button.text = "Animaciones: %s" % ("Sí" if GameManager.animations_enabled else "No")
 
 func _update_pack_label() -> void:
 	if QuestionLoader.packs.is_empty():
@@ -167,8 +199,29 @@ func _on_fullscreen_pressed() -> void:
 	_fullscreen_button.grab_focus()
 
 func _on_scale_pressed() -> void:
-	GameManager.set_ui_scale("large" if GameManager.ui_scale == "normal" else "normal")
+	var next := "normal"
+	if GameManager.ui_scale == "normal":
+		next = "large"
+	elif GameManager.ui_scale == "large":
+		next = "xlarge"
+	else:
+		next = "normal"
+	GameManager.set_ui_scale(next)
 	_update_scale_label()
+
+func _on_sound_pressed() -> void:
+	GameManager.set_sound_enabled(not GameManager.sound_enabled)
+	_update_sound_label()
+	if GameManager.sound_enabled:
+		AudioManager.play_click()
+
+func _on_contrast_pressed() -> void:
+	GameManager.set_high_contrast(not GameManager.high_contrast)
+	_update_contrast_label()
+
+func _on_animations_pressed() -> void:
+	GameManager.set_animations_enabled(not GameManager.animations_enabled)
+	_update_animations_label()
 
 func _on_pack_pressed() -> void:
 	if QuestionLoader.packs.is_empty():

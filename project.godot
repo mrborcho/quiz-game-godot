@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 
 GameManager="*res://autoloads/game_manager.gd"
 QuestionLoader="*res://autoloads/question_loader.gd"
+AudioManager="*res://autoloads/audio_manager.gd"
 
 [display]
 

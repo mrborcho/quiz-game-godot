@@ -43,12 +43,12 @@ func _ready() -> void:
 
 func _build_ui() -> void:
 	var bg := ColorRect.new()
-	bg.color = Color("141b26")
+	bg.color = Color("000000") if GameManager.high_contrast else Color("141b26")
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
 
 	var bg2 := ColorRect.new()
-	bg2.color = Color(0.3, 0.6, 1.0, 0.05)
+	bg2.color = Color(0, 0, 0, 0) if GameManager.high_contrast else Color(0.3, 0.6, 1.0, 0.05)
 	bg2.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg2)
 
@@ -264,17 +264,20 @@ func _show_current_question() -> void:
 			_timer_bar.visible = false
 
 	# Animación de entrada (sutil)
-	_question_panel.modulate = Color(1,1,1,0)
-	var tween := create_tween()
-	tween.tween_property(_question_panel, "modulate", Color(1,1,1,1), 0.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
-	for i in range(_option_buttons.size()):
-		var btn := _option_buttons[i]
-		if not btn.visible:
-			continue
-		btn.modulate = Color(1,1,1,0)
-		var bt := create_tween()
-		bt.tween_interval(0.03 * i)
-		bt.tween_property(btn, "modulate", Color(1,1,1,1), 0.15).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	if GameManager.animations_enabled:
+		_question_panel.modulate = Color(1,1,1,0)
+		var tween := create_tween()
+		tween.tween_property(_question_panel, "modulate", Color(1,1,1,1), 0.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		for i in range(_option_buttons.size()):
+			var btn := _option_buttons[i]
+			if not btn.visible:
+				continue
+			btn.modulate = Color(1,1,1,0)
+			var bt := create_tween()
+			bt.tween_interval(0.03 * i)
+			bt.tween_property(btn, "modulate", Color(1,1,1,1), 0.15).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	else:
+		_question_panel.modulate = Color(1,1,1,1)
 
 	# Enfocar primera opción visible (importante para mando/TV)
 	await get_tree().process_frame
@@ -297,6 +300,10 @@ func _on_option_pressed(index: int) -> void:
 	var correct_index := int(q.get("correct_index", -1))
 	var correct_text := _get_option_text_from_question(q, correct_index)
 	var was_correct := GameManager.submit_answer(index)
+	if was_correct:
+		AudioManager.play_correct()
+	else:
+		AudioManager.play_wrong()
 
 	_apply_answer_feedback(index, correct_index, correct_text, was_correct, false)
 	_score_label.text = GameManager.get_score_text()
@@ -341,6 +348,7 @@ func _handle_timeout() -> void:
 	var correct_text := _get_option_text_from_question(q, correct_index)
 	# Tiempo agotado cuenta como intento fallido (avanza la pregunta sin sumar punto).
 	GameManager.submit_answer(-1)
+	AudioManager.play_wrong()
 
 	_apply_answer_feedback(-1, correct_index, correct_text, false, true)
 	_score_label.text = GameManager.get_score_text()
@@ -358,20 +366,21 @@ func _apply_answer_feedback(selected_index: int, correct_index: int, correct_tex
 			btn.modulate = Color(0.75, 0.75, 0.75, 0.9)
 
 	# Animación sutil de feedback
-	if correct_index >= 0 and correct_index < _option_buttons.size():
-		var correct_btn := _option_buttons[correct_index]
-		correct_btn.pivot_offset = correct_btn.size / 2
-		var t := create_tween()
-		t.tween_property(correct_btn, "scale", Vector2(1.03, 1.03), 0.08).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
-		t.tween_property(correct_btn, "scale", Vector2(1.0, 1.0), 0.12).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
-	if not was_correct and selected_index >= 0 and selected_index < _option_buttons.size():
-		var wrong_btn := _option_buttons[selected_index]
-		var start_x := wrong_btn.position.x
-		var tw := create_tween()
-		tw.tween_property(wrong_btn, "position:x", start_x - 6, 0.04)
-		tw.tween_property(wrong_btn, "position:x", start_x + 6, 0.06)
-		tw.tween_property(wrong_btn, "position:x", start_x - 3, 0.05)
-		tw.tween_property(wrong_btn, "position:x", start_x, 0.04)
+	if GameManager.animations_enabled:
+		if correct_index >= 0 and correct_index < _option_buttons.size():
+			var correct_btn := _option_buttons[correct_index]
+			correct_btn.pivot_offset = correct_btn.size / 2
+			var t := create_tween()
+			t.tween_property(correct_btn, "scale", Vector2(1.03, 1.03), 0.08).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+			t.tween_property(correct_btn, "scale", Vector2(1.0, 1.0), 0.12).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+		if not was_correct and selected_index >= 0 and selected_index < _option_buttons.size():
+			var wrong_btn := _option_buttons[selected_index]
+			var start_x := wrong_btn.position.x
+			var tw := create_tween()
+			tw.tween_property(wrong_btn, "position:x", start_x - 6, 0.04)
+			tw.tween_property(wrong_btn, "position:x", start_x + 6, 0.06)
+			tw.tween_property(wrong_btn, "position:x", start_x - 3, 0.05)
+			tw.tween_property(wrong_btn, "position:x", start_x, 0.04)
 
 	_feedback_label.modulate = Color(1,1,1,0)
 	if timed_out:
@@ -383,8 +392,11 @@ func _apply_answer_feedback(selected_index: int, correct_index: int, correct_tex
 	else:
 		_feedback_label.text = "Incorrecto. Respuesta: %s" % correct_text
 		_feedback_label.modulate = Color(1.0, 0.55, 0.55, 0.0)
-	var ft := create_tween()
-	ft.tween_property(_feedback_label, "modulate:a", 1.0, 0.15)
+	if GameManager.animations_enabled:
+		var ft := create_tween()
+		ft.tween_property(_feedback_label, "modulate:a", 1.0, 0.15)
+	else:
+		_feedback_label.modulate.a = 1.0
 
 func _get_option_text_from_question(q: Dictionary, index: int) -> String:
 	var options: Array = q.get("options", [])
@@ -410,9 +422,12 @@ func _start_handoff() -> void:
 	_handoff_label.text = "Pasa el mando a %s" % GameManager.get_current_player_name()
 	_update_handoff_countdown_label()
 	_handoff_overlay.visible = true
-	_handoff_overlay.modulate = Color(1,1,1,0)
-	var tw := create_tween()
-	tw.tween_property(_handoff_overlay, "modulate", Color(1,1,1,1), 0.2)
+	if GameManager.animations_enabled:
+		_handoff_overlay.modulate = Color(1,1,1,0)
+		var tw := create_tween()
+		tw.tween_property(_handoff_overlay, "modulate", Color(1,1,1,1), 0.2)
+	else:
+		_handoff_overlay.modulate = Color(1,1,1,1)
 	_handoff_timer.start()
 	await get_tree().process_frame
 	_handoff_button.grab_focus()
@@ -456,8 +471,11 @@ func _update_timer_label() -> void:
 	if _time_per_question > 0:
 		_timer_bar.max_value = _time_per_question
 		_timer_bar.visible = true
-		var tween := create_tween()
-		tween.tween_property(_timer_bar, "value", float(_time_left), 0.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		if GameManager.animations_enabled:
+			var tween := create_tween()
+			tween.tween_property(_timer_bar, "value", float(_time_left), 0.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		else:
+			_timer_bar.value = float(_time_left)
 	else:
 		_timer_bar.visible = false
 	if _time_left <= 5:

@@ -60,12 +60,12 @@ func _load_options() -> void:
 
 func _build_ui() -> void:
 	var bg := ColorRect.new()
-	bg.color = Color("141b26")
+	bg.color = Color("000000") if GameManager.high_contrast else Color("141b26")
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
 
 	var bg2 := ColorRect.new()
-	bg2.color = Color(0.3, 0.6, 1.0, 0.05)
+	bg2.color = Color(0, 0, 0, 0) if GameManager.high_contrast else Color(0.3, 0.6, 1.0, 0.05)
 	bg2.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg2)
 
