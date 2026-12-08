@@ -251,7 +251,7 @@ func _make_button(text: String) -> Button:
 	var focus := normal.duplicate()
 	focus.bg_color = Color("345a7a")
 	focus.border_color = Color("e8f1ff")
-	focus.set_border_width_all(4)
+	focus.set_border_width_all(5)
 	btn.add_theme_stylebox_override("focus", focus)
 
 	var disabled := normal.duplicate()

@@ -4,6 +4,7 @@ extends Control
 
 var _time_button: Button
 var _fullscreen_button: Button
+var _scale_button: Button
 var _pack_button: Button
 var _update_replace_button: Button
 var _update_merge_button: Button
@@ -82,6 +83,10 @@ func _build_ui() -> void:
 	_fullscreen_button.pressed.connect(_on_fullscreen_pressed)
 	vbox.add_child(_fullscreen_button)
 
+	_scale_button = _make_button("Tamaño interfaz: Normal")
+	_scale_button.pressed.connect(_on_scale_pressed)
+	vbox.add_child(_scale_button)
+
 	_pack_button = _make_button("Paquete: General (504)")
 	_pack_button.pressed.connect(_on_pack_pressed)
 	vbox.add_child(_pack_button)
@@ -106,7 +111,7 @@ func _build_ui() -> void:
 	_back_button.pressed.connect(_on_back_pressed)
 	vbox.add_child(_back_button)
 
-	var nav: Array[Button] = [_time_button, _fullscreen_button, _pack_button, _update_replace_button, _update_merge_button, _back_button]
+	var nav: Array[Button] = [_time_button, _fullscreen_button, _scale_button, _pack_button, _update_replace_button, _update_merge_button, _back_button]
 	for i in range(nav.size()):
 		var btn: Button = nav[i]
 		var prev: Button = nav[(i - 1 + nav.size()) % nav.size()]
@@ -120,6 +125,7 @@ func _sync_from_manager() -> void:
 		_time_index = 1
 	_update_time_label()
 	_update_fullscreen_label()
+	_update_scale_label()
 	_update_pack_label()
 
 func _update_time_label() -> void:
@@ -131,6 +137,9 @@ func _update_time_label() -> void:
 
 func _update_fullscreen_label() -> void:
 	_fullscreen_button.text = "Pantalla completa: %s" % ("Sí" if GameManager.fullscreen else "No")
+
+func _update_scale_label() -> void:
+	_scale_button.text = "Tamaño interfaz: %s" % ("Grande" if GameManager.ui_scale == "large" else "Normal")
 
 func _update_pack_label() -> void:
 	if QuestionLoader.packs.is_empty():
@@ -150,6 +159,10 @@ func _on_fullscreen_pressed() -> void:
 	_update_fullscreen_label()
 	await get_tree().process_frame
 	_fullscreen_button.grab_focus()
+
+func _on_scale_pressed() -> void:
+	GameManager.set_ui_scale("large" if GameManager.ui_scale == "normal" else "normal")
+	_update_scale_label()
 
 func _on_pack_pressed() -> void:
 	if QuestionLoader.packs.is_empty():
@@ -227,7 +240,7 @@ func _make_button(text: String) -> Button:
 	var focus := normal.duplicate()
 	focus.bg_color = Color("345a7a")
 	focus.border_color = Color("e8f1ff")
-	focus.set_border_width_all(4)
+	focus.set_border_width_all(5)
 	btn.add_theme_stylebox_override("focus", focus)
 
 	var disabled := normal.duplicate()

@@ -28,6 +28,7 @@ var selected_category: String = "Todas"
 var questions_per_game: int = DEFAULT_QUESTIONS_PER_GAME
 var time_per_question: int = DEFAULT_TIME_PER_QUESTION # 0 = sin tiempo
 var fullscreen: bool = false
+var ui_scale: String = "normal" # normal | large
 
 # Perfiles y estadísticas (modo solo)
 var profiles: Array[String] = ["Perfil 1", "Perfil 2", "Perfil 3"]
@@ -43,6 +44,7 @@ var stats: Dictionary = {
 func _ready() -> void:
 	load_data()
 	apply_fullscreen()
+	apply_ui_scale()
 
 func start_new_game() -> void:
 	score = 0
@@ -193,6 +195,7 @@ func save_data() -> void:
 	cfg.set_value("settings", "questions_per_game", questions_per_game)
 	cfg.set_value("settings", "time_per_question", time_per_question)
 	cfg.set_value("settings", "fullscreen", fullscreen)
+	cfg.set_value("settings", "ui_scale", ui_scale)
 	cfg.set_value("settings", "game_mode", game_mode)
 	cfg.set_value("settings", "solo_mode", solo_mode)
 	cfg.set_value("settings", "player_count", player_count)
@@ -250,6 +253,9 @@ func load_data() -> void:
 	questions_per_game = int(cfg.get_value("settings", "questions_per_game", questions_per_game))
 	time_per_question = int(cfg.get_value("settings", "time_per_question", time_per_question))
 	fullscreen = bool(cfg.get_value("settings", "fullscreen", fullscreen))
+	ui_scale = str(cfg.get_value("settings", "ui_scale", ui_scale))
+	if ui_scale != "normal" and ui_scale != "large":
+		ui_scale = "normal"
 	game_mode = str(cfg.get_value("settings", "game_mode", game_mode))
 	if game_mode == "versus2":
 		game_mode = "multi"
@@ -269,6 +275,17 @@ func apply_fullscreen() -> void:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 	else:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+
+func apply_ui_scale() -> void:
+	var factor := 1.15 if ui_scale == "large" else 1.0
+	var window := get_tree().root
+	if window:
+		window.content_scale_factor = factor
+
+func set_ui_scale(value: String) -> void:
+	ui_scale = value if value in ["normal", "large"] else "normal"
+	apply_ui_scale()
+	save_data()
 
 func set_fullscreen(value: bool) -> void:
 	fullscreen = value

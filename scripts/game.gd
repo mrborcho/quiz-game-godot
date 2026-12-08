@@ -90,8 +90,8 @@ func _build_ui() -> void:
 
 	_category_label = Label.new()
 	_category_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_category_label.add_theme_font_size_override("font_size", 18)
-	_category_label.modulate = Color(0.8, 0.9, 1.0, 0.95)
+	_category_label.add_theme_font_size_override("font_size", 22)
+	_category_label.modulate = Color(0.9, 0.95, 1.0, 1.0)
 	root_vbox.add_child(_category_label)
 
 	# Question panel
@@ -219,9 +219,16 @@ func _show_current_question() -> void:
 	_score_label.text = GameManager.get_score_text()
 	var cat_text := "Categoría: %s" % str(q.get("category", "General"))
 	if GameManager.game_mode == "multi":
-		_category_label.text = "Turno: %s  |  %s" % [GameManager.get_current_player_name(), cat_text]
+		var pidx := GameManager.get_current_player_index()
+		var colors := [Color("7ec8ff"), Color("ffd37a"), Color("9dffb0"), Color("ff9fb0")]
+		var pcolor: Color = colors[pidx % colors.size()]
+		_category_label.text = "► Turno: %s  |  %s" % [GameManager.get_current_player_name(), cat_text]
+		_category_label.add_theme_color_override("font_color", pcolor)
+		_category_label.add_theme_font_size_override("font_size", 26)
 	else:
 		_category_label.text = cat_text
+		_category_label.add_theme_color_override("font_color", Color(0.9, 0.95, 1.0, 1.0))
+		_category_label.add_theme_font_size_override("font_size", 20)
 	_question_label.text = str(q.get("question", ""))
 
 	var options: Array = q.get("options", [])
@@ -484,7 +491,7 @@ func _style_answer_button(btn: Button) -> void:
 	var focus := normal.duplicate()
 	focus.bg_color = Color("345a7a")
 	focus.border_color = Color("e8f1ff")
-	focus.set_border_width_all(4)
+	focus.set_border_width_all(5)
 	btn.add_theme_stylebox_override("focus", focus)
 
 	var disabled := normal.duplicate()
