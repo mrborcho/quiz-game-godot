@@ -171,6 +171,16 @@ func _build_ui() -> void:
 	hint.modulate = Color(0.85, 0.85, 0.9, 0.8)
 	root_vbox.add_child(hint)
 
+	var menu_btn := Button.new()
+	menu_btn.text = "Volver al menú"
+	menu_btn.custom_minimum_size = Vector2(220, 44)
+	menu_btn.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	menu_btn.add_theme_font_size_override("font_size", 18)
+	menu_btn.focus_mode = Control.FOCUS_ALL
+	_style_answer_button(menu_btn)
+	menu_btn.pressed.connect(_on_menu_pressed)
+	root_vbox.add_child(menu_btn)
+
 	_next_timer = Timer.new()
 	_next_timer.one_shot = true
 	_next_timer.timeout.connect(_on_next_timeout)
@@ -244,6 +254,7 @@ func _show_current_question() -> void:
 			btn.disabled = true
 
 	# Temporizador
+	var is_practice := (GameManager.game_mode == "solo" and GameManager.solo_mode == "practice")
 	if GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack":
 		# Temporizador global (no reiniciar por pregunta)
 		_time_left = GameManager.time_attack_left
@@ -254,12 +265,12 @@ func _show_current_question() -> void:
 			_countdown_timer.start()
 	else:
 		_countdown_timer.stop()
-		if _time_per_question > 0:
+		if _time_per_question > 0 and not is_practice:
 			_time_left = _time_per_question
 			_update_timer_label()
 			_countdown_timer.start()
 		else:
-			_timer_label.text = "Sin tiempo"
+			_timer_label.text = "Práctica (sin tiempo)" if is_practice else "Sin tiempo"
 			_timer_label.modulate = Color(0.8, 0.9, 1.0)
 			_timer_bar.visible = false
 
@@ -452,6 +463,14 @@ func _finish_handoff() -> void:
 
 func _on_handoff_ready_pressed() -> void:
 	_finish_handoff()
+
+func _on_menu_pressed() -> void:
+	_next_timer.stop()
+	_countdown_timer.stop()
+	_handoff_timer.stop()
+	_handoff_active = false
+	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+
 
 func _update_handoff_countdown_label() -> void:
 	_handoff_countdown_label.text = "Siguiente turno en %d..." % _handoff_time_left

@@ -14,7 +14,7 @@ var last_answer_correct: bool = false
 
 # Modo de juego
 var game_mode: String = "solo" # "solo" | "multi"
-var solo_mode: String = "classic" # "classic" | "survival" | "timeattack" | "streak"
+var solo_mode: String = "classic" # "classic" | "survival" | "timeattack" | "streak" | "practice"
 var player_count: int = 2 # 2-4 (solo en modo multi)
 var player_names: Array[String] = ["Jugador 1", "Jugador 2", "Jugador 3", "Jugador 4"]
 var player_scores: Array[int] = [0, 0, 0, 0]
@@ -161,6 +161,8 @@ func get_result_text() -> String:
 		return "Aciertos en 60 s: %d" % score
 	if solo_mode == "streak":
 		return "Puntos: %d (mejor racha: %d)" % [score, best_streak]
+	if solo_mode == "practice":
+		return "Práctica: %d correctas de %d" % [score, current_question_index]
 	return "Acertaste %d de %d" % [score, total_questions]
 
 func get_category_text() -> String:
@@ -174,6 +176,8 @@ func record_game_result() -> void:
 	if game_mode == "multi":
 		_unlock_achievement("party")
 		save_data()
+		return
+	if game_mode == "solo" and solo_mode == "practice":
 		return
 	# modo solo
 	if selected_category != "" and not played_categories.has(selected_category):
@@ -323,7 +327,7 @@ func load_data() -> void:
 	if game_mode != "solo" and game_mode != "multi":
 		game_mode = "solo"
 	solo_mode = str(cfg.get_value("settings", "solo_mode", solo_mode))
-	if not ["classic", "survival", "timeattack", "streak"].has(solo_mode):
+	if not ["classic", "survival", "timeattack", "streak", "practice"].has(solo_mode):
 		solo_mode = "classic"
 	player_count = int(cfg.get_value("settings", "player_count", player_count))
 	player_count = clampi(player_count, 2, 4)

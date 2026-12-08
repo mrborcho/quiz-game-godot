@@ -19,7 +19,8 @@ var _solo_modes := [
 	{"id": "classic", "label": "Clásico"},
 	{"id": "survival", "label": "Supervivencia"},
 	{"id": "timeattack", "label": "Contrarreloj 60 s"},
-	{"id": "streak", "label": "Racha"}
+	{"id": "streak", "label": "Racha"},
+	{"id": "practice", "label": "Práctica"}
 ]
 var _solo_mode_index := 0
 
