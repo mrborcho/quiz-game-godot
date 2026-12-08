@@ -203,10 +203,8 @@ func _on_solo_mode_pressed() -> void:
 	_sync_ui()
 
 func _on_category_pressed() -> void:
-	_category_index = (_category_index + 1) % _categories.size()
-	GameManager.selected_category = _categories[_category_index]
 	GameManager.save_data()
-	_sync_ui()
+	get_tree().change_scene_to_file("res://scenes/category_select.tscn")
 
 func _on_count_pressed() -> void:
 	if GameManager.game_mode == "solo" and (GameManager.solo_mode == "survival" or GameManager.solo_mode == "timeattack"):
