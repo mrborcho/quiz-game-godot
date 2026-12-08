@@ -3,41 +3,75 @@ extends Node
 ## Carga preguntas desde JSON (autoload).
 
 const QUESTIONS_PATH := "res://data/questions.json"
+const USER_QUESTIONS_PATH := "user://questions.json"
+const DEFAULT_REMOTE_URL := "https://mrborcho.github.io/quiz-game-godot/questions.json"
+
+signal questions_updated(success: bool, message: String)
 
 var _all_questions: Array[Dictionary] = []
 var _loaded: bool = false
+var _http: HTTPRequest
+var remote_url: String = DEFAULT_REMOTE_URL
 
 func _ready() -> void:
+	_http = HTTPRequest.new()
+	_http.timeout = 15.0
+	add_child(_http)
+	_http.request_completed.connect(_on_request_completed)
 	load_questions()
 
 func load_questions() -> void:
 	_all_questions.clear()
 	_loaded = false
 
-	if not FileAccess.file_exists(QUESTIONS_PATH):
-		push_error("No se encontró el archivo de preguntas: %s" % QUESTIONS_PATH)
+	# Prioridad: preguntas descargadas por el usuario (user://), luego las del juego (res://)
+	var path := QUESTIONS_PATH
+	if FileAccess.file_exists(USER_QUESTIONS_PATH):
+		path = USER_QUESTIONS_PATH
+
+	if not FileAccess.file_exists(path):
+		push_error("No se encontró el archivo de preguntas: %s" % path)
 		return
 
-	var file := FileAccess.open(QUESTIONS_PATH, FileAccess.READ)
+	var file := FileAccess.open(path, FileAccess.READ)
 	if file == null:
-		push_error("No se pudo abrir el archivo de preguntas: %s" % QUESTIONS_PATH)
+		push_error("No se pudo abrir el archivo de preguntas: %s" % path)
 		return
 
 	var text := file.get_as_text()
+	if not _load_from_text(text):
+		# Si el archivo de usuario está dañado, intentar con el local
+		if path == USER_QUESTIONS_PATH:
+			push_warning("El archivo descargado está dañado. Cargando preguntas locales.")
+			var local_file := FileAccess.open(QUESTIONS_PATH, FileAccess.READ)
+			if local_file:
+				_load_from_text(local_file.get_as_text())
+		return
+
+	_loaded = true
+	print("Preguntas cargadas: %d (%s)" % [_all_questions.size(), path])
+
+func _load_from_text(text: String) -> bool:
 	var parsed = JSON.parse_string(text)
 	if typeof(parsed) != TYPE_ARRAY:
 		push_error("El archivo de preguntas debe ser un arreglo JSON.")
-		return
+		return false
 
+	var loaded: Array[Dictionary] = []
 	for item in parsed:
 		if typeof(item) != TYPE_DICTIONARY:
 			continue
 		var q := _normalize_question(item)
 		if not q.is_empty():
-			_all_questions.append(q)
+			loaded.append(q)
 
+	if loaded.is_empty():
+		push_error("No se cargaron preguntas válidas.")
+		return false
+
+	_all_questions = loaded
 	_loaded = true
-	print("Preguntas cargadas: %d" % _all_questions.size())
+	return true
 
 func _normalize_question(item: Dictionary) -> Dictionary:
 	var question_text := str(item.get("question", "")).strip_edges()
@@ -95,3 +129,55 @@ func get_categories() -> Array[String]:
 			categories.append(cat)
 	categories.sort()
 	return categories
+
+func update_questions_from_url(url: String = "") -> void:
+	var target_url := url.strip_edges()
+	if target_url.is_empty():
+		target_url = remote_url
+	if target_url.is_empty():
+		questions_updated.emit(false, "No hay URL configurada.")
+		return
+	if _http.get_http_client_status() != HTTPClient.STATUS_DISCONNECTED:
+		questions_updated.emit(false, "Ya hay una descarga en curso.")
+		return
+
+	var err := _http.request(target_url)
+	if err != OK:
+		questions_updated.emit(false, "No se pudo iniciar la descarga (error %d)." % err)
+
+func _on_request_completed(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+	if result != HTTPRequest.RESULT_SUCCESS:
+		questions_updated.emit(false, "No se pudo conectar (sin Internet o error de red).")
+		return
+	if response_code != 200:
+		questions_updated.emit(false, "Error al descargar (HTTP %d)." % response_code)
+		return
+
+	var text := body.get_string_from_utf8()
+	var test_questions: Array[Dictionary] = []
+	var parsed = JSON.parse_string(text)
+	if typeof(parsed) != TYPE_ARRAY:
+		questions_updated.emit(false, "El archivo descargado no es un JSON válido.")
+		return
+
+	for item in parsed:
+		if typeof(item) != TYPE_DICTIONARY:
+			continue
+		var q := _normalize_question(item)
+		if not q.is_empty():
+			test_questions.append(q)
+
+	if test_questions.is_empty():
+		questions_updated.emit(false, "El archivo descargado no tiene preguntas válidas.")
+		return
+
+	var file := FileAccess.open(USER_QUESTIONS_PATH, FileAccess.WRITE)
+	if file == null:
+		questions_updated.emit(false, "No se pudo guardar el archivo descargado.")
+		return
+	file.store_string(text)
+	file.close()
+
+	_all_questions = test_questions
+	_loaded = true
+	questions_updated.emit(true, "Preguntas actualizadas: %d preguntas cargadas." % test_questions.size())

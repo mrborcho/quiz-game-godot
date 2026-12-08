@@ -4,6 +4,8 @@ extends Control
 
 var _time_button: Button
 var _fullscreen_button: Button
+var _update_button: Button
+var _status_label: Label
 var _back_button: Button
 
 var _time_options: Array[int] = [10, 15, 20, 0]
@@ -12,6 +14,7 @@ var _time_index := 1
 func _ready() -> void:
 	_build_ui()
 	_sync_from_manager()
+	QuestionLoader.questions_updated.connect(_on_questions_updated)
 	await get_tree().process_frame
 	_time_button.grab_focus()
 
@@ -70,6 +73,18 @@ func _build_ui() -> void:
 	_fullscreen_button.pressed.connect(_on_fullscreen_pressed)
 	vbox.add_child(_fullscreen_button)
 
+	_update_button = _make_button("Actualizar preguntas (Internet)")
+	_update_button.pressed.connect(_on_update_pressed)
+	vbox.add_child(_update_button)
+
+	_status_label = Label.new()
+	_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_status_label.add_theme_font_size_override("font_size", 16)
+	_status_label.modulate = Color(0.9, 0.95, 1.0, 0.95)
+	_status_label.text = "Puedes descargar nuevas preguntas en castellano desde la URL configurada."
+	vbox.add_child(_status_label)
+
 	_back_button = _make_button("Volver")
 	_back_button.pressed.connect(_on_back_pressed)
 	vbox.add_child(_back_button)
@@ -77,8 +92,10 @@ func _build_ui() -> void:
 	_time_button.focus_neighbor_bottom = _fullscreen_button.get_path()
 	_time_button.focus_neighbor_top = _back_button.get_path()
 	_fullscreen_button.focus_neighbor_top = _time_button.get_path()
-	_fullscreen_button.focus_neighbor_bottom = _back_button.get_path()
-	_back_button.focus_neighbor_top = _fullscreen_button.get_path()
+	_fullscreen_button.focus_neighbor_bottom = _update_button.get_path()
+	_update_button.focus_neighbor_top = _fullscreen_button.get_path()
+	_update_button.focus_neighbor_bottom = _back_button.get_path()
+	_back_button.focus_neighbor_top = _update_button.get_path()
 	_back_button.focus_neighbor_bottom = _time_button.get_path()
 
 func _sync_from_manager() -> void:
@@ -109,6 +126,20 @@ func _on_fullscreen_pressed() -> void:
 	_update_fullscreen_label()
 	await get_tree().process_frame
 	_fullscreen_button.grab_focus()
+
+func _on_update_pressed() -> void:
+	_status_label.text = "Descargando preguntas..."
+	_update_button.disabled = true
+	QuestionLoader.update_questions_from_url()
+
+func _on_questions_updated(success: bool, message: String) -> void:
+	_update_button.disabled = false
+	_status_label.text = message
+	if success:
+		_status_label.modulate = Color(0.6, 1.0, 0.7)
+	else:
+		_status_label.modulate = Color(1.0, 0.75, 0.6)
+	_update_button.grab_focus()
 
 func _on_back_pressed() -> void:
 	GameManager.save_data()
