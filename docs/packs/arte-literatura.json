@@ -1,0 +1,926 @@
+[
+  {
+    "question": "¿Quién escribió 'Don Quijote de la Mancha'?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Garcilaso de la Vega",
+      "Quevedo"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó la Mona Lisa?",
+    "options": [
+      "Miguel Ángel",
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Vincent van Gogh"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Cien años de soledad'?",
+    "options": [
+      "Mario Vargas Llosa",
+      "Gabriel García Márquez",
+      "Julio Cortázar",
+      "Jorge Luis Borges"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué artista español pintó el Guernica?",
+    "options": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Joan Miró",
+      "Velázquez"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Romeo y Julieta'?",
+    "options": [
+      "Charles Dickens",
+      "William Shakespeare",
+      "Oscar Wilde",
+      "Jane Austen"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿En qué museo está la Mona Lisa?",
+    "options": [
+      "Museo del Prado",
+      "Louvre",
+      "British Museum",
+      "MET"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La Odisea'?",
+    "options": [
+      "Homero",
+      "Sófocles",
+      "Platón",
+      "Virgilio"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué pintor se cortó una oreja?",
+    "options": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Paul Cézanne",
+      "Rembrandt"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Harry Potter'?",
+    "options": [
+      "J.R.R. Tolkien",
+      "J.K. Rowling",
+      "George R.R. Martin",
+      "C.S. Lewis"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué obra famosa pintó Botticelli?",
+    "options": [
+      "La última cena",
+      "El nacimiento de Venus",
+      "La noche estrellada",
+      "Las meninas"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'El Principito'?",
+    "options": [
+      "Antoine de Saint-Exupéry",
+      "Julio Verne",
+      "Victor Hugo",
+      "Albert Camus"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'Las meninas'?",
+    "options": [
+      "Goya",
+      "Velázquez",
+      "El Greco",
+      "Murillo"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué autor creó a Sherlock Holmes?",
+    "options": [
+      "Agatha Christie",
+      "Arthur Conan Doyle",
+      "Edgar Allan Poe",
+      "Jules Verne"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió '1984'?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H.G. Wells"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué movimiento artístico se asocia mucho con Salvador Dalí?",
+    "options": [
+      "Impresionismo",
+      "Surrealismo",
+      "Cubismo",
+      "Realismo"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La Divina Comedia'?",
+    "options": [
+      "Dante Alighieri",
+      "Petrarca",
+      "Boccaccio",
+      "Maquiavelo"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué compositor escribió la Novena Sinfonía?",
+    "options": [
+      "Mozart",
+      "Beethoven",
+      "Bach",
+      "Chopin"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién es el autor de 'El Señor de los Anillos'?",
+    "options": [
+      "C.S. Lewis",
+      "J.R.R. Tolkien",
+      "J.K. Rowling",
+      "George Orwell"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué pintura es famosa por la sonrisa de su protagonista?",
+    "options": [
+      "La joven de la perla",
+      "La Mona Lisa",
+      "Las meninas",
+      "El grito"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Platero y yo'?",
+    "options": [
+      "Juan Ramón Jiménez",
+      "Antonio Machado",
+      "Federico García Lorca",
+      "Rafael Alberti"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué artista pintó 'La noche estrellada'?",
+    "options": [
+      "Monet",
+      "Van Gogh",
+      "Picasso",
+      "Dalí"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Crimen y castigo'?",
+    "options": [
+      "León Tolstói",
+      "Fiódor Dostoyevski",
+      "Antón Chéjov",
+      "Nikolái Gógol"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿En qué ciudad está el Museo del Prado?",
+    "options": [
+      "Barcelona",
+      "Madrid",
+      "Sevilla",
+      "Valencia"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién compuso 'Las cuatro estaciones'?",
+    "options": [
+      "Vivaldi",
+      "Mozart",
+      "Bach",
+      "Handel"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La casa de Bernarda Alba'?",
+    "options": [
+      "Antonio Machado",
+      "Federico García Lorca",
+      "Miguel de Unamuno",
+      "Valle-Inclán"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué escultor renacentista hizo el David?",
+    "options": [
+      "Donatello",
+      "Miguel Ángel",
+      "Bernini",
+      "Rodin"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Moby Dick'?",
+    "options": [
+      "Mark Twain",
+      "Herman Melville",
+      "Ernest Hemingway",
+      "Jack London"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué autor español popularizó la figura de Don Juan Tenorio en su obra homónima?",
+    "options": [
+      "Tirso de Molina",
+      "José Zorrilla",
+      "Lope de Vega",
+      "Calderón de la Barca"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'El grito'?",
+    "options": [
+      "Edvard Munch",
+      "Klimt",
+      "Monet",
+      "Renoir"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué novela comienza con 'En un lugar de la Mancha...'?",
+    "options": [
+      "Lazarillo de Tormes",
+      "Don Quijote de la Mancha",
+      "La Celestina",
+      "El Cid"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Orgullo y prejuicio'?",
+    "options": [
+      "Emily Brontë",
+      "Jane Austen",
+      "Mary Shelley",
+      "Virginia Woolf"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué estilo arquitectónico tiene la catedral de Notre Dame de París?",
+    "options": [
+      "Barroco",
+      "Gótico",
+      "Románico",
+      "Neoclásico"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién fue Frida Kahlo?",
+    "options": [
+      "Una escritora mexicana",
+      "Una pintora mexicana",
+      "Una cantante mexicana",
+      "Una actriz mexicana"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué escritor creó el personaje de Drácula?",
+    "options": [
+      "Mary Shelley",
+      "Bram Stoker",
+      "Edgar Allan Poe",
+      "H.P. Lovecraft"
+    ],
+    "correct_index": 1,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La metamorfosis'?",
+    "options": [
+      "Franz Kafka",
+      "Thomas Mann",
+      "Hermann Hesse",
+      "Goethe"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'La persistencia de la memoria'?",
+    "options": [
+      "Dalí",
+      "Picasso",
+      "Miró",
+      "Magritte"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Fahrenheit 451'?",
+    "options": [
+      "Ray Bradbury",
+      "Isaac Asimov",
+      "Philip K. Dick",
+      "George Orwell"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién es el autor de 'Don Juan Tenorio'?",
+    "options": [
+      "José Zorrilla",
+      "Bécquer",
+      "Larra",
+      "Galdós"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué pintor es famoso por los nenúfares?",
+    "options": [
+      "Monet",
+      "Manet",
+      "Renoir",
+      "Degas"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La isla del tesoro'?",
+    "options": [
+      "Robert Louis Stevenson",
+      "Julio Verne",
+      "Mark Twain",
+      "H.G. Wells"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién compuso 'El lago de los cisnes'?",
+    "options": [
+      "Tchaikovsky",
+      "Mozart",
+      "Bach",
+      "Vivaldi"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'El retrato de Dorian Gray'?",
+    "options": [
+      "Oscar Wilde",
+      "Edgar Allan Poe",
+      "Charles Dickens",
+      "Bram Stoker"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué artista es conocido por el cubismo junto a Picasso?",
+    "options": [
+      "Georges Braque",
+      "Monet",
+      "Dalí",
+      "Kandinsky"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Los miserables'?",
+    "options": [
+      "Victor Hugo",
+      "Balzac",
+      "Dumas",
+      "Flaubert"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'La joven de la perla'?",
+    "options": [
+      "Vermeer",
+      "Rembrandt",
+      "Rubens",
+      "Van Gogh"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'El Hobbit'?",
+    "options": [
+      "J.R.R. Tolkien",
+      "C.S. Lewis",
+      "George Orwell",
+      "J.K. Rowling"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién es autor de 'Rayuela'?",
+    "options": [
+      "Julio Cortázar",
+      "Borges",
+      "Paz",
+      "Neruda"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué movimiento artístico usaba puntos de color?",
+    "options": [
+      "Puntillismo",
+      "Surrealismo",
+      "Dadaísmo",
+      "Barroco"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La colmena'?",
+    "options": [
+      "Camilo José Cela",
+      "Delibes",
+      "Unamuno",
+      "Pío Baroja"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'El jardín de las delicias'?",
+    "options": [
+      "El Bosco",
+      "Goya",
+      "Velázquez",
+      "El Greco"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Hamlet'?",
+    "options": [
+      "Shakespeare",
+      "Marlowe",
+      "Chaucer",
+      "Milton"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué escritor creó a Hércules Poirot?",
+    "options": [
+      "Agatha Christie",
+      "Arthur Conan Doyle",
+      "P.D. James",
+      "Raymond Chandler"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién compuso 'La flauta mágica'?",
+    "options": [
+      "Mozart",
+      "Beethoven",
+      "Haydn",
+      "Schubert"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Nada'?",
+    "options": [
+      "Carmen Laforet",
+      "Ana María Matute",
+      "Rosa Montero",
+      "Almudena Grandes"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué pintor español es famoso por sus pinturas negras?",
+    "options": [
+      "Goya",
+      "Velázquez",
+      "Sorolla",
+      "Murillo"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Drácula'?",
+    "options": [
+      "Bram Stoker",
+      "Mary Shelley",
+      "Lovecraft",
+      "Poe"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién es el autor de 'La Regenta'?",
+    "options": [
+      "Leopoldo Alas Clarín",
+      "Pérez Galdós",
+      "Pardo Bazán",
+      "Valera"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué obra escribió Lorca sobre una novia que huye?",
+    "options": [
+      "Bodas de sangre",
+      "Yerma",
+      "La casa de Bernarda Alba",
+      "Doña Rosita"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'El beso'?",
+    "options": [
+      "Klimt",
+      "Munch",
+      "Schiele",
+      "Monet"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Veinte mil leguas de viaje submarino'?",
+    "options": [
+      "Julio Verne",
+      "H.G. Wells",
+      "Isaac Asimov",
+      "Arthur C. Clarke"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién fue Antoni Gaudí?",
+    "options": [
+      "Arquitecto modernista",
+      "Pintor barroco",
+      "Escultor romano",
+      "Poeta"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'El nombre de la rosa'?",
+    "options": [
+      "Umberto Eco",
+      "Italo Calvino",
+      "Primo Levi",
+      "Alessandro Baricco"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué famoso cuadro representa una noche con estrellas en espiral?",
+    "options": [
+      "La noche estrellada",
+      "El grito",
+      "Impresión, sol naciente",
+      "Guernica"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Rimas y leyendas'?",
+    "options": [
+      "Gustavo Adolfo Bécquer",
+      "Espronceda",
+      "Zorrilla",
+      "Campoamor"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién compuso la ópera 'Carmen'?",
+    "options": [
+      "Bizet",
+      "Verdi",
+      "Puccini",
+      "Wagner"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Pedro Páramo'?",
+    "options": [
+      "Juan Rulfo",
+      "Octavio Paz",
+      "Carlos Fuentes",
+      "Elena Poniatowska"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó el techo de la Capilla Sixtina?",
+    "options": [
+      "Miguel Ángel",
+      "Rafael",
+      "Leonardo",
+      "Tiziano"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Frankenstein'?",
+    "options": [
+      "Mary Shelley",
+      "Bram Stoker",
+      "Jane Austen",
+      "Emily Brontë"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué estilo artístico siguió a la Edad Media en Europa?",
+    "options": [
+      "Renacimiento",
+      "Románico",
+      "Gótico temprano",
+      "Prehistoria"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'El viejo y el mar'?",
+    "options": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "F. Scott Fitzgerald",
+      "William Faulkner"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién es autor de 'Poeta en Nueva York'?",
+    "options": [
+      "Federico García Lorca",
+      "Miguel Hernández",
+      "Antonio Machado",
+      "Alberti"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué pintor neerlandés pintó 'Los girasoles'?",
+    "options": [
+      "Van Gogh",
+      "Vermeer",
+      "Rembrandt",
+      "Mondrian"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Alicia en el país de las maravillas'?",
+    "options": [
+      "Lewis Carroll",
+      "Roald Dahl",
+      "J.M. Barrie",
+      "Beatrix Potter"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Cumbres borrascosas'?",
+    "options": [
+      "Emily Brontë",
+      "Charlotte Brontë",
+      "Jane Austen",
+      "George Eliot"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué compositor era sordo en sus últimos años?",
+    "options": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Liszt"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'El conde de Montecristo'?",
+    "options": [
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Julio Verne",
+      "Stendhal"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué corriente literaria cultivó Garcilaso de la Vega?",
+    "options": [
+      "Renacimiento",
+      "Barroco",
+      "Romanticismo",
+      "Realismo"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién pintó 'Impresión, sol naciente'?",
+    "options": [
+      "Monet",
+      "Renoir",
+      "Cézanne",
+      "Degas"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'La tregua'?",
+    "options": [
+      "Mario Benedetti",
+      "Eduardo Galeano",
+      "Onetti",
+      "Cortázar"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Cuál es la nacionalidad de William Shakespeare?",
+    "options": [
+      "Inglesa",
+      "Irlandesa",
+      "Escocesa",
+      "Francesa"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Ensayo sobre la ceguera'?",
+    "options": [
+      "José Saramago",
+      "Eça de Queirós",
+      "Pessoa",
+      "Lobo Antunes"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué instrumento tocaba principalmente Chopin?",
+    "options": [
+      "Piano",
+      "Violín",
+      "Flauta",
+      "Órgano"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Quién escribió 'Marianela'?",
+    "options": [
+      "Benito Pérez Galdós",
+      "Clarín",
+      "Unamuno",
+      "Baroja"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  },
+  {
+    "question": "¿Qué escultor hizo 'El pensador'?",
+    "options": [
+      "Rodin",
+      "Miguel Ángel",
+      "Bernini",
+      "Canova"
+    ],
+    "correct_index": 0,
+    "category": "Arte y Literatura"
+  }
+]

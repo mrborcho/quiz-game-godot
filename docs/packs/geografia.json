@@ -1,0 +1,926 @@
+[
+  {
+    "question": "¿Cuál es la capital de Francia?",
+    "options": [
+      "Madrid",
+      "París",
+      "Roma",
+      "Berlín"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué continente se encuentra Egipto?",
+    "options": [
+      "Asia",
+      "África",
+      "Europa",
+      "Oceanía"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el río más largo del mundo?",
+    "options": [
+      "Nilo",
+      "Amazonas",
+      "Yangtsé",
+      "Misisipi"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el país más grande del mundo por superficie?",
+    "options": [
+      "Canadá",
+      "China",
+      "Rusia",
+      "Estados Unidos"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Japón?",
+    "options": [
+      "Seúl",
+      "Pekín",
+      "Tokio",
+      "Bangkok"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué cordillera separa España de Francia?",
+    "options": [
+      "Los Alpes",
+      "Los Pirineos",
+      "Los Cárpatos",
+      "Los Apeninos"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el océano más grande de la Tierra?",
+    "options": [
+      "Atlántico",
+      "Índico",
+      "Ártico",
+      "Pacífico"
+    ],
+    "correct_index": 3,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra la ciudad de Estambul?",
+    "options": [
+      "Grecia",
+      "Turquía",
+      "Bulgaria",
+      "Rumanía"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Australia?",
+    "options": [
+      "Sídney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país tiene forma de bota?",
+    "options": [
+      "Grecia",
+      "Italia",
+      "Portugal",
+      "Croacia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el desierto más grande del mundo?",
+    "options": [
+      "Sahara",
+      "Gobi",
+      "Antártico",
+      "Arábigo"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra Machu Picchu?",
+    "options": [
+      "Bolivia",
+      "Perú",
+      "Chile",
+      "Ecuador"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Canadá?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué mar baña la costa este de España?",
+    "options": [
+      "Mar Cantábrico",
+      "Mar Mediterráneo",
+      "Mar del Norte",
+      "Mar Negro"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el monte más alto del mundo?",
+    "options": [
+      "K2",
+      "Everest",
+      "Kilimanjaro",
+      "Mont Blanc"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra la Torre Eiffel?",
+    "options": [
+      "Italia",
+      "España",
+      "Francia",
+      "Alemania"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Argentina?",
+    "options": [
+      "Santiago",
+      "Lima",
+      "Buenos Aires",
+      "Montevideo"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuántos continentes hay en el mundo?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país es conocido como la tierra del sol naciente?",
+    "options": [
+      "China",
+      "Japón",
+      "Corea del Sur",
+      "Tailandia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de México?",
+    "options": [
+      "Guadalajara",
+      "Monterrey",
+      "Cancún",
+      "Ciudad de México"
+    ],
+    "correct_index": 3,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué océano se encuentran las islas Maldivas?",
+    "options": [
+      "Atlántico",
+      "Pacífico",
+      "Índico",
+      "Ártico"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el país más poblado del mundo?",
+    "options": [
+      "India",
+      "China",
+      "Estados Unidos",
+      "Indonesia"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué río pasa por Londres?",
+    "options": [
+      "Sena",
+      "Támesis",
+      "Danubio",
+      "Rin"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Portugal?",
+    "options": [
+      "Oporto",
+      "Lisboa",
+      "Coímbra",
+      "Faro"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra el Gran Cañón?",
+    "options": [
+      "México",
+      "Estados Unidos",
+      "Canadá",
+      "Australia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Alemania?",
+    "options": [
+      "Múnich",
+      "Hamburgo",
+      "Berlín",
+      "Fráncfort"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué isla es la más grande del mundo?",
+    "options": [
+      "Madagascar",
+      "Groenlandia",
+      "Borneo",
+      "Nueva Guinea"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Italia?",
+    "options": [
+      "Milán",
+      "Venecia",
+      "Roma",
+      "Nápoles"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra la Sagrada Familia?",
+    "options": [
+      "Portugal",
+      "España",
+      "Francia",
+      "Italia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el lago más profundo del mundo?",
+    "options": [
+      "Lago Superior",
+      "Lago Victoria",
+      "Lago Baikal",
+      "Lago Tanganica"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país limita con España al oeste?",
+    "options": [
+      "Francia",
+      "Portugal",
+      "Italia",
+      "Marruecos"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Brasil?",
+    "options": [
+      "Río de Janeiro",
+      "São Paulo",
+      "Brasilia",
+      "Salvador"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué continente está Chile?",
+    "options": [
+      "América del Norte",
+      "América del Sur",
+      "África",
+      "Asia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Marruecos?",
+    "options": [
+      "Casablanca",
+      "Marrakech",
+      "Rabat",
+      "Tánger"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Chile?",
+    "options": [
+      "Lima",
+      "Santiago",
+      "Bogotá",
+      "Quito"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Perú?",
+    "options": [
+      "Lima",
+      "La Paz",
+      "Quito",
+      "Caracas"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Colombia?",
+    "options": [
+      "Medellín",
+      "Bogotá",
+      "Cali",
+      "Cartagena"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Venezuela?",
+    "options": [
+      "Caracas",
+      "Maracaibo",
+      "Valencia",
+      "Quito"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Grecia?",
+    "options": [
+      "Atenas",
+      "Tesalónica",
+      "Patras",
+      "Heraclión"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Suecia?",
+    "options": [
+      "Oslo",
+      "Estocolmo",
+      "Copenhague",
+      "Helsinki"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Noruega?",
+    "options": [
+      "Oslo",
+      "Estocolmo",
+      "Helsinki",
+      "Reikiavik"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Finlandia?",
+    "options": [
+      "Oslo",
+      "Estocolmo",
+      "Helsinki",
+      "Riga"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Polonia?",
+    "options": [
+      "Cracovia",
+      "Varsovia",
+      "Gdansk",
+      "Lodz"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Irlanda?",
+    "options": [
+      "Belfast",
+      "Dublín",
+      "Cork",
+      "Galway"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Suiza?",
+    "options": [
+      "Zúrich",
+      "Ginebra",
+      "Berna",
+      "Basilea"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Austria?",
+    "options": [
+      "Salzburgo",
+      "Viena",
+      "Graz",
+      "Innsbruck"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Bélgica?",
+    "options": [
+      "Brujas",
+      "Amberes",
+      "Bruselas",
+      "Gante"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Países Bajos?",
+    "options": [
+      "Róterdam",
+      "La Haya",
+      "Ámsterdam",
+      "Utrecht"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Dinamarca?",
+    "options": [
+      "Copenhague",
+      "Aarhus",
+      "Odense",
+      "Oslo"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país está la ciudad de Marrakech?",
+    "options": [
+      "Túnez",
+      "Marruecos",
+      "Argelia",
+      "Egipto"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país tiene más islas en el mundo?",
+    "options": [
+      "Indonesia",
+      "Filipinas",
+      "Suecia",
+      "Japón"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el río que pasa por París?",
+    "options": [
+      "Loira",
+      "Sena",
+      "Ródano",
+      "Garona"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra el Taj Mahal?",
+    "options": [
+      "Pakistán",
+      "India",
+      "Bangladés",
+      "Nepal"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la montaña más alta de África?",
+    "options": [
+      "Monte Kenia",
+      "Kilimanjaro",
+      "Atlas",
+      "Ruwenzori"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué estrecho separa España de Marruecos?",
+    "options": [
+      "Estrecho de Bering",
+      "Estrecho de Gibraltar",
+      "Estrecho de Magallanes",
+      "Estrecho de Ormuz"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Egipto?",
+    "options": [
+      "Alejandría",
+      "El Cairo",
+      "Luxor",
+      "Giza"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país es famoso por los fiordos?",
+    "options": [
+      "Suecia",
+      "Noruega",
+      "Finlandia",
+      "Dinamarca"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Corea del Sur?",
+    "options": [
+      "Busan",
+      "Seúl",
+      "Incheon",
+      "Daegu"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué continente está Nueva Zelanda?",
+    "options": [
+      "Asia",
+      "Oceanía",
+      "América",
+      "África"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Cuba?",
+    "options": [
+      "Santiago de Cuba",
+      "La Habana",
+      "Varadero",
+      "Camagüey"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país tiene como capital a Budapest?",
+    "options": [
+      "Rumanía",
+      "Hungría",
+      "Eslovaquia",
+      "Croacia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Turquía?",
+    "options": [
+      "Estambul",
+      "Ankara",
+      "Esmirna",
+      "Antalya"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué cordillera recorre América del Sur?",
+    "options": [
+      "Rocosas",
+      "Andes",
+      "Himalaya",
+      "Alpes"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Ucrania?",
+    "options": [
+      "Kiev",
+      "Leópolis",
+      "Odesa",
+      "Járkov"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país está la ciudad de Venecia?",
+    "options": [
+      "Francia",
+      "Italia",
+      "España",
+      "Croacia"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Sudáfrica (ejecutiva)?",
+    "options": [
+      "Ciudad del Cabo",
+      "Pretoria",
+      "Johannesburgo",
+      "Durban"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué océano baña la costa oeste de América?",
+    "options": [
+      "Atlántico",
+      "Índico",
+      "Pacífico",
+      "Ártico"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Tailandia?",
+    "options": [
+      "Bangkok",
+      "Hanói",
+      "Nom Pen",
+      "Manila"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país europeo tiene forma de bota?",
+    "options": [
+      "España",
+      "Italia",
+      "Grecia",
+      "Portugal"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es el país más pequeño del mundo?",
+    "options": [
+      "Mónaco",
+      "San Marino",
+      "Ciudad del Vaticano",
+      "Liechtenstein"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué río pasa por Roma?",
+    "options": [
+      "Po",
+      "Tíber",
+      "Arno",
+      "Danubio"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Rusia?",
+    "options": [
+      "San Petersburgo",
+      "Moscú",
+      "Kazan",
+      "Sochi"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra Petra?",
+    "options": [
+      "Jordania",
+      "Israel",
+      "Siria",
+      "Líbano"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Croacia?",
+    "options": [
+      "Split",
+      "Dubrovnik",
+      "Zagreb",
+      "Rijeka"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país tiene la mayor cantidad de pirámides?",
+    "options": [
+      "Egipto",
+      "México",
+      "Sudán",
+      "Perú"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Islandia?",
+    "options": [
+      "Oslo",
+      "Helsinki",
+      "Reikiavik",
+      "Dublín"
+    ],
+    "correct_index": 2,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país está el monte Fuji?",
+    "options": [
+      "China",
+      "Japón",
+      "Corea del Sur",
+      "Nepal"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de China?",
+    "options": [
+      "Shanghái",
+      "Pekín",
+      "Hong Kong",
+      "Cantón"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué mar está entre Europa y África?",
+    "options": [
+      "Mar Negro",
+      "Mar Mediterráneo",
+      "Mar Rojo",
+      "Mar Báltico"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Nueva Zelanda?",
+    "options": [
+      "Auckland",
+      "Wellington",
+      "Christchurch",
+      "Hamilton"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿En qué país se encuentra la Patagonia en su mayor parte?",
+    "options": [
+      "Chile",
+      "Argentina",
+      "Uruguay",
+      "Perú"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de República Checa?",
+    "options": [
+      "Praga",
+      "Bratislava",
+      "Viena",
+      "Budapest"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Qué país africano fue antes llamado Abisinia?",
+    "options": [
+      "Etiopía",
+      "Kenia",
+      "Sudán",
+      "Somalia"
+    ],
+    "correct_index": 0,
+    "category": "Geografía"
+  },
+  {
+    "question": "¿Cuál es la capital de Filipinas?",
+    "options": [
+      "Cebú",
+      "Manila",
+      "Dávao",
+      "Quezón"
+    ],
+    "correct_index": 1,
+    "category": "Geografía"
+  }
+]

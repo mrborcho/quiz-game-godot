@@ -1,0 +1,926 @@
+[
+  {
+    "question": "¿Cómo se llama el fontanero protagonista de Nintendo?",
+    "options": [
+      "Luigi",
+      "Mario",
+      "Sonic",
+      "Wario"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película de Disney tiene una reina de hielo llamada Elsa?",
+    "options": [
+      "Enredados",
+      "Frozen",
+      "Brave",
+      "Moana"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién interpreta a Iron Man en el Universo Marvel?",
+    "options": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Mark Ruffalo"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el mago protagonista de la saga de J.K. Rowling en el cine?",
+    "options": [
+      "Ron Weasley",
+      "Harry Potter",
+      "Draco Malfoy",
+      "Dumbledore"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué serie tiene personajes como Homer y Bart?",
+    "options": [
+      "Padre de familia",
+      "Los Simpson",
+      "South Park",
+      "Futurama"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el ogro verde de DreamWorks?",
+    "options": [
+      "Fiona",
+      "Shrek",
+      "Burro",
+      "Gru"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué saga de películas trata sobre dinosaurios clonados?",
+    "options": [
+      "King Kong",
+      "Jurassic Park",
+      "Godzilla",
+      "Avatar"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién canta 'Thriller'?",
+    "options": [
+      "Prince",
+      "Michael Jackson",
+      "Madonna",
+      "Elvis Presley"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el ratón mascota de Disney?",
+    "options": [
+      "Mickey Mouse",
+      "Jerry",
+      "Stuart Little",
+      "Remy"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película tiene la frase 'Que la Fuerza te acompañe'?",
+    "options": [
+      "Star Trek",
+      "Star Wars",
+      "Matrix",
+      "Avatar"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama la princesa de 'La Sirenita'?",
+    "options": [
+      "Bella",
+      "Ariel",
+      "Jasmín",
+      "Cenicienta"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué superhéroe es conocido como el Hombre Murciélago?",
+    "options": [
+      "Superman",
+      "Batman",
+      "Spider-Man",
+      "Iron Man"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cuál es el nombre del vaquero en Toy Story?",
+    "options": [
+      "Buzz",
+      "Woody",
+      "Andy",
+      "Rex"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué banda británica cantó 'Yellow Submarine'?",
+    "options": [
+      "Queen",
+      "The Beatles",
+      "The Rolling Stones",
+      "Pink Floyd"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el león protagonista de 'El Rey León'?",
+    "options": [
+      "Mufasa",
+      "Simba",
+      "Scar",
+      "Timon"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película animada trata sobre emociones dentro de la mente de una niña?",
+    "options": [
+      "Up",
+      "Inside Out",
+      "Coco",
+      "Soul"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién es el villano principal en 'Los Vengadores' (2012)?",
+    "options": [
+      "Thanos",
+      "Loki",
+      "Ultron",
+      "Red Skull"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el hermano de Mario?",
+    "options": [
+      "Wario",
+      "Luigi",
+      "Yoshi",
+      "Toad"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué cantante es conocida como 'La Reina del Pop'?",
+    "options": [
+      "Beyoncé",
+      "Madonna",
+      "Lady Gaga",
+      "Rihanna"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿En qué película aparece un barco llamado Titanic?",
+    "options": [
+      "Poseidón",
+      "Titanic",
+      "El náufrago",
+      "La tormenta perfecta"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el muñeco de nieve de Frozen?",
+    "options": [
+      "Sven",
+      "Olaf",
+      "Kristoff",
+      "Hans"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué videojuego popular tiene bloques y creepers?",
+    "options": [
+      "Fortnite",
+      "Minecraft",
+      "Roblox",
+      "Terraria"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién dirigió la película 'E.T.'?",
+    "options": [
+      "George Lucas",
+      "Steven Spielberg",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el payaso de 'It'?",
+    "options": [
+      "Joker",
+      "Pennywise",
+      "Krusty",
+      "Ronald"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué serie española trata sobre un atraco a la Fábrica de Moneda y Timbre?",
+    "options": [
+      "Élite",
+      "La Casa de Papel",
+      "Vis a vis",
+      "El Internado"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué personaje vive en una piña bajo el mar?",
+    "options": [
+      "Patricio",
+      "Bob Esponja",
+      "Calamardo",
+      "Arenita"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién interpretó a Jack en Titanic?",
+    "options": [
+      "Brad Pitt",
+      "Leonardo DiCaprio",
+      "Tom Cruise",
+      "Johnny Depp"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película es famosa por la frase 'Corre, Forrest, corre'?",
+    "options": [
+      "Pulp Fiction",
+      "Forrest Gump",
+      "Cadena perpetua",
+      "El rey león"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el perro de Mickey Mouse?",
+    "options": [
+      "Goofy",
+      "Pluto",
+      "Donald",
+      "Max"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué grupo cantó 'Bohemian Rhapsody'?",
+    "options": [
+      "The Beatles",
+      "Queen",
+      "ABBA",
+      "U2"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿En qué saga aparece el personaje Darth Vader?",
+    "options": [
+      "Star Wars",
+      "Star Trek",
+      "Dune",
+      "Alien"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama la escuela de magia de Harry Potter?",
+    "options": [
+      "Narnia",
+      "Hogwarts",
+      "Middle-earth",
+      "Neverland"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué superhéroe obtiene sus poderes de una araña?",
+    "options": [
+      "Batman",
+      "Spider-Man",
+      "Ant-Man",
+      "Flash"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película de Pixar trata sobre un robot que limpia la Tierra?",
+    "options": [
+      "Robots",
+      "WALL-E",
+      "Big Hero 6",
+      "Astro Boy"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el reino de 'Frozen'?",
+    "options": [
+      "Arendelle",
+      "Narnia",
+      "Atlantis",
+      "Corona"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué superhéroe es Clark Kent?",
+    "options": [
+      "Batman",
+      "Superman",
+      "Flash",
+      "Aquaman"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién dirigió 'Titanic'?",
+    "options": [
+      "James Cameron",
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama la princesa en 'La Bella y la Bestia'?",
+    "options": [
+      "Bella",
+      "Aurora",
+      "Ariel",
+      "Jasmín"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué banda cantó 'Hey Jude'?",
+    "options": [
+      "The Beatles",
+      "Queen",
+      "The Rolling Stones",
+      "U2"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el juguete espacial de Toy Story?",
+    "options": [
+      "Woody",
+      "Buzz Lightyear",
+      "Rex",
+      "Slinky"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué actor interpretó a Jack Sparrow?",
+    "options": [
+      "Johnny Depp",
+      "Orlando Bloom",
+      "Brad Pitt",
+      "Tom Hanks"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿En qué saga aparece Hogwarts?",
+    "options": [
+      "Narnia",
+      "Harry Potter",
+      "Percy Jackson",
+      "El Señor de los Anillos"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama la ciudad de Batman?",
+    "options": [
+      "Metropolis",
+      "Gotham",
+      "Star City",
+      "Central City"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película trata sobre un parque de dinosaurios?",
+    "options": [
+      "Jurassic Park",
+      "King Kong",
+      "Jumanji",
+      "Avatar"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién canta 'Like a Prayer'?",
+    "options": [
+      "Madonna",
+      "Cher",
+      "Adele",
+      "Rihanna"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el mejor amigo de Bob Esponja?",
+    "options": [
+      "Calamardo",
+      "Patricio",
+      "Arenita",
+      "Don Cangrejo"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película de Pixar trata sobre coches que hablan?",
+    "options": [
+      "Cars",
+      "Planes",
+      "Turbo",
+      "Speed"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién interpreta a Hermione en Harry Potter?",
+    "options": [
+      "Emma Watson",
+      "Emma Stone",
+      "Natalie Portman",
+      "Keira Knightley"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el villano payaso de Batman?",
+    "options": [
+      "Joker",
+      "Riddler",
+      "Bane",
+      "Penguin"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué serie animada tiene lugar en Springfield?",
+    "options": [
+      "Los Simpson",
+      "Family Guy",
+      "Futurama",
+      "American Dad"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué cantante es conocido como 'El Rey del Rock'?",
+    "options": [
+      "Elvis Presley",
+      "Chuck Berry",
+      "Buddy Holly",
+      "Johnny Cash"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el pez payaso en 'Buscando a Nemo'?",
+    "options": [
+      "Dory",
+      "Nemo",
+      "Marlin",
+      "Bruce"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película popularizó la canción 'Let It Go'?",
+    "options": [
+      "Frozen",
+      "Moana",
+      "Tangled",
+      "Encanto"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién es el creador de Star Wars?",
+    "options": [
+      "George Lucas",
+      "Steven Spielberg",
+      "J.J. Abrams",
+      "James Cameron"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el dragón en 'Cómo entrenar a tu dragón'?",
+    "options": [
+      "Furia Nocturna",
+      "Desdentao",
+      "Sisu",
+      "Mushu"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué grupo cantó 'We Will Rock You'?",
+    "options": [
+      "Queen",
+      "ABBA",
+      "The Who",
+      "KISS"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de 'The Legend of Zelda'?",
+    "options": [
+      "Zelda",
+      "Link",
+      "Ganon",
+      "Epona"
+    ],
+    "correct_index": 1,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué actriz protagoniza 'Pretty Woman'?",
+    "options": [
+      "Julia Roberts",
+      "Sandra Bullock",
+      "Meg Ryan",
+      "Nicole Kidman"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el superhéroe arácnido de Marvel?",
+    "options": [
+      "Spider-Man",
+      "Ant-Man",
+      "Venom",
+      "Deadpool"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película presenta a un robot llamado WALL-E?",
+    "options": [
+      "WALL-E",
+      "Robots",
+      "Big Hero 6",
+      "Astro Boy"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el burro amigo de Shrek?",
+    "options": [
+      "Burro",
+      "Donkey Kong",
+      "Mulo",
+      "Pepe"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué cantante lanzó el álbum '1989'?",
+    "options": [
+      "Taylor Swift",
+      "Katy Perry",
+      "Adele",
+      "Selena Gomez"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿En qué película aparece el personaje Simba?",
+    "options": [
+      "El Rey León",
+      "Madagascar",
+      "Tarzán",
+      "Bambi"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el mago villano en Harry Potter?",
+    "options": [
+      "Voldemort",
+      "Snape",
+      "Dumbledore",
+      "Hagrid"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué serie trata sobre una familia amarilla?",
+    "options": [
+      "Los Simpson",
+      "Bob Esponja",
+      "Minions",
+      "Rugrats"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién interpretó a Capitán Jack Sparrow?",
+    "options": [
+      "Johnny Depp",
+      "Jared Leto",
+      "Tom Hardy",
+      "Hugh Jackman"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el juego con creepers y bloques?",
+    "options": [
+      "Minecraft",
+      "Terraria",
+      "Fortnite",
+      "Roblox"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película de Disney se ambienta en Colombia?",
+    "options": [
+      "Encanto",
+      "Coco",
+      "Luca",
+      "Moana"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién canta 'Bad Guy'?",
+    "options": [
+      "Billie Eilish",
+      "Dua Lipa",
+      "Lorde",
+      "Halsey"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el ayudante de Sherlock Holmes?",
+    "options": [
+      "Watson",
+      "Lestrade",
+      "Moriarty",
+      "Hudson"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué personaje dice 'Yo soy tu padre'?",
+    "options": [
+      "Darth Vader",
+      "Yoda",
+      "Obi-Wan",
+      "Luke"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué estudio creó Toy Story?",
+    "options": [
+      "Pixar",
+      "DreamWorks",
+      "Illumination",
+      "Blue Sky"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama la princesa de 'Aladdín'?",
+    "options": [
+      "Jasmín",
+      "Ariel",
+      "Mulan",
+      "Tiana"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué serie de Netflix trata sobre ajedrez y una prodigio?",
+    "options": [
+      "Gambito de dama",
+      "The Crown",
+      "Dark",
+      "Stranger Things"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién interpretó a Wolverine en X-Men?",
+    "options": [
+      "Hugh Jackman",
+      "Ryan Reynolds",
+      "Chris Pratt",
+      "Ben Affleck"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de Pokémon?",
+    "options": [
+      "Ash",
+      "Brock",
+      "Misty",
+      "Gary"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película musical tiene canciones de ABBA?",
+    "options": [
+      "Mamma Mia!",
+      "Grease",
+      "La La Land",
+      "Chicago"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cuál es el nombre del robot blanco en Big Hero 6?",
+    "options": [
+      "Baymax",
+      "Wall-E",
+      "EVE",
+      "R2-D2"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué superhéroe usa un martillo llamado Mjolnir?",
+    "options": [
+      "Thor",
+      "Loki",
+      "Hulk",
+      "Hawkeye"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Quién canta 'Blinding Lights'?",
+    "options": [
+      "The Weeknd",
+      "Drake",
+      "Bruno Mars",
+      "Post Malone"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama la casa de los magos de Harry en Hogwarts (la de Harry)?",
+    "options": [
+      "Gryffindor",
+      "Slytherin",
+      "Ravenclaw",
+      "Hufflepuff"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué película de Disney está inspirada en México y el Día de Muertos?",
+    "options": [
+      "Coco",
+      "Encanto",
+      "Luca",
+      "Soul"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Cómo se llama el personaje verde de Star Wars que entrena a Luke?",
+    "options": [
+      "Yoda",
+      "Grogu",
+      "Yaddle",
+      "Jabba"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  },
+  {
+    "question": "¿Qué cantante es autora de 'Rolling in the Deep'?",
+    "options": [
+      "Adele",
+      "Beyoncé",
+      "Rihanna",
+      "Sia"
+    ],
+    "correct_index": 0,
+    "category": "Entretenimiento"
+  }
+]

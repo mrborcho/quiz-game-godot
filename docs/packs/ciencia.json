@@ -1,0 +1,926 @@
+[
+  {
+    "question": "¿Cuál es el planeta más cercano al Sol?",
+    "options": [
+      "Venus",
+      "Mercurio",
+      "Marte",
+      "Tierra"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué gas respiran principalmente los seres humanos?",
+    "options": [
+      "Hidrógeno",
+      "Oxígeno",
+      "Dióxido de carbono",
+      "Helio"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+    "options": [
+      "106",
+      "206",
+      "306",
+      "256"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el animal terrestre más rápido?",
+    "options": [
+      "León",
+      "Guepardo",
+      "Caballo",
+      "Antílope"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta es conocido como el planeta rojo?",
+    "options": [
+      "Júpiter",
+      "Marte",
+      "Venus",
+      "Saturno"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es la fórmula química del agua?",
+    "options": [
+      "CO2",
+      "H2O",
+      "O2",
+      "NaCl"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué órgano bombea la sangre por el cuerpo?",
+    "options": [
+      "Pulmón",
+      "Cerebro",
+      "Corazón",
+      "Hígado"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántas patas tiene una araña?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué fuerza nos mantiene en el suelo?",
+    "options": [
+      "Magnetismo",
+      "Gravedad",
+      "Fricción",
+      "Inercia"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el mamífero más grande del mundo?",
+    "options": [
+      "Elefante",
+      "Ballena azul",
+      "Jirafa",
+      "Rinoceronte"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué parte de la planta realiza la fotosíntesis principalmente?",
+    "options": [
+      "Raíz",
+      "Hoja",
+      "Tallo",
+      "Flor"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el metal líquido a temperatura ambiente?",
+    "options": [
+      "Hierro",
+      "Mercurio",
+      "Aluminio",
+      "Plomo"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos planetas tiene el sistema solar?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal pone huevos y es mamífero?",
+    "options": [
+      "Delfín",
+      "Ornitorrinco",
+      "Murciélago",
+      "Foca"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+    "options": [
+      "Oxígeno",
+      "Nitrógeno",
+      "Dióxido de carbono",
+      "Argón"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué instrumento mide la temperatura?",
+    "options": [
+      "Barómetro",
+      "Termómetro",
+      "Brújula",
+      "Higrómetro"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuánto tarda la Tierra en dar una vuelta al Sol?",
+    "options": [
+      "24 horas",
+      "30 días",
+      "365 días",
+      "12 horas"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué vitamina produce el cuerpo con la luz solar?",
+    "options": [
+      "Vitamina A",
+      "Vitamina C",
+      "Vitamina D",
+      "Vitamina B12"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "options": [
+      "Corazón",
+      "Hígado",
+      "Piel",
+      "Cerebro"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué tipo de animal es una ballena?",
+    "options": [
+      "Pez",
+      "Mamífero",
+      "Reptil",
+      "Anfibio"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es la velocidad aproximada de la luz?",
+    "options": [
+      "300.000 km/s",
+      "150.000 km/s",
+      "1.000 km/s",
+      "30.000 km/s"
+    ],
+    "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta tiene anillos muy visibles?",
+    "options": [
+      "Marte",
+      "Saturno",
+      "Venus",
+      "Mercurio"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cómo se llama el proceso por el que el agua se convierte en vapor?",
+    "options": [
+      "Condensación",
+      "Evaporación",
+      "Congelación",
+      "Fusión"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué ciencia estudia los seres vivos?",
+    "options": [
+      "Geología",
+      "Biología",
+      "Física",
+      "Química"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos lados tiene un hexágono?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el hueso más largo del cuerpo humano?",
+    "options": [
+      "Húmero",
+      "Fémur",
+      "Tibia",
+      "Radio"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal es conocido por cambiar de color?",
+    "options": [
+      "Iguana",
+      "Camaleón",
+      "Cocodrilo",
+      "Salamandra"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta es el más grande del sistema solar?",
+    "options": [
+      "Saturno",
+      "Júpiter",
+      "Neptuno",
+      "Urano"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el símbolo químico del oro?",
+    "options": [
+      "Go",
+      "Au",
+      "Ag",
+      "Or"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué usan las abejas para hacer miel?",
+    "options": [
+      "Agua",
+      "Néctar",
+      "Polen",
+      "Hojas"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos minutos tiene una hora?",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "90"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué parte del cuerpo humano controla el sistema nervioso?",
+    "options": [
+      "Corazón",
+      "Cerebro",
+      "Estómago",
+      "Pulmones"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cómo se llama la galaxia donde está la Tierra?",
+    "options": [
+      "Andrómeda",
+      "Vía Láctea",
+      "Sombrero",
+      "Triángulo"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal es el más grande que ha existido?",
+    "options": [
+      "Mamut",
+      "Ballena azul",
+      "Tiranosaurio rex",
+      "Megalodón"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el planeta más cercano a la Tierra en tamaño?",
+    "options": [
+      "Marte",
+      "Venus",
+      "Mercurio",
+      "Júpiter"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal es el más rápido en el aire?",
+    "options": [
+      "Águila",
+      "Halcón peregrino",
+      "Cóndor",
+      "Golondrina"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el principal gas de efecto invernadero producido por humanos?",
+    "options": [
+      "Oxígeno",
+      "Dióxido de carbono",
+      "Nitrógeno",
+      "Helio"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos corazones tiene un pulpo?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta tiene un día más largo que su año?",
+    "options": [
+      "Mercurio",
+      "Venus",
+      "Marte",
+      "Neptuno"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es la unidad básica de la vida?",
+    "options": [
+      "Átomo",
+      "Célula",
+      "Molécula",
+      "Tejido"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal es conocido por dormir boca arriba a veces en el agua?",
+    "options": [
+      "Nutria marina",
+      "Delfín",
+      "Tiburón",
+      "Foca"
+    ],
+    "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el órgano que filtra la sangre?",
+    "options": [
+      "Pulmón",
+      "Riñón",
+      "Estómago",
+      "Páncreas"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta es el más frío del sistema solar?",
+    "options": [
+      "Neptuno",
+      "Urano",
+      "Saturno",
+      "Júpiter"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos dientes tiene un adulto normalmente?",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué insecto produce la seda?",
+    "options": [
+      "Abeja",
+      "Gusano de seda",
+      "Hormiga",
+      "Mariposa monarca"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué tipo de energía proviene del sol?",
+    "options": [
+      "Eólica",
+      "Solar",
+      "Geotérmica",
+      "Hidráulica"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el hueso de la rodilla?",
+    "options": [
+      "Fémur",
+      "Rótula",
+      "Tibia",
+      "Peroné"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal tiene la lengua más larga en proporción a su cuerpo?",
+    "options": [
+      "Camaleón",
+      "Jirafa",
+      "Oso hormiguero",
+      "Rana"
+    ],
+    "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué gas exhalamos principalmente?",
+    "options": [
+      "Oxígeno",
+      "Dióxido de carbono",
+      "Nitrógeno",
+      "Hidrógeno"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el satélite natural de la Tierra?",
+    "options": [
+      "Fobos",
+      "Luna",
+      "Europa",
+      "Titán"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué ciencia estudia las rocas?",
+    "options": [
+      "Biología",
+      "Geología",
+      "Astronomía",
+      "Ecología"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántas cámaras tiene el corazón humano?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué mamífero puede volar?",
+    "options": [
+      "Ardilla",
+      "Murciélago",
+      "Lémur",
+      "Pingüino"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué parte del ojo controla la cantidad de luz que entra?",
+    "options": [
+      "Retina",
+      "Pupila",
+      "Córnea",
+      "Nervio óptico"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el planeta más pequeño del sistema solar?",
+    "options": [
+      "Mercurio",
+      "Marte",
+      "Venus",
+      "Plutón"
+    ],
+    "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal es un marsupial?",
+    "options": [
+      "Koala",
+      "Oso panda",
+      "León",
+      "Lobo"
+    ],
+    "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué sustancia da color verde a las plantas?",
+    "options": [
+      "Clorofila",
+      "Melanina",
+      "Hemoglobina",
+      "Caroteno"
+    ],
+    "correct_index": 0,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos litros de sangre tiene aproximadamente un adulto?",
+    "options": [
+      "2-3",
+      "5-6",
+      "9-10",
+      "12-13"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué elemento químico tiene el símbolo O?",
+    "options": [
+      "Oro",
+      "Oxígeno",
+      "Osmio",
+      "Ozono"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal puede regenerar su cola?",
+    "options": [
+      "Perro",
+      "Lagartija",
+      "Gato",
+      "Conejo"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cómo se llama el sonido que supera la velocidad del sonido?",
+    "options": [
+      "Eco",
+      "Boom sónico",
+      "Resonancia",
+      "Infrasonido"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta es famoso por su gran mancha roja?",
+    "options": [
+      "Marte",
+      "Júpiter",
+      "Saturno",
+      "Neptuno"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el sentido asociado a la lengua?",
+    "options": [
+      "Olfato",
+      "Gusto",
+      "Tacto",
+      "Oído"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal vive más años normalmente?",
+    "options": [
+      "Elefante",
+      "Tortuga gigante",
+      "Perro",
+      "Caballo"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué es H2SO4?",
+    "options": [
+      "Agua",
+      "Ácido sulfúrico",
+      "Sal común",
+      "Amoníaco"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué ave no puede volar pero corre muy rápido?",
+    "options": [
+      "Pingüino",
+      "Avestruz",
+      "Kiwi",
+      "Pavo"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es la estrella más cercana a la Tierra?",
+    "options": [
+      "Sirio",
+      "El Sol",
+      "Proxima Centauri",
+      "Polaris"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué órgano produce insulina?",
+    "options": [
+      "Hígado",
+      "Páncreas",
+      "Riñón",
+      "Corazón"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cómo se llama el cambio de oruga a mariposa?",
+    "options": [
+      "Evolución",
+      "Metamorfosis",
+      "Mutación",
+      "Fotosíntesis"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué metal es el principal componente del acero?",
+    "options": [
+      "Cobre",
+      "Hierro",
+      "Aluminio",
+      "Zinc"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el océano más pequeño?",
+    "options": [
+      "Índico",
+      "Ártico",
+      "Atlántico",
+      "Antártico"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué parte de la célula contiene el ADN?",
+    "options": [
+      "Membrana",
+      "Núcleo",
+      "Citoplasma",
+      "Ribosoma"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal produce perlas?",
+    "options": [
+      "Pulpo",
+      "Ostra",
+      "Cangrejo",
+      "Estrella de mar"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es la temperatura de ebullición del agua al nivel del mar?",
+    "options": [
+      "50°C",
+      "100°C",
+      "150°C",
+      "80°C"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué planeta tiene más lunas conocidas?",
+    "options": [
+      "Júpiter",
+      "Saturno",
+      "Marte",
+      "Venus"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué tipo de sangre es donante universal (glóbulos rojos)?",
+    "options": [
+      "A+",
+      "O-",
+      "AB+",
+      "B-"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué instrumento se usa para ver objetos muy pequeños?",
+    "options": [
+      "Telescopio",
+      "Microscopio",
+      "Periscopio",
+      "Estetoscopio"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué gas se usa en los globos para que floten?",
+    "options": [
+      "Oxígeno",
+      "Helio",
+      "Nitrógeno",
+      "Cloro"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cómo se llama la capa que protege la Tierra de rayos UV?",
+    "options": [
+      "Troposfera",
+      "Capa de ozono",
+      "Ionosfera",
+      "Estratosfera inferior"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué animal es el más grande del planeta?",
+    "options": [
+      "Elefante africano",
+      "Ballena azul",
+      "Tiburón ballena",
+      "Jirafa"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuál es el símbolo químico de la plata?",
+    "options": [
+      "Si",
+      "Ag",
+      "Pt",
+      "Pl"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué fuerza se opone al movimiento entre superficies?",
+    "options": [
+      "Gravedad",
+      "Fricción",
+      "Magnetismo",
+      "Presión"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Cuántos días tiene un año bisiesto?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "correct_index": 2,
+    "category": "Ciencia y Naturaleza"
+  },
+  {
+    "question": "¿Qué mamífero pone huevos?",
+    "options": [
+      "Murciélago",
+      "Ornitorrinco",
+      "Delfín",
+      "Koala"
+    ],
+    "correct_index": 1,
+    "category": "Ciencia y Naturaleza"
+  }
+]

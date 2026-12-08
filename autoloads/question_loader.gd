@@ -5,6 +5,7 @@ extends Node
 const QUESTIONS_PATH := "res://data/questions.json"
 const USER_QUESTIONS_PATH := "user://questions.json"
 const DEFAULT_REMOTE_URL := "https://mrborcho.github.io/quiz-game-godot/questions.json"
+const PACK_BASE_URL := "https://mrborcho.github.io/quiz-game-godot/packs/"
 
 signal questions_updated(success: bool, message: String)
 
@@ -12,10 +13,21 @@ var _all_questions: Array[Dictionary] = []
 var _loaded: bool = false
 var _http: HTTPRequest
 var remote_url: String = DEFAULT_REMOTE_URL
+var _pending_mode: String = "replace" # replace | merge
+
+var packs: Array[Dictionary] = [
+	{"id": "general", "name": "General (504)", "file": "general.json"},
+	{"id": "geografia", "name": "Geografía", "file": "geografia.json"},
+	{"id": "historia", "name": "Historia", "file": "historia.json"},
+	{"id": "ciencia", "name": "Ciencia y Naturaleza", "file": "ciencia.json"},
+	{"id": "arte-literatura", "name": "Arte y Literatura", "file": "arte-literatura.json"},
+	{"id": "deportes", "name": "Deportes y Ocio", "file": "deportes.json"},
+	{"id": "entretenimiento", "name": "Entretenimiento", "file": "entretenimiento.json"}
+]
 
 func _ready() -> void:
 	_http = HTTPRequest.new()
-	_http.timeout = 15.0
+	_http.timeout = 20.0
 	add_child(_http)
 	_http.request_completed.connect(_on_request_completed)
 	load_questions()
@@ -137,10 +149,17 @@ func get_categories() -> Array[String]:
 	categories.sort()
 	return categories
 
-func update_questions_from_url(url: String = "") -> void:
+func get_pack_url(pack_id: String) -> String:
+	for p in packs:
+		if str(p.get("id", "")) == pack_id:
+			return PACK_BASE_URL + str(p.get("file", ""))
+	return remote_url
+
+func update_questions_from_url(url: String = "", mode: String = "replace") -> void:
 	var target_url := url.strip_edges()
 	if target_url.is_empty():
 		target_url = remote_url
+	_pending_mode = mode
 	if target_url.is_empty():
 		questions_updated.emit(false, "No hay URL configurada.")
 		return
@@ -161,7 +180,7 @@ func _on_request_completed(result: int, response_code: int, _headers: PackedStri
 		return
 
 	var text := body.get_string_from_utf8()
-	var test_questions: Array[Dictionary] = []
+	var incoming: Array[Dictionary] = []
 	var parsed = JSON.parse_string(text)
 	if typeof(parsed) != TYPE_ARRAY:
 		questions_updated.emit(false, "El archivo descargado no es un JSON válido.")
@@ -172,19 +191,44 @@ func _on_request_completed(result: int, response_code: int, _headers: PackedStri
 			continue
 		var q := _normalize_question(item)
 		if not q.is_empty():
-			test_questions.append(q)
+			incoming.append(q)
 
-	if test_questions.is_empty():
+	if incoming.is_empty():
 		questions_updated.emit(false, "El archivo descargado no tiene preguntas válidas.")
 		return
+
+	var final_questions: Array[Dictionary] = []
+	if _pending_mode == "merge":
+		final_questions = _merge_questions(_all_questions, incoming)
+	else:
+		final_questions = incoming
 
 	var file := FileAccess.open(USER_QUESTIONS_PATH, FileAccess.WRITE)
 	if file == null:
 		questions_updated.emit(false, "No se pudo guardar el archivo descargado.")
 		return
-	file.store_string(text)
+	file.store_string(JSON.stringify(final_questions, "\t", false))
 	file.close()
 
-	_all_questions = test_questions
+	_all_questions = final_questions
 	_loaded = true
-	questions_updated.emit(true, "Preguntas actualizadas: %d preguntas cargadas." % test_questions.size())
+	var action := "añadidas" if _pending_mode == "merge" else "actualizadas"
+	questions_updated.emit(true, "Preguntas %s: %d preguntas en total." % [action, final_questions.size()])
+
+func _merge_questions(base: Array[Dictionary], incoming: Array[Dictionary]) -> Array[Dictionary]:
+	var merged: Array[Dictionary] = []
+	var seen := {}
+	for q in base:
+		var key := _question_key(q)
+		if not seen.has(key):
+			seen[key] = true
+			merged.append(q)
+	for q in incoming:
+		var key := _question_key(q)
+		if not seen.has(key):
+			seen[key] = true
+			merged.append(q)
+	return merged
+
+func _question_key(q: Dictionary) -> String:
+	return str(q.get("question", "")).strip_edges().to_lower()

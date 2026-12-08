@@ -4,12 +4,15 @@ extends Control
 
 var _time_button: Button
 var _fullscreen_button: Button
-var _update_button: Button
+var _pack_button: Button
+var _update_replace_button: Button
+var _update_merge_button: Button
 var _status_label: Label
 var _back_button: Button
 
 var _time_options: Array[int] = [10, 15, 20, 0]
 var _time_index := 1
+var _pack_index := 0
 
 func _ready() -> void:
 	_build_ui()
@@ -33,8 +36,8 @@ func _build_ui() -> void:
 	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
 	margin.add_theme_constant_override("margin_left", 40)
 	margin.add_theme_constant_override("margin_right", 40)
-	margin.add_theme_constant_override("margin_top", 40)
-	margin.add_theme_constant_override("margin_bottom", 40)
+	margin.add_theme_constant_override("margin_top", 24)
+	margin.add_theme_constant_override("margin_bottom", 24)
 	add_child(margin)
 
 	var center := CenterContainer.new()
@@ -43,18 +46,18 @@ func _build_ui() -> void:
 	margin.add_child(center)
 
 	var panel := PanelContainer.new()
-	panel.custom_minimum_size = Vector2(620, 0)
+	panel.custom_minimum_size = Vector2(700, 0)
 	center.add_child(panel)
 
 	var padding := MarginContainer.new()
 	padding.add_theme_constant_override("margin_left", 28)
 	padding.add_theme_constant_override("margin_right", 28)
-	padding.add_theme_constant_override("margin_top", 28)
-	padding.add_theme_constant_override("margin_bottom", 28)
+	padding.add_theme_constant_override("margin_top", 24)
+	padding.add_theme_constant_override("margin_bottom", 24)
 	panel.add_child(padding)
 
 	var vbox := VBoxContainer.new()
-	vbox.add_theme_constant_override("separation", 18)
+	vbox.add_theme_constant_override("separation", 14)
 	padding.add_child(vbox)
 
 	var title := Label.new()
@@ -79,30 +82,37 @@ func _build_ui() -> void:
 	_fullscreen_button.pressed.connect(_on_fullscreen_pressed)
 	vbox.add_child(_fullscreen_button)
 
-	_update_button = _make_button("Actualizar preguntas (Internet)")
-	_update_button.pressed.connect(_on_update_pressed)
-	vbox.add_child(_update_button)
+	_pack_button = _make_button("Paquete: General (504)")
+	_pack_button.pressed.connect(_on_pack_pressed)
+	vbox.add_child(_pack_button)
+
+	_update_replace_button = _make_button("Descargar paquete (reemplazar)")
+	_update_replace_button.pressed.connect(_on_update_replace_pressed)
+	vbox.add_child(_update_replace_button)
+
+	_update_merge_button = _make_button("Descargar paquete (añadir)")
+	_update_merge_button.pressed.connect(_on_update_merge_pressed)
+	vbox.add_child(_update_merge_button)
 
 	_status_label = Label.new()
 	_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_status_label.add_theme_font_size_override("font_size", 16)
 	_status_label.modulate = Color(0.9, 0.95, 1.0, 0.95)
-	_status_label.text = "Puedes descargar nuevas preguntas en castellano desde la URL configurada."
+	_status_label.text = "Puedes descargar paquetes de preguntas por tema desde Internet."
 	vbox.add_child(_status_label)
 
 	_back_button = _make_button("Volver")
 	_back_button.pressed.connect(_on_back_pressed)
 	vbox.add_child(_back_button)
 
-	_time_button.focus_neighbor_bottom = _fullscreen_button.get_path()
-	_time_button.focus_neighbor_top = _back_button.get_path()
-	_fullscreen_button.focus_neighbor_top = _time_button.get_path()
-	_fullscreen_button.focus_neighbor_bottom = _update_button.get_path()
-	_update_button.focus_neighbor_top = _fullscreen_button.get_path()
-	_update_button.focus_neighbor_bottom = _back_button.get_path()
-	_back_button.focus_neighbor_top = _update_button.get_path()
-	_back_button.focus_neighbor_bottom = _time_button.get_path()
+	var nav: Array[Button] = [_time_button, _fullscreen_button, _pack_button, _update_replace_button, _update_merge_button, _back_button]
+	for i in range(nav.size()):
+		var btn: Button = nav[i]
+		var prev: Button = nav[(i - 1 + nav.size()) % nav.size()]
+		var next: Button = nav[(i + 1) % nav.size()]
+		btn.focus_neighbor_top = prev.get_path()
+		btn.focus_neighbor_bottom = next.get_path()
 
 func _sync_from_manager() -> void:
 	_time_index = _time_options.find(GameManager.time_per_question)
@@ -110,6 +120,7 @@ func _sync_from_manager() -> void:
 		_time_index = 1
 	_update_time_label()
 	_update_fullscreen_label()
+	_update_pack_label()
 
 func _update_time_label() -> void:
 	var value: int = int(_time_options[_time_index])
@@ -120,6 +131,13 @@ func _update_time_label() -> void:
 
 func _update_fullscreen_label() -> void:
 	_fullscreen_button.text = "Pantalla completa: %s" % ("Sí" if GameManager.fullscreen else "No")
+
+func _update_pack_label() -> void:
+	if QuestionLoader.packs.is_empty():
+		_pack_button.text = "Paquete: General"
+		return
+	_pack_index = clampi(_pack_index, 0, QuestionLoader.packs.size() - 1)
+	_pack_button.text = "Paquete: %s" % str(QuestionLoader.packs[_pack_index].get("name", "General"))
 
 func _on_time_pressed() -> void:
 	_time_index = (_time_index + 1) % _time_options.size()
@@ -133,19 +151,39 @@ func _on_fullscreen_pressed() -> void:
 	await get_tree().process_frame
 	_fullscreen_button.grab_focus()
 
-func _on_update_pressed() -> void:
-	_status_label.text = "Descargando preguntas..."
-	_update_button.disabled = true
-	QuestionLoader.update_questions_from_url()
+func _on_pack_pressed() -> void:
+	if QuestionLoader.packs.is_empty():
+		return
+	_pack_index = (_pack_index + 1) % QuestionLoader.packs.size()
+	_update_pack_label()
+
+func _on_update_replace_pressed() -> void:
+	_start_pack_download("replace")
+
+func _on_update_merge_pressed() -> void:
+	_start_pack_download("merge")
+
+func _start_pack_download(mode: String) -> void:
+	if QuestionLoader.packs.is_empty():
+		_status_label.text = "No hay paquetes disponibles."
+		return
+	var pack: Dictionary = QuestionLoader.packs[_pack_index]
+	var url := QuestionLoader.get_pack_url(str(pack.get("id", "general")))
+	_status_label.text = "Descargando paquete..."
+	_status_label.modulate = Color(0.9, 0.95, 1.0, 0.95)
+	_update_replace_button.disabled = true
+	_update_merge_button.disabled = true
+	QuestionLoader.update_questions_from_url(url, mode)
 
 func _on_questions_updated(success: bool, message: String) -> void:
-	_update_button.disabled = false
+	_update_replace_button.disabled = false
+	_update_merge_button.disabled = false
 	_status_label.text = message
 	if success:
 		_status_label.modulate = Color(0.6, 1.0, 0.7)
 	else:
 		_status_label.modulate = Color(1.0, 0.75, 0.6)
-	_update_button.grab_focus()
+	_pack_button.grab_focus()
 
 func _on_back_pressed() -> void:
 	GameManager.save_data()
@@ -164,7 +202,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func _make_button(text: String) -> Button:
 	var btn := Button.new()
 	btn.text = text
-	btn.custom_minimum_size = Vector2(0, 58)
+	btn.custom_minimum_size = Vector2(0, 56)
 	btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	btn.add_theme_font_size_override("font_size", 22)
 	btn.focus_mode = Control.FOCUS_ALL
@@ -179,11 +217,11 @@ func _make_button(text: String) -> Button:
 	btn.add_theme_stylebox_override("normal", normal)
 
 	var hover := normal.duplicate()
-	hover.bg_color = Color("36455f")
+	hover.bg_color = Color("31465e")
 	btn.add_theme_stylebox_override("hover", hover)
 
 	var pressed := normal.duplicate()
-	pressed.bg_color = Color("22304a")
+	pressed.bg_color = Color("1c2838")
 	btn.add_theme_stylebox_override("pressed", pressed)
 
 	var focus := normal.duplicate()
@@ -193,7 +231,7 @@ func _make_button(text: String) -> Button:
 	btn.add_theme_stylebox_override("focus", focus)
 
 	var disabled := normal.duplicate()
-	disabled.bg_color = Color("2a3448")
+	disabled.bg_color = Color("243247")
 	btn.add_theme_stylebox_override("disabled", disabled)
 
 	btn.add_theme_color_override("font_color", Color.WHITE)

@@ -1,0 +1,926 @@
+[
+  {
+    "question": "¿En qué año llegó Cristóbal Colón a América?",
+    "options": [
+      "1492",
+      "1502",
+      "1488",
+      "1512"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue el primer presidente de Estados Unidos?",
+    "options": [
+      "Abraham Lincoln",
+      "George Washington",
+      "Thomas Jefferson",
+      "John Adams"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año comenzó la Segunda Guerra Mundial?",
+    "options": [
+      "1914",
+      "1939",
+      "1941",
+      "1936"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué civilización construyó las pirámides de Giza?",
+    "options": [
+      "Romanos",
+      "Griegos",
+      "Egipcios",
+      "Mayas"
+    ],
+    "correct_index": 2,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Napoleón Bonaparte?",
+    "options": [
+      "Un rey inglés",
+      "Un emperador francés",
+      "Un zar ruso",
+      "Un explorador español"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año cayó el Muro de Berlín?",
+    "options": [
+      "1987",
+      "1989",
+      "1991",
+      "1985"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué imperio gobernó Roma durante siglos?",
+    "options": [
+      "Imperio Persa",
+      "Imperio Romano",
+      "Imperio Otomano",
+      "Imperio Mongol"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Cleopatra?",
+    "options": [
+      "Una reina de Egipto",
+      "Una emperatriz romana",
+      "Una diosa griega",
+      "Una reina española"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año llegó el ser humano a la Luna?",
+    "options": [
+      "1965",
+      "1969",
+      "1972",
+      "1959"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué guerra enfrentó a norte y sur en Estados Unidos?",
+    "options": [
+      "Guerra de Independencia",
+      "Guerra Civil",
+      "Guerra Fría",
+      "Guerra de Vietnam"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién pintó la bóveda de la Capilla Sixtina?",
+    "options": [
+      "Leonardo da Vinci",
+      "Miguel Ángel",
+      "Rafael",
+      "Donatello"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué siglo ocurrió la Revolución Francesa?",
+    "options": [
+      "XVII",
+      "XVIII",
+      "XIX",
+      "XVI"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país fue gobernado por Adolf Hitler?",
+    "options": [
+      "Italia",
+      "Alemania",
+      "Austria",
+      "Rusia"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Cómo se llamaba el barco famoso que se hundió en 1912?",
+    "options": [
+      "Lusitania",
+      "Titanic",
+      "Britannic",
+      "Olympic"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Julio César?",
+    "options": [
+      "Un filósofo griego",
+      "Un líder romano",
+      "Un faraón egipcio",
+      "Un rey persa"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué civilización antigua habitó en la actual Grecia?",
+    "options": [
+      "Vikinga",
+      "Griega",
+      "Inca",
+      "Azteca"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año terminó la Primera Guerra Mundial?",
+    "options": [
+      "1916",
+      "1918",
+      "1920",
+      "1922"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue la Reina Isabel I?",
+    "options": [
+      "Reina de Francia",
+      "Reina de Inglaterra",
+      "Reina de España",
+      "Reina de Portugal"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué invento popularizó Johannes Gutenberg?",
+    "options": [
+      "La brújula",
+      "La imprenta",
+      "El telescopio",
+      "La máquina de vapor"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué país se originaron los Juegos Olímpicos antiguos?",
+    "options": [
+      "Italia",
+      "Grecia",
+      "Egipto",
+      "Turquía"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Simón Bolívar?",
+    "options": [
+      "Un conquistador español",
+      "Un libertador de América",
+      "Un emperador brasileño",
+      "Un explorador portugués"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué muro dividió Berlín durante la Guerra Fría?",
+    "options": [
+      "Muro de Adriano",
+      "Muro de Berlín",
+      "Gran Muralla",
+      "Muro de los Lamentos"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año se firmó la Declaración de Independencia de EE. UU.?",
+    "options": [
+      "1776",
+      "1789",
+      "1804",
+      "1750"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Mahatma Gandhi?",
+    "options": [
+      "Un líder pacifista indio",
+      "Un emperador chino",
+      "Un general japonés",
+      "Un rey africano"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué civilización precolombina construyó Tenochtitlán?",
+    "options": [
+      "Maya",
+      "Azteca",
+      "Inca",
+      "Olmeca"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Cuál fue una de las primeras civilizaciones de la historia?",
+    "options": [
+      "Egipcia",
+      "Sumeria",
+      "Romana",
+      "Griega"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién descubrió la penicilina?",
+    "options": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Marie Curie",
+      "Isaac Newton"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año empezó la Revolución Rusa?",
+    "options": [
+      "1905",
+      "1917",
+      "1923",
+      "1899"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país lanzó el Sputnik en 1957?",
+    "options": [
+      "Estados Unidos",
+      "Unión Soviética",
+      "China",
+      "Alemania"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Juana de Arco?",
+    "options": [
+      "Una reina francesa",
+      "Una heroína militar francesa",
+      "Una científica",
+      "Una escritora inglesa"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué tratado puso fin a la Primera Guerra Mundial?",
+    "options": [
+      "Tratado de París",
+      "Tratado de Versalles",
+      "Tratado de Roma",
+      "Tratado de Madrid"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué expedición completó la primera vuelta al mundo?",
+    "options": [
+      "Colón",
+      "Magallanes-Elcano",
+      "Vasco da Gama",
+      "Marco Polo"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué país nació Adolf Hitler?",
+    "options": [
+      "Alemania",
+      "Austria",
+      "Suiza",
+      "Polonia"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué era la Ruta de la Seda?",
+    "options": [
+      "Una carretera romana",
+      "Una red comercial entre Asia y Europa",
+      "Una ruta marítima vikinga",
+      "Un camino inca"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue el primer emperador romano?",
+    "options": [
+      "Julio César",
+      "Augusto",
+      "Nerón",
+      "Trajano"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año se descubrió América?",
+    "options": [
+      "1492",
+      "1498",
+      "1500",
+      "1485"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué civilización construyó Chichén Itzá?",
+    "options": [
+      "Inca",
+      "Maya",
+      "Azteca",
+      "Olmeca"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Juana la Loca?",
+    "options": [
+      "Reina de Castilla",
+      "Reina de Francia",
+      "Reina de Inglaterra",
+      "Reina de Portugal"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país inició la Revolución Industrial?",
+    "options": [
+      "Francia",
+      "Alemania",
+      "Inglaterra",
+      "Estados Unidos"
+    ],
+    "correct_index": 2,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Hernán Cortés?",
+    "options": [
+      "Conquistador del Imperio azteca",
+      "Descubridor de América",
+      "Rey de España",
+      "Explorador del Amazonas"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año cayó el Imperio romano de Occidente?",
+    "options": [
+      "476",
+      "410",
+      "395",
+      "800"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Francisco Pizarro?",
+    "options": [
+      "Conquistador del Imperio inca",
+      "Explorador de África",
+      "Rey de Portugal",
+      "Pirata inglés"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué conflicto fue conocido como la Gran Guerra?",
+    "options": [
+      "Guerra de los Cien Años",
+      "Primera Guerra Mundial",
+      "Guerra Fría",
+      "Guerra de Crimea"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Alejandro Magno?",
+    "options": [
+      "Emperador romano",
+      "Rey de Macedonia",
+      "Faraón egipcio",
+      "Rey persa"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué reina española financió el viaje de Colón?",
+    "options": [
+      "Isabel I de Castilla",
+      "María Teresa",
+      "Juana I",
+      "Catalina de Aragón"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año comenzó la Guerra Civil Española?",
+    "options": [
+      "1936",
+      "1939",
+      "1931",
+      "1940"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue el libertador conocido como El Libertador en Sudamérica?",
+    "options": [
+      "San Martín",
+      "Simón Bolívar",
+      "O'Higgins",
+      "Sucre"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué ciudad fue destruida por el Vesubio en el año 79?",
+    "options": [
+      "Roma",
+      "Pompeya",
+      "Atenas",
+      "Cartago"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién escribió el Manifiesto Comunista junto a Marx?",
+    "options": [
+      "Lenin",
+      "Engels",
+      "Stalin",
+      "Trotski"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué evento ocurrió el 14 de julio de 1789?",
+    "options": [
+      "Coronación de Napoleón",
+      "Toma de la Bastilla",
+      "Fin de la monarquía francesa",
+      "Batalla de Waterloo"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Aníbal?",
+    "options": [
+      "General cartaginés",
+      "Emperador romano",
+      "Rey griego",
+      "Faraón"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país fue el primero en poner un hombre en órbita?",
+    "options": [
+      "Estados Unidos",
+      "Unión Soviética",
+      "China",
+      "Francia"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Marco Polo?",
+    "options": [
+      "Un explorador veneciano",
+      "Un pintor renacentista",
+      "Un rey español",
+      "Un navegante portugués"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué guerra terminó en 1945?",
+    "options": [
+      "Primera Guerra Mundial",
+      "Segunda Guerra Mundial",
+      "Guerra de Corea",
+      "Guerra de Vietnam"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Gengis Kan?",
+    "options": [
+      "Emperador chino",
+      "Líder mongol",
+      "Sultán otomano",
+      "Zar ruso"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año se produjo la Revolución Mexicana?",
+    "options": [
+      "1910",
+      "1920",
+      "1900",
+      "1890"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué civilización usaba los jeroglíficos?",
+    "options": [
+      "Griega",
+      "Egipcia",
+      "Romana",
+      "Persa"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Leonardo da Vinci?",
+    "options": [
+      "Un científico y artista del Renacimiento",
+      "Un rey francés",
+      "Un filósofo griego",
+      "Un escritor romano"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué imperio construyó la Gran Muralla China (en gran parte)?",
+    "options": [
+      "Imperio romano",
+      "Imperio chino",
+      "Imperio mongol",
+      "Imperio japonés"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Nelson Mandela?",
+    "options": [
+      "Presidente de Sudáfrica y activista antiapartheid",
+      "Rey de Nigeria",
+      "Primer ministro de Kenia",
+      "Líder egipcio"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año llegó el hombre a la Luna por primera vez?",
+    "options": [
+      "1968",
+      "1969",
+      "1970",
+      "1971"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país envió la Armada Invencible contra Inglaterra?",
+    "options": [
+      "Francia",
+      "España",
+      "Portugal",
+      "Holanda"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Albert Einstein?",
+    "options": [
+      "Un físico teórico",
+      "Un pintor",
+      "Un político",
+      "Un músico"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué fue la Edad Media?",
+    "options": [
+      "Periodo entre la Antigüedad y la Edad Moderna",
+      "Periodo prehistórico",
+      "Periodo moderno",
+      "Periodo contemporáneo"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue el primer hombre en el espacio?",
+    "options": [
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Buzz Aldrin",
+      "Laika"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué ciudad fue capital del Imperio bizantino?",
+    "options": [
+      "Roma",
+      "Constantinopla",
+      "Atenas",
+      "Alejandría"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Isaac Newton?",
+    "options": [
+      "Un físico y matemático inglés",
+      "Un pintor italiano",
+      "Un rey francés",
+      "Un filósofo alemán"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué documento firmó Juan sin Tierra en 1215?",
+    "options": [
+      "Carta Magna",
+      "Declaración de Derechos",
+      "Tratado de Tordesillas",
+      "Edicto de Nantes"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Frida Kahlo además de pintora, en contexto histórico mexicano?",
+    "options": [
+      "Figura cultural del siglo XX",
+      "Reina colonial",
+      "Conquistadora",
+      "Presidenta"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué siglo se descubrió América?",
+    "options": [
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué fue la Guerra Fría?",
+    "options": [
+      "Conflicto político entre EE.UU. y URSS",
+      "Guerra en el Ártico",
+      "Guerra civil en Rusia",
+      "Conflicto en Corea únicamente"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Martin Luther King Jr.?",
+    "options": [
+      "Líder por los derechos civiles en EE.UU.",
+      "Presidente de EE.UU.",
+      "General de guerra",
+      "Actor"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país fue colonia española durante siglos en América del Norte?",
+    "options": [
+      "México",
+      "Canadá",
+      "Haití",
+      "Jamaica"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién inventó la bombilla eléctrica comercialmente práctica?",
+    "options": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Benjamin Franklin",
+      "Alexander Bell"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué antigua ciudad es famosa por su caballo de madera en la leyenda?",
+    "options": [
+      "Esparta",
+      "Troya",
+      "Atenas",
+      "Micenas"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Amadeo I?",
+    "options": [
+      "Rey de España",
+      "Rey de Francia",
+      "Emperador alemán",
+      "Rey de Italia"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué revolución comenzó en 1917 en Rusia?",
+    "options": [
+      "Revolución Industrial",
+      "Revolución Bolchevique",
+      "Revolución Francesa",
+      "Revolución Cultural"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Catalina la Grande?",
+    "options": [
+      "Emperatriz de Rusia",
+      "Reina de Inglaterra",
+      "Reina de Francia",
+      "Emperatriz china"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país sufrió los bombardeos atómicos de Hiroshima y Nagasaki?",
+    "options": [
+      "China",
+      "Japón",
+      "Corea",
+      "Filipinas"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue el Cid Campeador?",
+    "options": [
+      "Rodrigo Díaz de Vivar",
+      "Fernando III",
+      "Pelayo",
+      "Don Juan Manuel"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿En qué año se abolió la esclavitud en Estados Unidos (enmienda 13)?",
+    "options": [
+      "1865",
+      "1776",
+      "1800",
+      "1900"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué faraón tenía una famosa máscara funeraria dorada?",
+    "options": [
+      "Ramsés II",
+      "Tutankamón",
+      "Keops",
+      "Akenatón"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Qué país europeo tuvo un régimen llamado Estado Novo liderado por Salazar?",
+    "options": [
+      "España",
+      "Portugal",
+      "Italia",
+      "Grecia"
+    ],
+    "correct_index": 1,
+    "category": "Historia"
+  },
+  {
+    "question": "¿Quién fue Marie Curie?",
+    "options": [
+      "Científica pionera en radiactividad",
+      "Reina de Polonia",
+      "Pintora francesa",
+      "Escritora rusa"
+    ],
+    "correct_index": 0,
+    "category": "Historia"
+  }
+]
