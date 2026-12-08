@@ -22,7 +22,8 @@ var packs: Array[Dictionary] = [
 	{"id": "ciencia", "name": "Ciencia y Naturaleza", "file": "ciencia.json"},
 	{"id": "arte-literatura", "name": "Arte y Literatura", "file": "arte-literatura.json"},
 	{"id": "deportes", "name": "Deportes y Ocio", "file": "deportes.json"},
-	{"id": "entretenimiento", "name": "Entretenimiento", "file": "entretenimiento.json"}
+	{"id": "entretenimiento", "name": "Entretenimiento", "file": "entretenimiento.json"},
+	{"id": "videojuegos", "name": "Videojuegos", "file": "videojuegos.json"}
 ]
 
 func _ready() -> void:

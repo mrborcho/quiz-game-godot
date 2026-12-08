@@ -165,7 +165,7 @@ func _sync_ui() -> void:
 	_solo_mode_button.focus_mode = Control.FOCUS_ALL if GameManager.game_mode == "solo" else Control.FOCUS_NONE
 	_solo_mode_button.text = "Partida: %s" % str(_solo_modes[_solo_mode_index]["label"])
 	_players_button.text = "Jugadores: %d" % _player_options[_player_index]
-	_category_button.text = "Categoría: %s" % _categories[_category_index]
+	_category_button.text = "Categoría/Paquete: %s" % _categories[_category_index]
 	if GameManager.game_mode == "multi":
 		var per_player := int(ceil(float(_count_options[_count_index]) / float(_player_options[_player_index])))
 		_count_button.text = "Preguntas: %d (~%d por jugador)" % [_count_options[_count_index], per_player]

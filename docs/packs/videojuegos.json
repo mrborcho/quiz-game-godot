@@ -1,0 +1,904 @@
+[
+  {
+    "question": "¿Cuál es el nombre del erizo azul de SEGA?",
+    "options": [
+      "Sonic",
+      "Tails",
+      "Knuckles",
+      "Shadow"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué videojuego aparecen los creepers?",
+    "options": [
+      "Minecraft",
+      "Fortnite",
+      "Roblox",
+      "Terraria"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la princesa que suele rescatar Mario?",
+    "options": [
+      "Zelda",
+      "Peach",
+      "Daisy",
+      "Samus"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué empresa creó PlayStation?",
+    "options": [
+      "Microsoft",
+      "Nintendo",
+      "Sony",
+      "Sega"
+    ],
+    "correct_index": 2,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de The Legend of Zelda?",
+    "options": [
+      "Zelda",
+      "Link",
+      "Ganon",
+      "Epona"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego compites construyendo y disparando en una isla?",
+    "options": [
+      "Minecraft",
+      "Fortnite",
+      "Among Us",
+      "Valorant"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cuál es la consola portátil de Nintendo con dos pantallas?",
+    "options": [
+      "PSP",
+      "Game Boy",
+      "Nintendo DS",
+      "PS Vita"
+    ],
+    "correct_index": 2,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué personaje es una bola amarilla que come puntos?",
+    "options": [
+      "Pac-Man",
+      "Kirby",
+      "Q*bert",
+      "Bomberman"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga tiene Pokémon como Pikachu?",
+    "options": [
+      "Digimon",
+      "Pokémon",
+      "Yo-kai Watch",
+      "Monster Rancher"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el villano principal de la saga Mario?",
+    "options": [
+      "Bowser",
+      "Wario",
+      "Donkey Kong",
+      "King K. Rool"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego popular de móviles usa pájaros lanzados con honda?",
+    "options": [
+      "Angry Birds",
+      "Cut the Rope",
+      "Clash Royale",
+      "Fruit Ninja"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué saga aparece Master Chief?",
+    "options": [
+      "Halo",
+      "Gears of War",
+      "Doom",
+      "Destiny"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué compañía creó Xbox?",
+    "options": [
+      "Sony",
+      "Microsoft",
+      "Valve",
+      "Nintendo"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de God of War (original)?",
+    "options": [
+      "Ares",
+      "Kratos",
+      "Zeus",
+      "Hades"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de Rockstar se ambienta en ciudades como Los Santos?",
+    "options": [
+      "Mafia",
+      "GTA",
+      "Saints Row",
+      "Watch Dogs"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el fontanero verde?",
+    "options": [
+      "Luigi",
+      "Waluigi",
+      "Yoshi",
+      "Toad"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué personaje de Nintendo absorbe enemigos y copia habilidades?",
+    "options": [
+      "Kirby",
+      "Yoshi",
+      "Pikachu",
+      "Fox"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego debes encontrar al impostor en una nave?",
+    "options": [
+      "Fall Guys",
+      "Among Us",
+      "Rocket League",
+      "Overwatch"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la consola híbrida de Nintendo lanzada en 2017?",
+    "options": [
+      "Wii U",
+      "Nintendo Switch",
+      "3DS",
+      "GameCube"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga es conocida por frases como 'Hadouken'?",
+    "options": [
+      "Tekken",
+      "Street Fighter",
+      "Mortal Kombat",
+      "Soulcalibur"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de puzzles tiene piezas que caen llamadas tetrominós?",
+    "options": [
+      "Tetris",
+      "Puyo Puyo",
+      "Columns",
+      "Bejeweled"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la protagonista de Metroid?",
+    "options": [
+      "Samus Aran",
+      "Lara Croft",
+      "Jill Valentine",
+      "Bayonetta"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga de terror incluye a Leon S. Kennedy?",
+    "options": [
+      "Silent Hill",
+      "Resident Evil",
+      "Dead Space",
+      "Outlast"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego de carreras lanzas caparazones?",
+    "options": [
+      "Gran Turismo",
+      "Mario Kart",
+      "Need for Speed",
+      "F1"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el estudio creador de Minecraft originalmente?",
+    "options": [
+      "Mojang",
+      "Epic Games",
+      "Valve",
+      "Ubisoft"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de fútbol de EA se llama ahora EA Sports FC?",
+    "options": [
+      "PES",
+      "FIFA",
+      "Football Manager",
+      "eFootball"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el compañero dinosaurio de Mario?",
+    "options": [
+      "Yoshi",
+      "Bowser Jr.",
+      "Toad",
+      "Diddy Kong"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga de Ubisoft tiene asesinos y templarios?",
+    "options": [
+      "Far Cry",
+      "Assassin's Creed",
+      "Watch Dogs",
+      "Splinter Cell"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego exploras Hyrule?",
+    "options": [
+      "Final Fantasy",
+      "The Legend of Zelda",
+      "Dragon Quest",
+      "Skyrim"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de Square Enix es famoso por Cloud y Sephiroth?",
+    "options": [
+      "Final Fantasy VII",
+      "Dragon Quest XI",
+      "Kingdom Hearts",
+      "Chrono Trigger"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de la saga Uncharted?",
+    "options": [
+      "Nathan Drake",
+      "Joel Miller",
+      "Ezio Auditore",
+      "Lara Croft"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué consola lanzó Nintendo antes de Switch?",
+    "options": [
+      "Wii U",
+      "Wii",
+      "GameCube",
+      "Nintendo 64"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego cuidas una granja y un pueblo en Stardew?",
+    "options": [
+      "Harvest Moon",
+      "Stardew Valley",
+      "Animal Crossing",
+      "Farming Simulator"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el personaje principal de Tomb Raider?",
+    "options": [
+      "Lara Croft",
+      "Samus Aran",
+      "Aloy",
+      "Ellie"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego popular usa portales naranjas y azules?",
+    "options": [
+      "Portal",
+      "Half-Life",
+      "Mirror's Edge",
+      "Quantum Break"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el creador de Mario?",
+    "options": [
+      "Hideo Kojima",
+      "Shigeru Miyamoto",
+      "Satoru Iwata",
+      "Yoko Taro"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de FromSoftware popularizó 'You Died'?",
+    "options": [
+      "Dark Souls",
+      "Bloodborne",
+      "Elden Ring",
+      "Sekiro"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la ciudad sandbox de Los Sims?",
+    "options": [
+      "No hay una única",
+      "SimCity",
+      "Willow Creek",
+      "Vice City"
+    ],
+    "correct_index": 2,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga incluye criaturas llamadas Poké Balls para capturar?",
+    "options": [
+      "Yu-Gi-Oh!",
+      "Pokémon",
+      "Digimon",
+      "Bakugan"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué personaje de Sega es un zorro de dos colas?",
+    "options": [
+      "Tails",
+      "Knuckles",
+      "Amy",
+      "Shadow"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego disparas pintura en equipo en Nintendo?",
+    "options": [
+      "Splatoon",
+      "ARMS",
+      "Pikmin",
+      "Overwatch"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el juego de baile con asesores en pantalla de Ubisoft?",
+    "options": [
+      "Dance Dance Revolution",
+      "Just Dance",
+      "Beat Saber",
+      "Osu!"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué título de Blizzard es un shooter por equipos con héroes?",
+    "options": [
+      "Overwatch",
+      "Valorant",
+      "Apex Legends",
+      "Paladins"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cuál es el nombre del villano de Sonic?",
+    "options": [
+      "Dr. Eggman",
+      "Bowser",
+      "Dr. Wily",
+      "Ganondorf"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué consola de Sony salió después de PS2?",
+    "options": [
+      "PS1",
+      "PS3",
+      "PS4",
+      "PSP"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego indie trata de bajar al inframundo con Zagreus?",
+    "options": [
+      "Hades",
+      "Celeste",
+      "Hollow Knight",
+      "Dead Cells"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de Metal Gear Solid?",
+    "options": [
+      "Solid Snake",
+      "Big Boss",
+      "Raiden",
+      "Liquid Snake"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de construcción usa mundos de bloques y supervivencia?",
+    "options": [
+      "Minecraft",
+      "Roblox",
+      "Terraria",
+      "No Man's Sky"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué saga aparece el personaje Geralt de Rivia?",
+    "options": [
+      "The Witcher",
+      "Dragon Age",
+      "Elder Scrolls",
+      "Fable"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de horror en 8 bits se desarrolla en Freddy Fazbear's Pizza?",
+    "options": [
+      "Poppy Playtime",
+      "Five Nights at Freddy's",
+      "Bendy",
+      "Slender"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la saga de carreras de Nintendo con motos y karts?",
+    "options": [
+      "F-Zero",
+      "Mario Kart",
+      "Excitebike",
+      "Wave Race"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué empresa desarrolló League of Legends?",
+    "options": [
+      "Valve",
+      "Riot Games",
+      "Blizzard",
+      "Epic Games"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el modo battle royale de Call of Duty?",
+    "options": [
+      "Warzone",
+      "Blackout 2",
+      "Firestorm",
+      "Survival"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de Nintendo trata de vida en una isla con vecinos animales?",
+    "options": [
+      "Stardew Valley",
+      "Animal Crossing",
+      "Harvest Moon",
+      "My Time at Portia"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cuál es el nombre de la consola de Nintendo de 2006 con mando de movimiento?",
+    "options": [
+      "Wii",
+      "Wii U",
+      "GameCube",
+      "Switch"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga de lucha tiene a Scorpion y Sub-Zero?",
+    "options": [
+      "Tekken",
+      "Mortal Kombat",
+      "Street Fighter",
+      "Killer Instinct"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego aparece el personaje Donkey Kong?",
+    "options": [
+      "Donkey Kong",
+      "Sonic",
+      "Crash Bandicoot",
+      "Spyro"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de Valve usa el Gravity Gun?",
+    "options": [
+      "Half-Life 2",
+      "Portal 2",
+      "Doom",
+      "Quake"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de la saga Mega Man?",
+    "options": [
+      "Mega Man",
+      "Proto Man",
+      "X",
+      "Zero"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué estudio creó The Last of Us?",
+    "options": [
+      "Naughty Dog",
+      "Santa Monica",
+      "Insomniac",
+      "Guerrilla"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de ritmo usa una espada para cortar bloques?",
+    "options": [
+      "Beat Saber",
+      "Guitar Hero",
+      "Just Dance",
+      "Osu!"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué plataforma nació originalmente Fortnite Battle Royale?",
+    "options": [
+      "PC y consolas",
+      "Solo móviles",
+      "Solo PC",
+      "Solo consolas"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el mapa clásico de Among Us?",
+    "options": [
+      "The Skeld",
+      "Dust II",
+      "Nuketown",
+      "Erangel"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga de Capcom tiene cazadores de monstruos?",
+    "options": [
+      "Monster Hunter",
+      "Dark Souls",
+      "Dragon's Dogma",
+      "Toukiden"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de mundo abierto de Nintendo salió con Switch?",
+    "options": [
+      "Breath of the Wild",
+      "Twilight Princess",
+      "Skyward Sword",
+      "Wind Waker"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el fontanero malvado púrpura?",
+    "options": [
+      "Wario",
+      "Waluigi",
+      "Bowser Jr.",
+      "Daisy"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de cartas digital es de Blizzard?",
+    "options": [
+      "Hearthstone",
+      "Gwent",
+      "Magic Arena",
+      "Legends of Runeterra"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga de terror japonés se desarrolla en Silent Hill?",
+    "options": [
+      "Resident Evil",
+      "Silent Hill",
+      "Fatal Frame",
+      "Clock Tower"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué juego controlas a un caballero en Hallownest?",
+    "options": [
+      "Hollow Knight",
+      "Celeste",
+      "Ori",
+      "Shovel Knight"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué personaje de Nintendo es un cazarrecompensas espacial?",
+    "options": [
+      "Samus",
+      "Fox",
+      "Captain Falcon",
+      "Marth"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué consola portátil sucedió a Game Boy Advance?",
+    "options": [
+      "Nintendo DS",
+      "PSP",
+      "3DS",
+      "Game Boy Color"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el juego de coches fútbol?",
+    "options": [
+      "Rocket League",
+      "Trackmania",
+      "Forza",
+      "Gran Turismo"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué empresa creó la saga Final Fantasy?",
+    "options": [
+      "Capcom",
+      "Square Enix",
+      "Konami",
+      "Bandai Namco"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de rol de Bethesda tiene la frase 'Fus Ro Dah'?",
+    "options": [
+      "Skyrim",
+      "Oblivion",
+      "Fallout 3",
+      "Morrowind"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama el protagonista de Crash Bandicoot?",
+    "options": [
+      "Crash",
+      "Coco",
+      "Cortex",
+      "Dingodile"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego móvil popular tiene un tablero de clanes y cartas?",
+    "options": [
+      "Clash Royale",
+      "Brawl Stars",
+      "PUBG Mobile",
+      "Subway Surfers"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿En qué saga aparece Ryu como luchador?",
+    "options": [
+      "Street Fighter",
+      "Tekken",
+      "King of Fighters",
+      "Virtua Fighter"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué juego de supervivencia dejó caer jugadores en Erangel?",
+    "options": [
+      "PUBG",
+      "Apex Legends",
+      "Fortnite",
+      "Warzone"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la princesa de Hyrule?",
+    "options": [
+      "Peach",
+      "Zelda",
+      "Daisy",
+      "Rosalina"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué título de Nintendo es un simulador de vida en la isla?",
+    "options": [
+      "Animal Crossing: New Horizons",
+      "Tomodachi Life",
+      "Miitopia",
+      "Nintendogs"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Qué saga de juegos tiene entregas como 'Ocarina of Time'?",
+    "options": [
+      "The Legend of Zelda",
+      "Final Fantasy",
+      "Metroid",
+      "Castlevania"
+    ],
+    "correct_index": 0,
+    "category": "Videojuegos"
+  },
+  {
+    "question": "¿Cómo se llama la consola de Microsoft de 2020?",
+    "options": [
+      "Xbox One",
+      "Xbox Series X/S",
+      "Xbox 360",
+      "Xbox"
+    ],
+    "correct_index": 1,
+    "category": "Videojuegos"
+  }
+]
