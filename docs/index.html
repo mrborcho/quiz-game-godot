@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Game (Godot)</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 16px; line-height: 1.5; background:#111827; color:#f3f4f6; }
+    a { color:#7ec8ff; }
+    .card { background:#1f2937; padding:20px; border-radius:12px; margin:16px 0; }
+    code { background:#111827; padding:2px 6px; border-radius:6px; }
+    .btn { display:inline-block; background:#2b6cb0; color:white; padding:10px 16px; border-radius:8px; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <h1>Quiz Game (Godot 4)</h1>
+  <p>Juego de preguntas y respuestas en castellano para PC, móvil, Android TV y mandos.</p>
+
+  <div class="card">
+    <h2>Descargar preguntas</h2>
+    <p>Banco de preguntas en formato JSON (compatible con el juego):</p>
+    <p><a class="btn" href="./questions.json" download>Descargar questions.json</a></p>
+  </div>
+
+  <div class="card">
+    <h2>Características</h2>
+    <ul>
+      <li>204 preguntas en castellano (6 categorías).</li>
+      <li>Modo 1 jugador y multijugador (2–4 jugadores por turnos).</li>
+      <li>Temporizador configurable, récords locales y ajustes.</li>
+      <li>Interfaz compatible con táctil, teclado y mando/control remoto.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Usar en el juego</h2>
+    <p>Coloca el archivo en <code>data/questions.json</code> dentro del proyecto Godot y ejecuta el juego.</p>
+  </div>
+</body>
+</html>

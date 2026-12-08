@@ -1,0 +1,14 @@
+﻿# Godot 4
+.godot/
+/.import/
+.export/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/

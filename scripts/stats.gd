@@ -1,0 +1,150 @@
+extends Control
+
+## Pantalla de estadísticas.
+
+var _stats_label: Label
+var _reset_button: Button
+var _back_button: Button
+var _confirm_reset := false
+
+func _ready() -> void:
+	_build_ui()
+	_refresh()
+	await get_tree().process_frame
+	_back_button.grab_focus()
+
+func _build_ui() -> void:
+	var bg := ColorRect.new()
+	bg.color = Color("1a1f2e")
+	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
+	add_child(bg)
+
+	var margin := MarginContainer.new()
+	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
+	margin.add_theme_constant_override("margin_left", 40)
+	margin.add_theme_constant_override("margin_right", 40)
+	margin.add_theme_constant_override("margin_top", 40)
+	margin.add_theme_constant_override("margin_bottom", 40)
+	add_child(margin)
+
+	var center := CenterContainer.new()
+	center.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	center.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	margin.add_child(center)
+
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(620, 0)
+	center.add_child(panel)
+
+	var padding := MarginContainer.new()
+	padding.add_theme_constant_override("margin_left", 28)
+	padding.add_theme_constant_override("margin_right", 28)
+	padding.add_theme_constant_override("margin_top", 28)
+	padding.add_theme_constant_override("margin_bottom", 28)
+	panel.add_child(padding)
+
+	var vbox := VBoxContainer.new()
+	vbox.add_theme_constant_override("separation", 18)
+	padding.add_child(vbox)
+
+	var title := Label.new()
+	title.text = "Estadísticas"
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	title.add_theme_font_size_override("font_size", 42)
+	vbox.add_child(title)
+
+	_stats_label = Label.new()
+	_stats_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_stats_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_stats_label.add_theme_font_size_override("font_size", 24)
+	vbox.add_child(_stats_label)
+
+	_reset_button = _make_button("Borrar estadísticas")
+	_reset_button.pressed.connect(_on_reset_pressed)
+	vbox.add_child(_reset_button)
+
+	_back_button = _make_button("Volver")
+	_back_button.pressed.connect(_on_back_pressed)
+	vbox.add_child(_back_button)
+
+	_reset_button.focus_neighbor_bottom = _back_button.get_path()
+	_reset_button.focus_neighbor_top = _back_button.get_path()
+	_back_button.focus_neighbor_top = _reset_button.get_path()
+	_back_button.focus_neighbor_bottom = _reset_button.get_path()
+
+func _refresh() -> void:
+	var games := int(GameManager.stats.get("games_played", 0))
+	var best_score := int(GameManager.stats.get("best_score", 0))
+	var best_total := int(GameManager.stats.get("best_total", 0))
+	var total_correct := int(GameManager.stats.get("total_correct", 0))
+	var total_answered := int(GameManager.stats.get("total_answered", 0))
+	var accuracy := 0
+	if total_answered > 0:
+		accuracy = int(round((float(total_correct) / float(total_answered)) * 100.0))
+
+	var best_text := "Sin récord todavía"
+	if best_total > 0:
+		best_text = "%d / %d" % [best_score, best_total]
+
+	_stats_label.text = "Partidas jugadas: %d\nMejor resultado: %s\nAciertos totales: %d / %d\nPrecisión: %d%%" % [
+		games, best_text, total_correct, total_answered, accuracy
+	]
+
+	_confirm_reset = false
+	_reset_button.text = "Borrar estadísticas"
+
+func _on_reset_pressed() -> void:
+	if not _confirm_reset:
+		_confirm_reset = true
+		_reset_button.text = "Confirmar borrado (pulsa otra vez)"
+		return
+	GameManager.reset_stats()
+	_refresh()
+	_back_button.grab_focus()
+
+func _on_back_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		_on_back_pressed()
+		return
+	var focused := get_viewport().gui_get_focus_owner()
+	if focused == null and (event.is_action_pressed("ui_up") or event.is_action_pressed("ui_down") or event.is_action_pressed("ui_left") or event.is_action_pressed("ui_right") or event.is_action_pressed("ui_accept")):
+		_back_button.grab_focus()
+		get_viewport().set_input_as_handled()
+
+func _make_button(text: String) -> Button:
+	var btn := Button.new()
+	btn.text = text
+	btn.custom_minimum_size = Vector2(0, 58)
+	btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	btn.add_theme_font_size_override("font_size", 22)
+	btn.focus_mode = Control.FOCUS_ALL
+	btn.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+
+	var normal := StyleBoxFlat.new()
+	normal.bg_color = Color("2a3448")
+	normal.set_corner_radius_all(10)
+	normal.set_content_margin_all(12)
+	btn.add_theme_stylebox_override("normal", normal)
+
+	var hover := normal.duplicate()
+	hover.bg_color = Color("36455f")
+	btn.add_theme_stylebox_override("hover", hover)
+
+	var pressed := normal.duplicate()
+	pressed.bg_color = Color("22304a")
+	btn.add_theme_stylebox_override("pressed", pressed)
+
+	var focus := normal.duplicate()
+	focus.bg_color = Color("3a5f8a")
+	focus.border_color = Color("7ec8ff")
+	focus.set_border_width_all(4)
+	btn.add_theme_stylebox_override("focus", focus)
+
+	btn.add_theme_color_override("font_color", Color.WHITE)
+	btn.add_theme_color_override("font_focus_color", Color.WHITE)
+	btn.add_theme_color_override("font_hover_color", Color.WHITE)
+	btn.add_theme_color_override("font_pressed_color", Color.WHITE)
+	return btn
