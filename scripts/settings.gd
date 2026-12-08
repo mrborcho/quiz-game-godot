@@ -20,9 +20,14 @@ func _ready() -> void:
 
 func _build_ui() -> void:
 	var bg := ColorRect.new()
-	bg.color = Color("1a1f2e")
+	bg.color = Color("141b26")
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
+
+	var bg2 := ColorRect.new()
+	bg2.color = Color(0.3, 0.6, 1.0, 0.05)
+	bg2.set_anchors_preset(Control.PRESET_FULL_RECT)
+	add_child(bg2)
 
 	var margin := MarginContainer.new()
 	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -55,7 +60,8 @@ func _build_ui() -> void:
 	var title := Label.new()
 	title.text = "Ajustes"
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_font_size_override("font_size", 42)
+	title.add_theme_font_size_override("font_size", 46)
+	title.add_theme_color_override("font_color", Color("e8f1ff"))
 	vbox.add_child(title)
 
 	var hint := Label.new()
@@ -165,7 +171,9 @@ func _make_button(text: String) -> Button:
 	btn.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 
 	var normal := StyleBoxFlat.new()
-	normal.bg_color = Color("2a3448")
+	normal.bg_color = Color("243247")
+	normal.border_color = Color("4f6b8a")
+	normal.set_border_width_all(2)
 	normal.set_corner_radius_all(10)
 	normal.set_content_margin_all(12)
 	btn.add_theme_stylebox_override("normal", normal)
@@ -179,8 +187,8 @@ func _make_button(text: String) -> Button:
 	btn.add_theme_stylebox_override("pressed", pressed)
 
 	var focus := normal.duplicate()
-	focus.bg_color = Color("3a5f8a")
-	focus.border_color = Color("7ec8ff")
+	focus.bg_color = Color("345a7a")
+	focus.border_color = Color("e8f1ff")
 	focus.set_border_width_all(4)
 	btn.add_theme_stylebox_override("focus", focus)
 

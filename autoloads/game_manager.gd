@@ -14,9 +14,14 @@ var last_answer_correct: bool = false
 
 # Modo de juego
 var game_mode: String = "solo" # "solo" | "multi"
+var solo_mode: String = "classic" # "classic" | "survival" | "timeattack" | "streak"
 var player_count: int = 2 # 2-4 (solo en modo multi)
 var player_names: Array[String] = ["Jugador 1", "Jugador 2", "Jugador 3", "Jugador 4"]
 var player_scores: Array[int] = [0, 0, 0, 0]
+var streak: int = 0
+var best_streak: int = 0
+var time_attack_seconds: int = 60
+var time_attack_left: int = 60
 
 # Configuración
 var selected_category: String = "Todas"
@@ -24,7 +29,9 @@ var questions_per_game: int = DEFAULT_QUESTIONS_PER_GAME
 var time_per_question: int = DEFAULT_TIME_PER_QUESTION # 0 = sin tiempo
 var fullscreen: bool = false
 
-# Estadísticas (modo solo)
+# Perfiles y estadísticas (modo solo)
+var profiles: Array[String] = ["Perfil 1", "Perfil 2", "Perfil 3"]
+var current_profile_index: int = 0
 var stats: Dictionary = {
 	"games_played": 0,
 	"best_score": 0,
@@ -42,7 +49,15 @@ func start_new_game() -> void:
 	current_question_index = 0
 	last_answer_correct = false
 	player_scores = [0, 0, 0, 0]
-	questions = QuestionLoader.get_random_questions(questions_per_game, selected_category)
+	streak = 0
+	best_streak = 0
+	time_attack_left = time_attack_seconds
+	var count := questions_per_game
+	if game_mode == "solo" and solo_mode == "survival":
+		count = maxi(QuestionLoader.get_question_count(selected_category), 50)
+	elif game_mode == "solo" and solo_mode == "timeattack":
+		count = maxi(QuestionLoader.get_question_count(selected_category), 50)
+	questions = QuestionLoader.get_random_questions(count, selected_category)
 	total_questions = questions.size()
 
 func get_current_question() -> Dictionary:
@@ -68,17 +83,39 @@ func submit_answer(selected_index: int) -> bool:
 	var correct_index := int(q.get("correct_index", -1))
 	last_answer_correct = selected_index == correct_index
 	if last_answer_correct:
-		score += 1
+		var points := 1
+		if game_mode == "solo" and solo_mode == "streak":
+			streak += 1
+			best_streak = maxi(best_streak, streak)
+			if streak >= 5:
+				points = 3
+			elif streak >= 3:
+				points = 2
+		score += points
 		var pidx := get_current_player_index()
 		if pidx >= 0 and pidx < player_scores.size():
-			player_scores[pidx] += 1
+			player_scores[pidx] += points
+	else:
+		if game_mode == "solo" and solo_mode == "streak":
+			streak = 0
 	current_question_index += 1
 	return last_answer_correct
 
 func is_game_over() -> bool:
+	if game_mode == "solo" and solo_mode == "survival":
+		# Termina si falló la última o se acabaron preguntas
+		if current_question_index > 0 and not last_answer_correct:
+			return true
+		return current_question_index >= total_questions
+	if game_mode == "solo" and solo_mode == "timeattack":
+		return time_attack_left <= 0 or current_question_index >= total_questions
 	return current_question_index >= total_questions
 
 func get_progress_text() -> String:
+	if game_mode == "solo" and solo_mode == "survival":
+		return "Pregunta %d" % (current_question_index + 1)
+	if game_mode == "solo" and solo_mode == "timeattack":
+		return "Aciertos: %d" % score
 	var current := mini(current_question_index + 1, maxi(total_questions, 1))
 	return "Pregunta %d / %d" % [current, total_questions]
 
@@ -88,6 +125,8 @@ func get_score_text() -> String:
 		for i in range(clampi(player_count, 2, 4)):
 			parts.append("%s: %d" % [player_names[i], player_scores[i]])
 		return " | ".join(parts)
+	if solo_mode == "streak":
+		return "Puntos: %d | Racha: %d" % [score, streak]
 	return "Puntos: %d" % score
 
 func get_result_text() -> String:
@@ -96,6 +135,12 @@ func get_result_text() -> String:
 		for i in range(clampi(player_count, 2, 4)):
 			parts.append("%s: %d" % [player_names[i], player_scores[i]])
 		return "  -  ".join(parts)
+	if solo_mode == "survival":
+		return "Sobreviviste %d preguntas" % score
+	if solo_mode == "timeattack":
+		return "Aciertos en 60 s: %d" % score
+	if solo_mode == "streak":
+		return "Puntos: %d (mejor racha: %d)" % [score, best_streak]
 	return "Acertaste %d de %d" % [score, total_questions]
 
 func get_category_text() -> String:
@@ -130,12 +175,17 @@ func record_game_result() -> void:
 		stats["best_total"] = total_questions
 	save_data()
 
+func get_current_profile_name() -> String:
+	if current_profile_index >= 0 and current_profile_index < profiles.size():
+		return profiles[current_profile_index]
+	return "Perfil 1"
+
 func get_best_score_text() -> String:
 	var best_score := int(stats.get("best_score", 0))
 	var best_total := int(stats.get("best_total", 0))
 	if best_total <= 0:
-		return "Sin récord todavía"
-	return "Récord: %d / %d" % [best_score, best_total]
+		return "%s: sin récord" % get_current_profile_name()
+	return "%s · Récord: %d / %d" % [get_current_profile_name(), best_score, best_total]
 
 func save_data() -> void:
 	var cfg := ConfigFile.new()
@@ -144,8 +194,12 @@ func save_data() -> void:
 	cfg.set_value("settings", "time_per_question", time_per_question)
 	cfg.set_value("settings", "fullscreen", fullscreen)
 	cfg.set_value("settings", "game_mode", game_mode)
+	cfg.set_value("settings", "solo_mode", solo_mode)
 	cfg.set_value("settings", "player_count", player_count)
+	cfg.set_value("settings", "current_profile_index", current_profile_index)
 
+	_save_profile_stats(cfg, current_profile_index, stats)
+	# conservar compatibilidad antigua si existía
 	cfg.set_value("stats", "games_played", int(stats.get("games_played", 0)))
 	cfg.set_value("stats", "best_score", int(stats.get("best_score", 0)))
 	cfg.set_value("stats", "best_total", int(stats.get("best_total", 0)))
@@ -155,6 +209,36 @@ func save_data() -> void:
 	var err := cfg.save(SAVE_PATH)
 	if err != OK:
 		push_warning("No se pudo guardar la configuración: %s" % err)
+
+func _profile_section(index: int) -> String:
+	return "stats_p%d" % (index + 1)
+
+func _save_profile_stats(cfg: ConfigFile, index: int, data: Dictionary) -> void:
+	var section := _profile_section(index)
+	cfg.set_value(section, "games_played", int(data.get("games_played", 0)))
+	cfg.set_value(section, "best_score", int(data.get("best_score", 0)))
+	cfg.set_value(section, "best_total", int(data.get("best_total", 0)))
+	cfg.set_value(section, "total_correct", int(data.get("total_correct", 0)))
+	cfg.set_value(section, "total_answered", int(data.get("total_answered", 0)))
+
+func _load_profile_stats(cfg: ConfigFile, index: int) -> Dictionary:
+	var section := _profile_section(index)
+	# compatibilidad: si no existe sección de perfil, usar stats antiguas para perfil 1
+	if not cfg.has_section(section) and index == 0:
+		return {
+			"games_played": int(cfg.get_value("stats", "games_played", 0)),
+			"best_score": int(cfg.get_value("stats", "best_score", 0)),
+			"best_total": int(cfg.get_value("stats", "best_total", 0)),
+			"total_correct": int(cfg.get_value("stats", "total_correct", 0)),
+			"total_answered": int(cfg.get_value("stats", "total_answered", 0))
+		}
+	return {
+		"games_played": int(cfg.get_value(section, "games_played", 0)),
+		"best_score": int(cfg.get_value(section, "best_score", 0)),
+		"best_total": int(cfg.get_value(section, "best_total", 0)),
+		"total_correct": int(cfg.get_value(section, "total_correct", 0)),
+		"total_answered": int(cfg.get_value(section, "total_answered", 0))
+	}
 
 func load_data() -> void:
 	var cfg := ConfigFile.new()
@@ -172,14 +256,13 @@ func load_data() -> void:
 		player_count = 2
 	if game_mode != "solo" and game_mode != "multi":
 		game_mode = "solo"
+	solo_mode = str(cfg.get_value("settings", "solo_mode", solo_mode))
+	if not ["classic", "survival", "timeattack", "streak"].has(solo_mode):
+		solo_mode = "classic"
 	player_count = int(cfg.get_value("settings", "player_count", player_count))
 	player_count = clampi(player_count, 2, 4)
-
-	stats["games_played"] = int(cfg.get_value("stats", "games_played", 0))
-	stats["best_score"] = int(cfg.get_value("stats", "best_score", 0))
-	stats["best_total"] = int(cfg.get_value("stats", "best_total", 0))
-	stats["total_correct"] = int(cfg.get_value("stats", "total_correct", 0))
-	stats["total_answered"] = int(cfg.get_value("stats", "total_answered", 0))
+	current_profile_index = clampi(int(cfg.get_value("settings", "current_profile_index", current_profile_index)), 0, profiles.size() - 1)
+	stats = _load_profile_stats(cfg, current_profile_index)
 
 func apply_fullscreen() -> void:
 	if fullscreen:
@@ -200,4 +283,14 @@ func reset_stats() -> void:
 		"total_correct": 0,
 		"total_answered": 0
 	}
+	save_data()
+
+func set_current_profile(index: int) -> void:
+	current_profile_index = clampi(index, 0, profiles.size() - 1)
+	# recargar stats del perfil desde disco
+	var cfg := ConfigFile.new()
+	if cfg.load(SAVE_PATH) == OK:
+		stats = _load_profile_stats(cfg, current_profile_index)
+	else:
+		stats = {"games_played":0,"best_score":0,"best_total":0,"total_correct":0,"total_answered":0}
 	save_data()

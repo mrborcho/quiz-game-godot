@@ -13,6 +13,8 @@ var _feedback_label: Label
 var _options_container: VBoxContainer
 var _next_timer: Timer
 var _countdown_timer: Timer
+var _timer_bar: ProgressBar
+var _question_panel: PanelContainer
 
 var _option_buttons: Array[Button] = []
 var _answering_locked: bool = false
@@ -41,9 +43,14 @@ func _ready() -> void:
 
 func _build_ui() -> void:
 	var bg := ColorRect.new()
-	bg.color = Color("16202d")
+	bg.color = Color("141b26")
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
+
+	var bg2 := ColorRect.new()
+	bg2.color = Color(0.3, 0.6, 1.0, 0.05)
+	bg2.set_anchors_preset(Control.PRESET_FULL_RECT)
+	add_child(bg2)
 
 	var margin := MarginContainer.new()
 	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -88,25 +95,46 @@ func _build_ui() -> void:
 	root_vbox.add_child(_category_label)
 
 	# Question panel
-	var question_panel := PanelContainer.new()
-	question_panel.size_flags_vertical = Control.SIZE_FILL
-	root_vbox.add_child(question_panel)
+	_question_panel = PanelContainer.new()
+	_question_panel.size_flags_vertical = Control.SIZE_FILL
+	var panel_style := StyleBoxFlat.new()
+	panel_style.bg_color = Color("1c2736")
+	panel_style.border_color = Color("7ec8ff")
+	panel_style.set_border_width_all(3)
+	panel_style.set_corner_radius_all(16)
+	_question_panel.add_theme_stylebox_override("panel", panel_style)
+	root_vbox.add_child(_question_panel)
 
 	var q_margin := MarginContainer.new()
 	q_margin.add_theme_constant_override("margin_left", 24)
 	q_margin.add_theme_constant_override("margin_right", 24)
 	q_margin.add_theme_constant_override("margin_top", 20)
 	q_margin.add_theme_constant_override("margin_bottom", 20)
-	question_panel.add_child(q_margin)
+	_question_panel.add_child(q_margin)
 
 	_question_label = Label.new()
 	_question_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_question_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_question_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	_question_label.add_theme_font_size_override("font_size", 32)
+	_question_label.add_theme_font_size_override("font_size", 36)
 	_question_label.custom_minimum_size = Vector2(0, 100)
 	_question_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	q_margin.add_child(_question_label)
+
+	_timer_bar = ProgressBar.new()
+	_timer_bar.custom_minimum_size = Vector2(0, 18)
+	_timer_bar.show_percentage = false
+	_timer_bar.max_value = 100
+	_timer_bar.value = 100
+	var bar_bg := StyleBoxFlat.new()
+	bar_bg.bg_color = Color(1,1,1,0.12)
+	bar_bg.set_corner_radius_all(8)
+	_timer_bar.add_theme_stylebox_override("background", bar_bg)
+	var bar_fill := StyleBoxFlat.new()
+	bar_fill.bg_color = Color("7ec8ff")
+	bar_fill.set_corner_radius_all(8)
+	_timer_bar.add_theme_stylebox_override("fill", bar_fill)
+	root_vbox.add_child(_timer_bar)
 
 	# Options
 	_options_container = VBoxContainer.new()
@@ -208,14 +236,38 @@ func _show_current_question() -> void:
 			btn.visible = false
 			btn.disabled = true
 
-	_countdown_timer.stop()
-	if _time_per_question > 0:
-		_time_left = _time_per_question
+	# Temporizador
+	if GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack":
+		# Temporizador global (no reiniciar por pregunta)
+		_time_left = GameManager.time_attack_left
 		_update_timer_label()
-		_countdown_timer.start()
+		if not _countdown_timer.is_stopped():
+			pass
+		else:
+			_countdown_timer.start()
 	else:
-		_timer_label.text = "Sin tiempo"
-		_timer_label.modulate = Color(0.8, 0.9, 1.0)
+		_countdown_timer.stop()
+		if _time_per_question > 0:
+			_time_left = _time_per_question
+			_update_timer_label()
+			_countdown_timer.start()
+		else:
+			_timer_label.text = "Sin tiempo"
+			_timer_label.modulate = Color(0.8, 0.9, 1.0)
+			_timer_bar.visible = false
+
+	# Animación de entrada (sutil)
+	_question_panel.modulate = Color(1,1,1,0)
+	var tween := create_tween()
+	tween.tween_property(_question_panel, "modulate", Color(1,1,1,1), 0.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	for i in range(_option_buttons.size()):
+		var btn := _option_buttons[i]
+		if not btn.visible:
+			continue
+		btn.modulate = Color(1,1,1,0)
+		var bt := create_tween()
+		bt.tween_interval(0.03 * i)
+		bt.tween_property(btn, "modulate", Color(1,1,1,1), 0.15).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 
 	# Enfocar primera opción visible (importante para mando/TV)
 	await get_tree().process_frame
@@ -231,7 +283,8 @@ func _on_option_pressed(index: int) -> void:
 	if GameManager.is_game_over():
 		return
 	_answering_locked = true
-	_countdown_timer.stop()
+	if not (GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack"):
+		_countdown_timer.stop()
 
 	var q := GameManager.get_current_question()
 	var correct_index := int(q.get("correct_index", -1))
@@ -243,20 +296,38 @@ func _on_option_pressed(index: int) -> void:
 	_next_timer.start(1.4)
 
 func _on_countdown_tick() -> void:
-	if _answering_locked:
+	if _answering_locked and not (GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack"):
 		return
 	_time_left -= 1
 	if _time_left < 0:
 		_time_left = 0
+	if GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack":
+		GameManager.time_attack_left = _time_left
 	_update_timer_label()
 	if _time_left <= 0:
-		_handle_timeout()
+		if GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack":
+			_handle_timeattack_end()
+		else:
+			_handle_timeout()
+
+func _handle_timeattack_end() -> void:
+	if GameManager.time_attack_left <= 0 and _feedback_label.text == "¡Tiempo!":
+		return
+	_countdown_timer.stop()
+	GameManager.time_attack_left = 0
+	_answering_locked = true
+	_feedback_label.text = "¡Tiempo!"
+	_feedback_label.modulate = Color(1.0, 0.75, 0.4)
+	for btn in _option_buttons:
+		btn.disabled = true
+	_next_timer.start(1.0)
 
 func _handle_timeout() -> void:
 	if _answering_locked:
 		return
 	_answering_locked = true
-	_countdown_timer.stop()
+	if not (GameManager.game_mode == "solo" and GameManager.solo_mode == "timeattack"):
+		_countdown_timer.stop()
 
 	var q := GameManager.get_current_question()
 	var correct_index := int(q.get("correct_index", -1))
@@ -279,15 +350,34 @@ func _apply_answer_feedback(selected_index: int, correct_index: int, correct_tex
 		else:
 			btn.modulate = Color(0.75, 0.75, 0.75, 0.9)
 
+	# Animación sutil de feedback
+	if correct_index >= 0 and correct_index < _option_buttons.size():
+		var correct_btn := _option_buttons[correct_index]
+		correct_btn.pivot_offset = correct_btn.size / 2
+		var t := create_tween()
+		t.tween_property(correct_btn, "scale", Vector2(1.03, 1.03), 0.08).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		t.tween_property(correct_btn, "scale", Vector2(1.0, 1.0), 0.12).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+	if not was_correct and selected_index >= 0 and selected_index < _option_buttons.size():
+		var wrong_btn := _option_buttons[selected_index]
+		var start_x := wrong_btn.position.x
+		var tw := create_tween()
+		tw.tween_property(wrong_btn, "position:x", start_x - 6, 0.04)
+		tw.tween_property(wrong_btn, "position:x", start_x + 6, 0.06)
+		tw.tween_property(wrong_btn, "position:x", start_x - 3, 0.05)
+		tw.tween_property(wrong_btn, "position:x", start_x, 0.04)
+
+	_feedback_label.modulate = Color(1,1,1,0)
 	if timed_out:
 		_feedback_label.text = "Tiempo agotado. Respuesta: %s" % correct_text
-		_feedback_label.modulate = Color(1.0, 0.75, 0.4)
+		_feedback_label.modulate = Color(1.0, 0.75, 0.4, 0.0)
 	elif was_correct:
 		_feedback_label.text = "¡Correcto!"
-		_feedback_label.modulate = Color(0.4, 1.0, 0.5)
+		_feedback_label.modulate = Color(0.4, 1.0, 0.5, 0.0)
 	else:
 		_feedback_label.text = "Incorrecto. Respuesta: %s" % correct_text
-		_feedback_label.modulate = Color(1.0, 0.55, 0.55)
+		_feedback_label.modulate = Color(1.0, 0.55, 0.55, 0.0)
+	var ft := create_tween()
+	ft.tween_property(_feedback_label, "modulate:a", 1.0, 0.15)
 
 func _get_option_text_from_question(q: Dictionary, index: int) -> String:
 	var options: Array = q.get("options", [])
@@ -313,6 +403,9 @@ func _start_handoff() -> void:
 	_handoff_label.text = "Pasa el mando a %s" % GameManager.get_current_player_name()
 	_update_handoff_countdown_label()
 	_handoff_overlay.visible = true
+	_handoff_overlay.modulate = Color(1,1,1,0)
+	var tw := create_tween()
+	tw.tween_property(_handoff_overlay, "modulate", Color(1,1,1,1), 0.2)
 	_handoff_timer.start()
 	await get_tree().process_frame
 	_handoff_button.grab_focus()
@@ -353,10 +446,19 @@ func _show_no_questions() -> void:
 
 func _update_timer_label() -> void:
 	_timer_label.text = "Tiempo: %ds" % _time_left
+	if _time_per_question > 0:
+		_timer_bar.max_value = _time_per_question
+		_timer_bar.visible = true
+		var tween := create_tween()
+		tween.tween_property(_timer_bar, "value", float(_time_left), 0.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	else:
+		_timer_bar.visible = false
 	if _time_left <= 5:
 		_timer_label.modulate = Color(1.0, 0.5, 0.5)
+		_timer_bar.modulate = Color(1.0, 0.4, 0.4)
 	else:
 		_timer_label.modulate = Color(1.0, 0.95, 0.6)
+		_timer_bar.modulate = Color(0.6, 0.85, 1.0)
 
 func _reset_button_style(btn: Button) -> void:
 	btn.modulate = Color.WHITE
@@ -364,29 +466,31 @@ func _reset_button_style(btn: Button) -> void:
 
 func _style_answer_button(btn: Button) -> void:
 	var normal := StyleBoxFlat.new()
-	normal.bg_color = Color("2a3448")
-	normal.set_corner_radius_all(10)
+	normal.bg_color = Color("243247")
+	normal.border_color = Color("4f6b8a")
+	normal.set_border_width_all(2)
+	normal.set_corner_radius_all(12)
 	normal.set_content_margin_all(12)
 	btn.add_theme_stylebox_override("normal", normal)
 
 	var hover := normal.duplicate()
-	hover.bg_color = Color("36455f")
+	hover.bg_color = Color("31465e")
 	btn.add_theme_stylebox_override("hover", hover)
 
 	var pressed := normal.duplicate()
-	pressed.bg_color = Color("22304a")
+	pressed.bg_color = Color("1c2838")
 	btn.add_theme_stylebox_override("pressed", pressed)
 
 	var focus := normal.duplicate()
-	focus.bg_color = Color("3a5f8a")
-	focus.border_color = Color("7ec8ff")
+	focus.bg_color = Color("345a7a")
+	focus.border_color = Color("e8f1ff")
 	focus.set_border_width_all(4)
 	btn.add_theme_stylebox_override("focus", focus)
 
 	var disabled := normal.duplicate()
-	disabled.bg_color = Color("2a3448")
-	disabled.border_color = Color("556070")
-	disabled.set_border_width_all(1)
+	disabled.bg_color = Color("243247")
+	disabled.border_color = Color("55677d")
+	disabled.set_border_width_all(2)
 	btn.add_theme_stylebox_override("disabled", disabled)
 
 	btn.add_theme_color_override("font_color", Color.WHITE)

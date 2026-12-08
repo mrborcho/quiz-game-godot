@@ -119,6 +119,13 @@ func get_random_questions(count: int, category: String = "Todas") -> Array:
 func get_all_questions() -> Array[Dictionary]:
 	return _all_questions.duplicate()
 
+func get_question_count(category: String = "Todas") -> int:
+	var count := 0
+	for q in _all_questions:
+		if category == "Todas" or str(q.get("category", "")) == category:
+			count += 1
+	return count
+
 func get_categories() -> Array[String]:
 	var seen := {}
 	var categories: Array[String] = []
